@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T17:37:47.593289+00:00",
+  "timestamp": "2026-12-03T20:16:44.765744+00:00",
   "model": "Prime Aggressive Model",
   "inception_date": "2026-12-03",
   "baseline_date": "2026-12-03",
@@ -10,11 +10,11 @@
   "last_contribution_date": "2026-12-03",
   "contribution_dates": [],
   "price_date": "2026-12-02",
-  "total_value": 45282.62,
-  "day_change": 61.57,
-  "day_change_pct": 0.136,
-  "total_gain": -1.24,
-  "total_gain_pct": -0.003,
+  "total_value": 45283.82,
+  "day_change": 62.77,
+  "day_change_pct": 0.139,
+  "total_gain": -0.04,
+  "total_gain_pct": -0.0,
   "positions": [
     {
       "ticker": "ANODX",
@@ -167,16 +167,16 @@
       "shares": 46.418,
       "basis_price": 103.9299,
       "cost_basis": 4824.22,
-      "price": 103.56,
+      "price": 103.93,
       "prev_close": 103.56,
       "price_date": "2026-12-02",
-      "value": 4807.05,
-      "day_change": 0.0,
-      "day_change_pct": 0.0,
-      "gain": -17.17,
-      "gain_pct": -0.356,
+      "value": 4824.22,
+      "day_change": 17.17,
+      "day_change_pct": 0.357,
+      "gain": 0.0,
+      "gain_pct": 0.0,
       "stale": false,
-      "current_pct": 10.62
+      "current_pct": 10.65
     },
     {
       "ticker": "VGSLX",
@@ -203,16 +203,16 @@
       "shares": 12.881,
       "basis_price": 255.0695,
       "cost_basis": 3285.55,
-      "price": 256.31,
+      "price": 255.07,
       "prev_close": 256.31,
       "price_date": "2026-12-02",
-      "value": 3301.53,
-      "day_change": 0.0,
-      "day_change_pct": 0.0,
-      "gain": 15.98,
-      "gain_pct": 0.486,
+      "value": 3285.56,
+      "day_change": -15.97,
+      "day_change_pct": -0.484,
+      "gain": 0.01,
+      "gain_pct": 0.0,
       "stale": false,
-      "current_pct": 7.29
+      "current_pct": 7.26
     },
     {
       "ticker": "VIMAX",
@@ -308,7 +308,7 @@
   "history": [
     {
       "date": "2026-12-02",
-      "value": 45282.62
+      "value": 45283.82
     }
   ]
 }

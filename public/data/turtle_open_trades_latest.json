@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T17:37:45.061169Z",
+  "timestamp": "2026-12-03T20:16:43.379683Z",
   "date": "2026-12-03",
   "system": "S2",
   "open_trades": [
@@ -13,7 +13,7 @@
       "avg_price": 1.1085,
       "stop_price": 1.0935,
       "units": 1,
-      "unrealized_pnl": 5265.52,
+      "unrealized_pnl": 5335.52,
       "asof": "2026-12-03"
     },
     {
@@ -26,7 +26,7 @@
       "avg_price": 81.97,
       "stop_price": 88.2323,
       "units": 1,
-      "unrealized_pnl": -972.75,
+      "unrealized_pnl": -717.75,
       "asof": "2026-12-03"
     },
     {
@@ -39,7 +39,20 @@
       "avg_price": 1.3076,
       "stop_price": 1.3076,
       "units": 1,
-      "unrealized_pnl": 2075.53,
+      "unrealized_pnl": 2095.53,
+      "asof": "2026-12-03"
+    },
+    {
+      "symbol": "NG",
+      "exchange": "CME",
+      "currency": "USD",
+      "contract_local_symbol": "E-mini Natural Gas (QG)",
+      "side": "long",
+      "qty": 2,
+      "avg_price": 3.696,
+      "stop_price": 3.4091,
+      "units": 1,
+      "unrealized_pnl": -120.0,
       "asof": "2026-12-03"
     }
   ]
