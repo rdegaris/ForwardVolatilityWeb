@@ -28,6 +28,8 @@ type IraPortfolioPayload = {
   model: string;
   inception_date: string;
   starting_balance: number;
+  monthly_contribution: number;
+  contributed_capital: number;
   price_date: string | null;
   total_value: number;
   day_change: number;
@@ -98,7 +100,7 @@ export default function IraPortfolioWidget() {
             {fmt$(data.total_value)}
           </div>
           <div className="mt-2 text-xs text-desk-muted font-mono">
-            {data.positions.length} holdings
+            {data.positions.length} holdings · {fmt$(data.monthly_contribution, 0)}/mo contributed
           </div>
         </div>
 
@@ -118,7 +120,7 @@ export default function IraPortfolioWidget() {
             {fmt$(data.total_gain, 2, true)}
           </div>
           <div className={`mt-2 text-xs font-mono ${pnlColor(data.total_gain)}`}>
-            {fmtPct(data.total_gain_pct)} vs {fmt$(data.starting_balance, 0)}
+            {fmtPct(data.total_gain_pct)} vs {fmt$(data.contributed_capital, 0)} contributed
           </div>
         </div>
       </div>
