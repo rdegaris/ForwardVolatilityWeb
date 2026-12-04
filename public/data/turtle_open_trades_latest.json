@@ -1,21 +1,8 @@
 {
-  "timestamp": "2026-12-04T08:24:43.779295Z",
+  "timestamp": "2026-12-04T14:05:42.351416Z",
   "date": "2026-12-04",
   "system": "S2",
   "open_trades": [
-    {
-      "symbol": "6E",
-      "exchange": "CME",
-      "currency": "USD",
-      "contract_local_symbol": "Micro Euro FX (M6E)",
-      "side": "short",
-      "qty": 16,
-      "avg_price": 1.1085,
-      "stop_price": 1.0921,
-      "units": 1,
-      "unrealized_pnl": 5505.52,
-      "asof": "2026-12-04"
-    },
     {
       "symbol": "CL",
       "exchange": "CME",
@@ -26,7 +13,7 @@
       "avg_price": 81.97,
       "stop_price": 88.2323,
       "units": 1,
-      "unrealized_pnl": -408.75,
+      "unrealized_pnl": -150.75,
       "asof": "2026-12-04"
     },
     {
@@ -37,9 +24,9 @@
       "side": "short",
       "qty": 32,
       "avg_price": 1.3076,
-      "stop_price": 1.3065,
+      "stop_price": 1.3057,
       "units": 1,
-      "unrealized_pnl": 2775.52,
+      "unrealized_pnl": 1755.52,
       "asof": "2026-12-04"
     },
     {
@@ -52,7 +39,20 @@
       "avg_price": 3.696,
       "stop_price": 3.4091,
       "units": 1,
-      "unrealized_pnl": -140.0,
+      "unrealized_pnl": -380.0,
+      "asof": "2026-12-04"
+    },
+    {
+      "symbol": "6E",
+      "exchange": "CME",
+      "currency": "USD",
+      "contract_local_symbol": "Micro Euro FX (M6E)",
+      "side": "short",
+      "qty": 17,
+      "avg_price": 1.0811,
+      "stop_price": 1.0904,
+      "units": 1,
+      "unrealized_pnl": -620.73,
       "asof": "2026-12-04"
     }
   ]
