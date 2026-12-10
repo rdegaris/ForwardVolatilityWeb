@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-09T21:22:26.266065Z",
-  "date": "2026-12-09",
+  "timestamp": "2026-12-10T00:54:11.800477Z",
+  "date": "2026-12-10",
   "system": "S2",
   "open_trades": [
     {
@@ -13,8 +13,21 @@
       "avg_price": 81.97,
       "stop_price": 88.2323,
       "units": 1,
-      "unrealized_pnl": -72.75,
-      "asof": "2026-12-09"
+      "unrealized_pnl": -66.75,
+      "asof": "2026-12-10"
+    },
+    {
+      "symbol": "6B",
+      "exchange": "CME",
+      "currency": "USD",
+      "contract_local_symbol": "Micro British Pound (M6B)",
+      "side": "short",
+      "qty": 32,
+      "avg_price": 1.3076,
+      "stop_price": 1.3057,
+      "units": 1,
+      "unrealized_pnl": 795.53,
+      "asof": "2026-12-10"
     },
     {
       "symbol": "NG",
@@ -26,8 +39,8 @@
       "avg_price": 3.696,
       "stop_price": 3.4091,
       "units": 1,
-      "unrealized_pnl": 20.0,
-      "asof": "2026-12-09"
+      "unrealized_pnl": -60.0,
+      "asof": "2026-12-10"
     },
     {
       "symbol": "6E",
@@ -39,8 +52,8 @@
       "avg_price": 1.0811,
       "stop_price": 1.0904,
       "units": 1,
-      "unrealized_pnl": -1789.47,
-      "asof": "2026-12-09"
+      "unrealized_pnl": -1428.24,
+      "asof": "2026-12-10"
     }
   ]
 }
