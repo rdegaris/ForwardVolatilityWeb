@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T08:28:48.237213Z",
+  "timestamp": "2026-12-11T14:07:03.176727Z",
   "date": "2026-12-11",
   "total_trades": 463,
   "open_trades_count": 8,
@@ -8,14 +8,14 @@
   "losing_trades": 251,
   "win_rate_pct": 44.8,
   "total_gross_realized_pnl": 39288.22,
-  "total_gross_unrealized_pnl": 6455.78,
-  "total_gross_pnl": 45744.0,
+  "total_gross_unrealized_pnl": 5219.52,
+  "total_gross_pnl": 44507.74,
   "total_commissions": 2730.3,
   "total_slippage": 2445.95,
   "total_fees_and_slippage": 5176.25,
   "total_realized_pnl": 34139.85,
-  "total_unrealized_pnl": 6427.9,
-  "net_pnl": 40567.75,
+  "total_unrealized_pnl": 5191.64,
+  "net_pnl": 39331.49,
   "profit_factor": 1.11,
   "max_drawdown_pct": 24.15,
   "avg_win": 1758.72,
@@ -29,11 +29,11 @@
       "wins": 10,
       "losses": 40,
       "realized_pnl": -20081.98,
-      "unrealized_pnl": 2037.17,
-      "gross_pnl": -17675.64,
+      "unrealized_pnl": 1593.41,
+      "gross_pnl": -18119.4,
       "commissions": 188.45,
       "slippage": 180.72,
-      "net_pnl": -18044.81,
+      "net_pnl": -18488.57,
       "win_rate_pct": 20.0
     },
     "The Bradman": {
@@ -44,11 +44,11 @@
       "wins": 130,
       "losses": 146,
       "realized_pnl": 47803.3,
-      "unrealized_pnl": -443.22,
-      "gross_pnl": 51003.81,
+      "unrealized_pnl": 181.78,
+      "gross_pnl": 51628.81,
       "commissions": 1920.0,
       "slippage": 1723.73,
-      "net_pnl": 47360.08,
+      "net_pnl": 47985.08,
       "win_rate_pct": 47.1
     },
     "YouHaveChosenWisely": {
@@ -59,11 +59,11 @@
       "wins": 27,
       "losses": 34,
       "realized_pnl": 6556.36,
-      "unrealized_pnl": 4833.95,
-      "gross_pnl": 11879.6,
+      "unrealized_pnl": 3416.45,
+      "gross_pnl": 10462.1,
       "commissions": 268.75,
       "slippage": 220.54,
-      "net_pnl": 11390.31,
+      "net_pnl": 9972.81,
       "win_rate_pct": 44.3
     },
     "The Linda": {
@@ -160,15 +160,15 @@
     },
     {
       "date": "2026-06-15",
-      "cum_pnl": 43.1,
-      "equity": 100043.1,
-      "drawdown_pct": 7.45
+      "cum_pnl": 393.71,
+      "equity": 100393.71,
+      "drawdown_pct": 7.13
     },
     {
       "date": "2026-06-16",
-      "cum_pnl": 1052.24,
-      "equity": 101052.24,
-      "drawdown_pct": 6.52
+      "cum_pnl": 1423.49,
+      "equity": 101423.49,
+      "drawdown_pct": 6.18
     },
     {
       "date": "2026-06-17",
@@ -910,9 +910,9 @@
     },
     {
       "date": "2026-12-11",
-      "cum_pnl": 40567.75,
-      "equity": 140567.75,
-      "drawdown_pct": 2.74
+      "cum_pnl": 39331.49,
+      "equity": 139331.49,
+      "drawdown_pct": 3.6
     }
   ],
   "recent_trades": [
@@ -929,18 +929,18 @@
       "profit_target": 3467.5513,
       "point_value": 10.0,
       "status": "OPEN",
-      "current_price": 3728.7,
+      "current_price": 3744.5,
       "duration_days": 1,
       "initial_risk": 1391.24,
       "created_at": "2026-12-10T13:30:00Z",
       "updated_at": "2026-12-11T20:00:00Z",
-      "gross_pnl": 171.0,
+      "gross_pnl": 13.0,
       "commission": 0.75,
       "slippage": 0.5,
       "fees_and_slippage": 1.25,
-      "unrealized_pnl": 169.75,
+      "unrealized_pnl": 11.75,
       "realized_pnl": 0.0,
-      "return_pct": 0.46
+      "return_pct": 0.03
     },
     {
       "id": "pt_NG_Tren_20261210_462",
@@ -955,18 +955,18 @@
       "profit_target": 4.6222,
       "point_value": 2500.0,
       "status": "OPEN",
-      "current_price": 4.028,
+      "current_price": 4.075,
       "duration_days": 1,
       "initial_risk": 1493.62,
       "created_at": "2026-12-10T13:30:00Z",
       "updated_at": "2026-12-11T20:00:00Z",
-      "gross_pnl": 1510.0,
+      "gross_pnl": 1745.0,
       "commission": 2.5,
       "slippage": 2.5,
       "fees_and_slippage": 5.0,
-      "unrealized_pnl": 1505.0,
+      "unrealized_pnl": 1740.0,
       "realized_pnl": 0.0,
-      "return_pct": 8.11
+      "return_pct": 9.37
     },
     {
       "id": "pt_6B_Tren_20261210_463",
@@ -981,18 +981,18 @@
       "profit_target": 1.2597,
       "point_value": 6250.0,
       "status": "OPEN",
-      "current_price": 1.2945,
+      "current_price": 1.295,
       "duration_days": 1,
       "initial_risk": 1947.32,
       "created_at": "2026-12-10T13:30:00Z",
       "updated_at": "2026-12-11T20:00:00Z",
-      "gross_pnl": -471.25,
+      "gross_pnl": -561.87,
       "commission": 2.0,
       "slippage": 2.48,
       "fees_and_slippage": 4.48,
-      "unrealized_pnl": -475.73,
+      "unrealized_pnl": -566.35,
       "realized_pnl": 0.0,
-      "return_pct": -0.2
+      "return_pct": -0.24
     },
     {
       "id": "pt_ZB_Brad_20261209_460",
@@ -1007,19 +1007,19 @@
       "profit_target": 106.1146,
       "point_value": 1000.0,
       "status": "OPEN",
-      "current_price": 107.875,
+      "current_price": 107.5625,
       "duration_days": 2,
       "initial_risk": 1644.38,
       "entry_session": "DAILY",
       "created_at": "2026-12-09T13:30:00Z",
       "updated_at": "2026-12-11T20:00:00Z",
-      "gross_pnl": -437.6,
+      "gross_pnl": 187.4,
       "commission": 2.5,
       "slippage": 3.12,
       "fees_and_slippage": 5.62,
-      "unrealized_pnl": -443.22,
+      "unrealized_pnl": 181.78,
       "realized_pnl": 0.0,
-      "return_pct": -0.2
+      "return_pct": 0.09
     },
     {
       "id": "pt_ES_Wisely_20261208_457",
@@ -1034,18 +1034,18 @@
       "profit_target": 6914.2906,
       "point_value": 5.0,
       "status": "OPEN",
-      "current_price": 6999.75,
+      "current_price": 7050.75,
       "duration_days": 3,
       "initial_risk": 1736.05,
       "created_at": "2026-12-08T13:30:00Z",
       "updated_at": "2026-12-11T20:00:00Z",
-      "gross_pnl": 2617.5,
+      "gross_pnl": 2107.5,
       "commission": 1.2,
       "slippage": 1.25,
       "fees_and_slippage": 2.45,
-      "unrealized_pnl": 2615.05,
+      "unrealized_pnl": 2105.05,
       "realized_pnl": 0.0,
-      "return_pct": 3.6
+      "return_pct": 2.9
     },
     {
       "id": "pt_NQ_Wisely_20261208_458",
@@ -1060,18 +1060,18 @@
       "profit_target": 24640.6239,
       "point_value": 2.0,
       "status": "OPEN",
-      "current_price": 25688.0,
+      "current_price": 26062.75,
       "duration_days": 3,
       "initial_risk": 2072.38,
       "created_at": "2026-12-08T13:30:00Z",
       "updated_at": "2026-12-11T20:00:00Z",
-      "gross_pnl": 2050.0,
+      "gross_pnl": 1300.5,
       "commission": 0.6,
       "slippage": 0.25,
       "fees_and_slippage": 0.85,
-      "unrealized_pnl": 2049.15,
+      "unrealized_pnl": 1299.65,
       "realized_pnl": 0.0,
-      "return_pct": 3.84
+      "return_pct": 2.43
     },
     {
       "id": "pt_6E_Tren_20261204_454",
@@ -1086,18 +1086,18 @@
       "profit_target": 1.0531,
       "point_value": 12500.0,
       "status": "OPEN",
-      "current_price": 1.082,
+      "current_price": 1.0851,
       "duration_days": 7,
       "initial_risk": 1983.59,
       "created_at": "2026-12-04T13:30:00Z",
       "updated_at": "2026-12-11T20:00:00Z",
-      "gross_pnl": -201.87,
+      "gross_pnl": -850.01,
       "commission": 2.0,
       "slippage": 2.48,
       "fees_and_slippage": 4.48,
-      "unrealized_pnl": -206.35,
+      "unrealized_pnl": -854.49,
       "realized_pnl": 0.0,
-      "return_pct": -0.09
+      "return_pct": -0.37
     },
     {
       "id": "pt_CL_Tren_20261120_424",
@@ -1112,18 +1112,18 @@
       "profit_target": 63.1831,
       "point_value": 100.0,
       "status": "OPEN",
-      "current_price": 77.91,
+      "current_price": 77.71,
       "duration_days": 21,
       "initial_risk": 1878.69,
       "created_at": "2026-11-20T13:30:00Z",
       "updated_at": "2026-12-11T20:00:00Z",
-      "gross_pnl": 1218.0,
+      "gross_pnl": 1278.0,
       "commission": 2.25,
       "slippage": 1.5,
       "fees_and_slippage": 3.75,
-      "unrealized_pnl": 1214.25,
+      "unrealized_pnl": 1274.25,
       "realized_pnl": 0.0,
-      "return_pct": 4.95
+      "return_pct": 5.2
     },
     {
       "id": "pt_6B_Brad_20261209_459",
