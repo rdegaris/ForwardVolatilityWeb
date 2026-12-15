@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-15T08:29:58.493074Z",
+  "timestamp": "2026-12-15T14:06:30.963145Z",
   "date": "2026-12-15",
-  "total_trades": 467,
+  "total_trades": 469,
   "open_trades_count": 7,
-  "closed_trades_count": 460,
-  "winning_trades": 208,
-  "losing_trades": 252,
-  "win_rate_pct": 45.2,
-  "total_gross_realized_pnl": 41732.76,
-  "total_gross_unrealized_pnl": 8150.06,
-  "total_gross_pnl": 49882.82,
-  "total_commissions": 2739.65,
-  "total_slippage": 2453.68,
-  "total_fees_and_slippage": 5193.33,
-  "total_realized_pnl": 36573.81,
-  "total_unrealized_pnl": 8115.68,
-  "net_pnl": 44689.49,
-  "profit_factor": 1.11,
-  "max_drawdown_pct": 24.31,
-  "avg_win": 1738.37,
-  "avg_loss": 1289.71,
+  "closed_trades_count": 462,
+  "winning_trades": 212,
+  "losing_trades": 250,
+  "win_rate_pct": 45.9,
+  "total_gross_realized_pnl": 49812.05,
+  "total_gross_unrealized_pnl": 8694.91,
+  "total_gross_pnl": 58506.96,
+  "total_commissions": 2770.15,
+  "total_slippage": 2479.22,
+  "total_fees_and_slippage": 5249.37,
+  "total_realized_pnl": 44597.06,
+  "total_unrealized_pnl": 8660.53,
+  "net_pnl": 53257.59,
+  "profit_factor": 1.14,
+  "max_drawdown_pct": 20.53,
+  "avg_win": 1750.0,
+  "avg_loss": 1305.61,
   "strategy_breakdown": {
     "Trendorama": {
       "strategy": "Trendorama",
@@ -29,42 +29,42 @@
       "wins": 10,
       "losses": 40,
       "realized_pnl": -20081.98,
-      "unrealized_pnl": 4166.79,
-      "gross_pnl": -15546.02,
+      "unrealized_pnl": 4930.15,
+      "gross_pnl": -14782.66,
       "commissions": 188.45,
       "slippage": 180.72,
-      "net_pnl": -15915.19,
+      "net_pnl": -15151.83,
       "win_rate_pct": 20.0
     },
     "The Bradman": {
       "strategy": "The Bradman",
-      "total_trades": 281,
+      "total_trades": 283,
       "open_trades": 3,
-      "closed_trades": 278,
-      "wins": 131,
-      "losses": 147,
-      "realized_pnl": 47869.49,
-      "unrealized_pnl": 3948.89,
-      "gross_pnl": 55495.64,
-      "commissions": 1937.8,
-      "slippage": 1739.46,
-      "net_pnl": 51818.38,
-      "win_rate_pct": 47.1
+      "closed_trades": 280,
+      "wins": 134,
+      "losses": 146,
+      "realized_pnl": 52603.66,
+      "unrealized_pnl": 3730.38,
+      "gross_pnl": 60073.8,
+      "commissions": 1972.8,
+      "slippage": 1766.96,
+      "net_pnl": 56334.04,
+      "win_rate_pct": 47.9
     },
     "YouHaveChosenWisely": {
       "strategy": "YouHaveChosenWisely",
-      "total_trades": 63,
+      "total_trades": 64,
       "open_trades": 0,
-      "closed_trades": 63,
-      "wins": 29,
+      "closed_trades": 64,
+      "wins": 30,
       "losses": 34,
-      "realized_pnl": 9199.06,
+      "realized_pnl": 12184.55,
       "unrealized_pnl": 0.0,
-      "gross_pnl": 9680.72,
-      "commissions": 263.8,
-      "slippage": 217.86,
-      "net_pnl": 9199.06,
-      "win_rate_pct": 46.0
+      "gross_pnl": 12673.71,
+      "commissions": 268.3,
+      "slippage": 220.86,
+      "net_pnl": 12184.55,
+      "win_rate_pct": 46.9
     },
     "The Linda": {
       "strategy": "The Linda",
@@ -73,28 +73,28 @@
       "closed_trades": 27,
       "wins": 25,
       "losses": 2,
-      "realized_pnl": 12245.21,
+      "realized_pnl": 12280.84,
       "unrealized_pnl": 0.0,
-      "gross_pnl": 12459.57,
+      "gross_pnl": 12495.2,
       "commissions": 118.8,
       "slippage": 95.56,
-      "net_pnl": 12245.21,
+      "net_pnl": 12280.84,
       "win_rate_pct": 92.6
     },
     "TooHot TooCold": {
       "strategy": "TooHot TooCold",
-      "total_trades": 42,
+      "total_trades": 41,
       "open_trades": 0,
-      "closed_trades": 42,
+      "closed_trades": 41,
       "wins": 13,
-      "losses": 29,
-      "realized_pnl": -12657.97,
+      "losses": 28,
+      "realized_pnl": -12390.01,
       "unrealized_pnl": 0.0,
-      "gross_pnl": -12207.09,
-      "commissions": 230.8,
-      "slippage": 220.08,
-      "net_pnl": -12657.97,
-      "win_rate_pct": 31.0
+      "gross_pnl": -11953.09,
+      "commissions": 221.8,
+      "slippage": 215.12,
+      "net_pnl": -12390.01,
+      "win_rate_pct": 31.7
     }
   },
   "equity_curve": [
@@ -166,770 +166,770 @@
     },
     {
       "date": "2026-06-16",
-      "cum_pnl": 1638.09,
-      "equity": 101638.09,
-      "drawdown_pct": 5.98
+      "cum_pnl": 1480.09,
+      "equity": 101480.09,
+      "drawdown_pct": 6.13
     },
     {
       "date": "2026-06-17",
-      "cum_pnl": 16130.18,
-      "equity": 116130.18,
+      "cum_pnl": 17801.09,
+      "equity": 117801.09,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-06-18",
-      "cum_pnl": 14104.21,
-      "equity": 114104.21,
-      "drawdown_pct": 1.74
+      "cum_pnl": 22857.83,
+      "equity": 122857.83,
+      "drawdown_pct": 0.0
     },
     {
       "date": "2026-06-22",
-      "cum_pnl": 14414.95,
-      "equity": 114414.95,
-      "drawdown_pct": 1.48
+      "cum_pnl": 22476.78,
+      "equity": 122476.78,
+      "drawdown_pct": 0.31
     },
     {
       "date": "2026-06-23",
-      "cum_pnl": 14138.08,
-      "equity": 114138.08,
-      "drawdown_pct": 1.72
+      "cum_pnl": 22199.91,
+      "equity": 122199.91,
+      "drawdown_pct": 0.54
     },
     {
       "date": "2026-06-24",
-      "cum_pnl": 13754.97,
-      "equity": 113754.97,
-      "drawdown_pct": 2.05
+      "cum_pnl": 21816.8,
+      "equity": 121816.8,
+      "drawdown_pct": 0.85
     },
     {
       "date": "2026-06-25",
-      "cum_pnl": 14165.14,
-      "equity": 114165.14,
-      "drawdown_pct": 1.69
+      "cum_pnl": 22226.97,
+      "equity": 122226.97,
+      "drawdown_pct": 0.51
     },
     {
       "date": "2026-06-26",
-      "cum_pnl": 11832.31,
-      "equity": 111832.31,
-      "drawdown_pct": 3.7
+      "cum_pnl": 19894.14,
+      "equity": 119894.14,
+      "drawdown_pct": 2.41
     },
     {
       "date": "2026-06-29",
-      "cum_pnl": 14815.72,
-      "equity": 114815.72,
-      "drawdown_pct": 1.13
+      "cum_pnl": 22877.55,
+      "equity": 122877.55,
+      "drawdown_pct": 0.0
     },
     {
       "date": "2026-06-30",
-      "cum_pnl": 20539.81,
-      "equity": 120539.81,
+      "cum_pnl": 28601.64,
+      "equity": 128601.64,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-07-01",
-      "cum_pnl": 19572.21,
-      "equity": 119572.21,
-      "drawdown_pct": 0.8
+      "cum_pnl": 27634.04,
+      "equity": 127634.04,
+      "drawdown_pct": 0.75
     },
     {
       "date": "2026-07-02",
-      "cum_pnl": 17801.26,
-      "equity": 117801.26,
-      "drawdown_pct": 2.27
+      "cum_pnl": 25863.09,
+      "equity": 125863.09,
+      "drawdown_pct": 2.13
     },
     {
       "date": "2026-07-06",
-      "cum_pnl": 15544.94,
-      "equity": 115544.94,
-      "drawdown_pct": 4.14
+      "cum_pnl": 23606.77,
+      "equity": 123606.77,
+      "drawdown_pct": 3.88
     },
     {
       "date": "2026-07-07",
-      "cum_pnl": 15348.12,
-      "equity": 115348.12,
-      "drawdown_pct": 4.31
+      "cum_pnl": 23409.95,
+      "equity": 123409.95,
+      "drawdown_pct": 4.04
     },
     {
       "date": "2026-07-08",
-      "cum_pnl": 13863.17,
-      "equity": 113863.17,
-      "drawdown_pct": 5.54
+      "cum_pnl": 21925.0,
+      "equity": 121925.0,
+      "drawdown_pct": 5.19
     },
     {
       "date": "2026-07-09",
-      "cum_pnl": 12188.26,
-      "equity": 112188.26,
-      "drawdown_pct": 6.93
+      "cum_pnl": 20250.09,
+      "equity": 120250.09,
+      "drawdown_pct": 6.49
     },
     {
       "date": "2026-07-10",
-      "cum_pnl": 12101.38,
-      "equity": 112101.38,
-      "drawdown_pct": 7.0
+      "cum_pnl": 18287.04,
+      "equity": 118287.04,
+      "drawdown_pct": 8.02
     },
     {
       "date": "2026-07-13",
-      "cum_pnl": 18256.51,
-      "equity": 118256.51,
-      "drawdown_pct": 1.89
+      "cum_pnl": 22809.31,
+      "equity": 122809.31,
+      "drawdown_pct": 4.5
     },
     {
       "date": "2026-07-14",
-      "cum_pnl": 23731.76,
-      "equity": 123731.76,
-      "drawdown_pct": 0.0
+      "cum_pnl": 27649.56,
+      "equity": 127649.56,
+      "drawdown_pct": 0.74
     },
     {
       "date": "2026-07-15",
-      "cum_pnl": 30170.45,
-      "equity": 130170.45,
+      "cum_pnl": 34088.25,
+      "equity": 134088.25,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-07-16",
-      "cum_pnl": 33446.34,
-      "equity": 133446.34,
+      "cum_pnl": 37364.14,
+      "equity": 137364.14,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-07-17",
-      "cum_pnl": 30665.83,
-      "equity": 130665.83,
-      "drawdown_pct": 2.08
+      "cum_pnl": 35261.38,
+      "equity": 135261.38,
+      "drawdown_pct": 1.53
     },
     {
       "date": "2026-07-20",
-      "cum_pnl": 27849.85,
-      "equity": 127849.85,
-      "drawdown_pct": 4.19
+      "cum_pnl": 36000.4,
+      "equity": 136000.4,
+      "drawdown_pct": 0.99
     },
     {
       "date": "2026-07-21",
-      "cum_pnl": 27099.59,
-      "equity": 127099.59,
-      "drawdown_pct": 4.76
+      "cum_pnl": 35250.14,
+      "equity": 135250.14,
+      "drawdown_pct": 1.54
     },
     {
       "date": "2026-07-22",
-      "cum_pnl": 23125.47,
-      "equity": 123125.47,
-      "drawdown_pct": 7.73
+      "cum_pnl": 31276.02,
+      "equity": 131276.02,
+      "drawdown_pct": 4.43
     },
     {
       "date": "2026-07-23",
-      "cum_pnl": 14309.41,
-      "equity": 114309.41,
-      "drawdown_pct": 14.34
+      "cum_pnl": 22459.96,
+      "equity": 122459.96,
+      "drawdown_pct": 10.85
     },
     {
       "date": "2026-07-24",
-      "cum_pnl": 14672.99,
-      "equity": 114672.99,
-      "drawdown_pct": 14.07
+      "cum_pnl": 22823.54,
+      "equity": 122823.54,
+      "drawdown_pct": 10.59
     },
     {
       "date": "2026-07-27",
-      "cum_pnl": 17073.56,
-      "equity": 117073.56,
-      "drawdown_pct": 12.27
+      "cum_pnl": 25219.11,
+      "equity": 125219.11,
+      "drawdown_pct": 8.84
     },
     {
       "date": "2026-07-28",
-      "cum_pnl": 12137.15,
-      "equity": 112137.15,
-      "drawdown_pct": 15.97
+      "cum_pnl": 20287.7,
+      "equity": 120287.7,
+      "drawdown_pct": 12.43
     },
     {
       "date": "2026-07-29",
-      "cum_pnl": 8792.43,
-      "equity": 108792.43,
-      "drawdown_pct": 18.47
+      "cum_pnl": 16942.98,
+      "equity": 116942.98,
+      "drawdown_pct": 14.87
     },
     {
       "date": "2026-07-30",
-      "cum_pnl": 8584.82,
-      "equity": 108584.82,
-      "drawdown_pct": 18.63
+      "cum_pnl": 16735.37,
+      "equity": 116735.37,
+      "drawdown_pct": 15.02
     },
     {
       "date": "2026-07-31",
-      "cum_pnl": 9705.41,
-      "equity": 109705.41,
-      "drawdown_pct": 17.79
+      "cum_pnl": 17855.96,
+      "equity": 117855.96,
+      "drawdown_pct": 14.2
     },
     {
       "date": "2026-08-03",
-      "cum_pnl": 8030.75,
-      "equity": 108030.75,
-      "drawdown_pct": 19.05
+      "cum_pnl": 16181.3,
+      "equity": 116181.3,
+      "drawdown_pct": 15.42
     },
     {
       "date": "2026-08-04",
-      "cum_pnl": 5866.43,
-      "equity": 105866.43,
-      "drawdown_pct": 20.67
+      "cum_pnl": 14016.98,
+      "equity": 114016.98,
+      "drawdown_pct": 17.0
     },
     {
       "date": "2026-08-05",
-      "cum_pnl": 5915.05,
-      "equity": 105915.05,
-      "drawdown_pct": 20.63
+      "cum_pnl": 14065.6,
+      "equity": 114065.6,
+      "drawdown_pct": 16.96
     },
     {
       "date": "2026-08-06",
-      "cum_pnl": 8057.93,
-      "equity": 108057.93,
-      "drawdown_pct": 19.03
+      "cum_pnl": 16208.48,
+      "equity": 116208.48,
+      "drawdown_pct": 15.4
     },
     {
       "date": "2026-08-07",
-      "cum_pnl": 7611.42,
-      "equity": 107611.42,
-      "drawdown_pct": 19.36
+      "cum_pnl": 15761.97,
+      "equity": 115761.97,
+      "drawdown_pct": 15.73
     },
     {
       "date": "2026-08-10",
-      "cum_pnl": 3338.12,
-      "equity": 103338.12,
-      "drawdown_pct": 22.56
-    },
-    {
-      "date": "2026-08-11",
-      "cum_pnl": 2288.45,
-      "equity": 102288.45,
-      "drawdown_pct": 23.35
-    },
-    {
-      "date": "2026-08-12",
-      "cum_pnl": 1007.46,
-      "equity": 101007.46,
-      "drawdown_pct": 24.31
-    },
-    {
-      "date": "2026-08-13",
-      "cum_pnl": 4216.08,
-      "equity": 104216.08,
-      "drawdown_pct": 21.9
-    },
-    {
-      "date": "2026-08-14",
-      "cum_pnl": 8300.18,
-      "equity": 108300.18,
+      "cum_pnl": 11488.67,
+      "equity": 111488.67,
       "drawdown_pct": 18.84
     },
     {
+      "date": "2026-08-11",
+      "cum_pnl": 10439.0,
+      "equity": 110439.0,
+      "drawdown_pct": 19.6
+    },
+    {
+      "date": "2026-08-12",
+      "cum_pnl": 9158.01,
+      "equity": 109158.01,
+      "drawdown_pct": 20.53
+    },
+    {
+      "date": "2026-08-13",
+      "cum_pnl": 12366.63,
+      "equity": 112366.63,
+      "drawdown_pct": 18.2
+    },
+    {
+      "date": "2026-08-14",
+      "cum_pnl": 16450.73,
+      "equity": 116450.73,
+      "drawdown_pct": 15.22
+    },
+    {
       "date": "2026-08-17",
-      "cum_pnl": 11818.84,
-      "equity": 111818.84,
-      "drawdown_pct": 16.21
+      "cum_pnl": 19969.39,
+      "equity": 119969.39,
+      "drawdown_pct": 12.66
     },
     {
       "date": "2026-08-18",
-      "cum_pnl": 11182.59,
-      "equity": 111182.59,
-      "drawdown_pct": 16.68
+      "cum_pnl": 19333.14,
+      "equity": 119333.14,
+      "drawdown_pct": 13.13
     },
     {
       "date": "2026-08-19",
-      "cum_pnl": 12914.41,
-      "equity": 112914.41,
-      "drawdown_pct": 15.39
-    },
-    {
-      "date": "2026-08-20",
-      "cum_pnl": 16175.71,
-      "equity": 116175.71,
-      "drawdown_pct": 12.94
-    },
-    {
-      "date": "2026-08-21",
-      "cum_pnl": 18796.35,
-      "equity": 118796.35,
-      "drawdown_pct": 10.98
-    },
-    {
-      "date": "2026-08-24",
-      "cum_pnl": 19284.49,
-      "equity": 119284.49,
-      "drawdown_pct": 10.61
-    },
-    {
-      "date": "2026-08-25",
-      "cum_pnl": 18697.93,
-      "equity": 118697.93,
-      "drawdown_pct": 11.05
-    },
-    {
-      "date": "2026-08-26",
-      "cum_pnl": 15325.79,
-      "equity": 115325.79,
-      "drawdown_pct": 13.58
-    },
-    {
-      "date": "2026-08-27",
-      "cum_pnl": 15745.2,
-      "equity": 115745.2,
-      "drawdown_pct": 13.26
-    },
-    {
-      "date": "2026-08-28",
-      "cum_pnl": 14191.81,
-      "equity": 114191.81,
-      "drawdown_pct": 14.43
-    },
-    {
-      "date": "2026-08-31",
-      "cum_pnl": 13799.71,
-      "equity": 113799.71,
-      "drawdown_pct": 14.72
-    },
-    {
-      "date": "2026-09-01",
-      "cum_pnl": 7861.32,
-      "equity": 107861.32,
-      "drawdown_pct": 19.17
-    },
-    {
-      "date": "2026-09-02",
-      "cum_pnl": 10618.48,
-      "equity": 110618.48,
-      "drawdown_pct": 17.11
-    },
-    {
-      "date": "2026-09-03",
-      "cum_pnl": 22466.59,
-      "equity": 122466.59,
-      "drawdown_pct": 8.23
-    },
-    {
-      "date": "2026-09-04",
-      "cum_pnl": 23409.09,
-      "equity": 123409.09,
-      "drawdown_pct": 7.52
-    },
-    {
-      "date": "2026-09-08",
-      "cum_pnl": 28378.74,
-      "equity": 128378.74,
-      "drawdown_pct": 3.8
-    },
-    {
-      "date": "2026-09-09",
-      "cum_pnl": 24136.77,
-      "equity": 124136.77,
-      "drawdown_pct": 6.98
-    },
-    {
-      "date": "2026-09-10",
-      "cum_pnl": 23147.8,
-      "equity": 123147.8,
-      "drawdown_pct": 7.72
-    },
-    {
-      "date": "2026-09-11",
-      "cum_pnl": 24698.62,
-      "equity": 124698.62,
-      "drawdown_pct": 6.56
-    },
-    {
-      "date": "2026-09-14",
-      "cum_pnl": 14582.96,
-      "equity": 114582.96,
-      "drawdown_pct": 14.14
-    },
-    {
-      "date": "2026-09-15",
-      "cum_pnl": 17604.08,
-      "equity": 117604.08,
+      "cum_pnl": 21064.96,
+      "equity": 121064.96,
       "drawdown_pct": 11.87
     },
     {
+      "date": "2026-08-20",
+      "cum_pnl": 24326.26,
+      "equity": 124326.26,
+      "drawdown_pct": 9.49
+    },
+    {
+      "date": "2026-08-21",
+      "cum_pnl": 26946.9,
+      "equity": 126946.9,
+      "drawdown_pct": 7.58
+    },
+    {
+      "date": "2026-08-24",
+      "cum_pnl": 27435.04,
+      "equity": 127435.04,
+      "drawdown_pct": 7.23
+    },
+    {
+      "date": "2026-08-25",
+      "cum_pnl": 26848.48,
+      "equity": 126848.48,
+      "drawdown_pct": 7.66
+    },
+    {
+      "date": "2026-08-26",
+      "cum_pnl": 23476.34,
+      "equity": 123476.34,
+      "drawdown_pct": 10.11
+    },
+    {
+      "date": "2026-08-27",
+      "cum_pnl": 23895.75,
+      "equity": 123895.75,
+      "drawdown_pct": 9.8
+    },
+    {
+      "date": "2026-08-28",
+      "cum_pnl": 22342.36,
+      "equity": 122342.36,
+      "drawdown_pct": 10.94
+    },
+    {
+      "date": "2026-08-31",
+      "cum_pnl": 21950.26,
+      "equity": 121950.26,
+      "drawdown_pct": 11.22
+    },
+    {
+      "date": "2026-09-01",
+      "cum_pnl": 16011.87,
+      "equity": 116011.87,
+      "drawdown_pct": 15.54
+    },
+    {
+      "date": "2026-09-02",
+      "cum_pnl": 18769.03,
+      "equity": 118769.03,
+      "drawdown_pct": 13.54
+    },
+    {
+      "date": "2026-09-03",
+      "cum_pnl": 30617.14,
+      "equity": 130617.14,
+      "drawdown_pct": 4.91
+    },
+    {
+      "date": "2026-09-04",
+      "cum_pnl": 31559.64,
+      "equity": 131559.64,
+      "drawdown_pct": 4.23
+    },
+    {
+      "date": "2026-09-08",
+      "cum_pnl": 36529.29,
+      "equity": 136529.29,
+      "drawdown_pct": 0.61
+    },
+    {
+      "date": "2026-09-09",
+      "cum_pnl": 32287.32,
+      "equity": 132287.32,
+      "drawdown_pct": 3.7
+    },
+    {
+      "date": "2026-09-10",
+      "cum_pnl": 31298.35,
+      "equity": 131298.35,
+      "drawdown_pct": 4.42
+    },
+    {
+      "date": "2026-09-11",
+      "cum_pnl": 32849.17,
+      "equity": 132849.17,
+      "drawdown_pct": 3.29
+    },
+    {
+      "date": "2026-09-14",
+      "cum_pnl": 22823.51,
+      "equity": 122823.51,
+      "drawdown_pct": 10.59
+    },
+    {
+      "date": "2026-09-15",
+      "cum_pnl": 26913.38,
+      "equity": 126913.38,
+      "drawdown_pct": 7.61
+    },
+    {
       "date": "2026-09-16",
-      "cum_pnl": 13996.91,
-      "equity": 113996.91,
-      "drawdown_pct": 14.57
+      "cum_pnl": 23306.21,
+      "equity": 123306.21,
+      "drawdown_pct": 10.23
     },
     {
       "date": "2026-09-17",
-      "cum_pnl": 12361.07,
-      "equity": 112361.07,
-      "drawdown_pct": 15.8
+      "cum_pnl": 22138.51,
+      "equity": 122138.51,
+      "drawdown_pct": 11.08
     },
     {
       "date": "2026-09-18",
-      "cum_pnl": 14826.95,
-      "equity": 114826.95,
-      "drawdown_pct": 13.95
+      "cum_pnl": 23294.37,
+      "equity": 123294.37,
+      "drawdown_pct": 10.24
     },
     {
       "date": "2026-09-21",
-      "cum_pnl": 9062.24,
-      "equity": 109062.24,
-      "drawdown_pct": 18.27
+      "cum_pnl": 20347.78,
+      "equity": 120347.78,
+      "drawdown_pct": 12.39
     },
     {
       "date": "2026-09-22",
-      "cum_pnl": 13777.36,
-      "equity": 113777.36,
-      "drawdown_pct": 14.74
+      "cum_pnl": 25062.9,
+      "equity": 125062.9,
+      "drawdown_pct": 8.96
     },
     {
       "date": "2026-09-23",
-      "cum_pnl": 19630.9,
-      "equity": 119630.9,
-      "drawdown_pct": 10.35
+      "cum_pnl": 30916.44,
+      "equity": 130916.44,
+      "drawdown_pct": 4.69
     },
     {
       "date": "2026-09-24",
-      "cum_pnl": 21099.55,
-      "equity": 121099.55,
-      "drawdown_pct": 9.25
+      "cum_pnl": 32385.09,
+      "equity": 132385.09,
+      "drawdown_pct": 3.62
     },
     {
       "date": "2026-09-25",
-      "cum_pnl": 24334.33,
-      "equity": 124334.33,
-      "drawdown_pct": 6.83
+      "cum_pnl": 35619.87,
+      "equity": 135619.87,
+      "drawdown_pct": 1.27
     },
     {
       "date": "2026-09-28",
-      "cum_pnl": 27263.65,
-      "equity": 127263.65,
-      "drawdown_pct": 4.63
+      "cum_pnl": 38549.19,
+      "equity": 138549.19,
+      "drawdown_pct": 0.0
     },
     {
       "date": "2026-09-29",
-      "cum_pnl": 31113.28,
-      "equity": 131113.28,
-      "drawdown_pct": 1.75
+      "cum_pnl": 42398.82,
+      "equity": 142398.82,
+      "drawdown_pct": 0.0
     },
     {
       "date": "2026-09-30",
-      "cum_pnl": 30722.58,
-      "equity": 130722.58,
-      "drawdown_pct": 2.04
+      "cum_pnl": 42008.12,
+      "equity": 142008.12,
+      "drawdown_pct": 0.27
     },
     {
       "date": "2026-10-01",
-      "cum_pnl": 33231.1,
-      "equity": 133231.1,
-      "drawdown_pct": 0.16
+      "cum_pnl": 44516.64,
+      "equity": 144516.64,
+      "drawdown_pct": 0.0
     },
     {
       "date": "2026-10-02",
-      "cum_pnl": 33862.14,
-      "equity": 133862.14,
+      "cum_pnl": 45147.68,
+      "equity": 145147.68,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-10-05",
-      "cum_pnl": 33930.31,
-      "equity": 133930.31,
+      "cum_pnl": 45215.85,
+      "equity": 145215.85,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-10-06",
-      "cum_pnl": 28958.58,
-      "equity": 128958.58,
-      "drawdown_pct": 3.71
+      "cum_pnl": 40244.12,
+      "equity": 140244.12,
+      "drawdown_pct": 3.42
     },
     {
       "date": "2026-10-07",
-      "cum_pnl": 30039.48,
-      "equity": 130039.48,
-      "drawdown_pct": 2.91
+      "cum_pnl": 41325.02,
+      "equity": 141325.02,
+      "drawdown_pct": 2.68
     },
     {
       "date": "2026-10-08",
-      "cum_pnl": 32241.79,
-      "equity": 132241.79,
-      "drawdown_pct": 1.26
+      "cum_pnl": 43527.33,
+      "equity": 143527.33,
+      "drawdown_pct": 1.16
     },
     {
       "date": "2026-10-09",
-      "cum_pnl": 31366.73,
-      "equity": 131366.73,
-      "drawdown_pct": 1.91
+      "cum_pnl": 42652.27,
+      "equity": 142652.27,
+      "drawdown_pct": 1.77
     },
     {
       "date": "2026-10-12",
-      "cum_pnl": 33533.86,
-      "equity": 133533.86,
-      "drawdown_pct": 0.3
+      "cum_pnl": 44819.4,
+      "equity": 144819.4,
+      "drawdown_pct": 0.27
     },
     {
       "date": "2026-10-13",
-      "cum_pnl": 33254.05,
-      "equity": 133254.05,
-      "drawdown_pct": 0.5
+      "cum_pnl": 44539.59,
+      "equity": 144539.59,
+      "drawdown_pct": 0.47
     },
     {
       "date": "2026-10-14",
-      "cum_pnl": 33856.79,
-      "equity": 133856.79,
+      "cum_pnl": 45142.33,
+      "equity": 145142.33,
       "drawdown_pct": 0.05
     },
     {
       "date": "2026-10-15",
-      "cum_pnl": 31295.59,
-      "equity": 131295.59,
-      "drawdown_pct": 1.97
+      "cum_pnl": 42395.13,
+      "equity": 142395.13,
+      "drawdown_pct": 1.94
     },
     {
       "date": "2026-10-16",
-      "cum_pnl": 18941.0,
-      "equity": 118941.0,
-      "drawdown_pct": 11.19
+      "cum_pnl": 30226.54,
+      "equity": 130226.54,
+      "drawdown_pct": 10.32
     },
     {
       "date": "2026-10-19",
-      "cum_pnl": 18759.51,
-      "equity": 118759.51,
-      "drawdown_pct": 11.33
+      "cum_pnl": 30045.05,
+      "equity": 130045.05,
+      "drawdown_pct": 10.45
     },
     {
       "date": "2026-10-20",
-      "cum_pnl": 12184.82,
-      "equity": 112184.82,
-      "drawdown_pct": 16.24
+      "cum_pnl": 23470.36,
+      "equity": 123470.36,
+      "drawdown_pct": 14.97
     },
     {
       "date": "2026-10-21",
-      "cum_pnl": 8644.13,
-      "equity": 108644.13,
-      "drawdown_pct": 18.88
+      "cum_pnl": 19929.67,
+      "equity": 119929.67,
+      "drawdown_pct": 17.41
     },
     {
       "date": "2026-10-22",
-      "cum_pnl": 17298.08,
-      "equity": 117298.08,
-      "drawdown_pct": 12.42
+      "cum_pnl": 28583.62,
+      "equity": 128583.62,
+      "drawdown_pct": 11.45
     },
     {
       "date": "2026-10-23",
-      "cum_pnl": 28054.51,
-      "equity": 128054.51,
-      "drawdown_pct": 4.39
+      "cum_pnl": 39340.05,
+      "equity": 139340.05,
+      "drawdown_pct": 4.05
     },
     {
       "date": "2026-10-26",
-      "cum_pnl": 28014.43,
-      "equity": 128014.43,
-      "drawdown_pct": 4.42
+      "cum_pnl": 39299.97,
+      "equity": 139299.97,
+      "drawdown_pct": 4.07
     },
     {
       "date": "2026-10-27",
-      "cum_pnl": 24557.61,
-      "equity": 124557.61,
-      "drawdown_pct": 7.0
+      "cum_pnl": 35843.15,
+      "equity": 135843.15,
+      "drawdown_pct": 6.45
     },
     {
       "date": "2026-10-28",
-      "cum_pnl": 25115.26,
-      "equity": 125115.26,
-      "drawdown_pct": 6.58
+      "cum_pnl": 36400.8,
+      "equity": 136400.8,
+      "drawdown_pct": 6.07
     },
     {
       "date": "2026-10-29",
-      "cum_pnl": 29764.43,
-      "equity": 129764.43,
-      "drawdown_pct": 3.11
+      "cum_pnl": 41049.97,
+      "equity": 141049.97,
+      "drawdown_pct": 2.87
     },
     {
       "date": "2026-10-30",
-      "cum_pnl": 41169.8,
-      "equity": 141169.8,
+      "cum_pnl": 52455.34,
+      "equity": 152455.34,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-11-02",
-      "cum_pnl": 32581.91,
-      "equity": 132581.91,
-      "drawdown_pct": 6.08
+      "cum_pnl": 43867.45,
+      "equity": 143867.45,
+      "drawdown_pct": 5.63
     },
     {
       "date": "2026-11-03",
-      "cum_pnl": 36922.25,
-      "equity": 136922.25,
-      "drawdown_pct": 3.01
+      "cum_pnl": 48207.79,
+      "equity": 148207.79,
+      "drawdown_pct": 2.79
     },
     {
       "date": "2026-11-04",
-      "cum_pnl": 27606.43,
-      "equity": 127606.43,
-      "drawdown_pct": 9.61
+      "cum_pnl": 38881.97,
+      "equity": 138881.97,
+      "drawdown_pct": 8.9
     },
     {
       "date": "2026-11-05",
-      "cum_pnl": 37490.14,
-      "equity": 137490.14,
-      "drawdown_pct": 2.61
+      "cum_pnl": 48769.68,
+      "equity": 148769.68,
+      "drawdown_pct": 2.42
     },
     {
       "date": "2026-11-06",
-      "cum_pnl": 43667.37,
-      "equity": 143667.37,
+      "cum_pnl": 54946.91,
+      "equity": 154946.91,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-11-09",
-      "cum_pnl": 36388.03,
-      "equity": 136388.03,
-      "drawdown_pct": 5.07
+      "cum_pnl": 47667.57,
+      "equity": 147667.57,
+      "drawdown_pct": 4.7
     },
     {
       "date": "2026-11-10",
-      "cum_pnl": 34961.02,
-      "equity": 134961.02,
-      "drawdown_pct": 6.06
+      "cum_pnl": 46240.56,
+      "equity": 146240.56,
+      "drawdown_pct": 5.62
     },
     {
       "date": "2026-11-11",
-      "cum_pnl": 32513.36,
-      "equity": 132513.36,
-      "drawdown_pct": 7.76
+      "cum_pnl": 43792.9,
+      "equity": 143792.9,
+      "drawdown_pct": 7.2
     },
     {
       "date": "2026-11-12",
-      "cum_pnl": 36308.87,
-      "equity": 136308.87,
-      "drawdown_pct": 5.12
+      "cum_pnl": 47588.41,
+      "equity": 147588.41,
+      "drawdown_pct": 4.75
     },
     {
       "date": "2026-11-13",
-      "cum_pnl": 33571.26,
-      "equity": 133571.26,
-      "drawdown_pct": 7.03
+      "cum_pnl": 44850.8,
+      "equity": 144850.8,
+      "drawdown_pct": 6.52
     },
     {
       "date": "2026-11-16",
-      "cum_pnl": 32526.86,
-      "equity": 132526.86,
-      "drawdown_pct": 7.75
+      "cum_pnl": 43806.4,
+      "equity": 143806.4,
+      "drawdown_pct": 7.19
     },
     {
       "date": "2026-11-17",
-      "cum_pnl": 29398.26,
-      "equity": 129398.26,
-      "drawdown_pct": 9.93
+      "cum_pnl": 40677.8,
+      "equity": 140677.8,
+      "drawdown_pct": 9.21
     },
     {
       "date": "2026-11-18",
-      "cum_pnl": 27997.76,
-      "equity": 127997.76,
-      "drawdown_pct": 10.91
+      "cum_pnl": 37784.17,
+      "equity": 137784.17,
+      "drawdown_pct": 11.08
     },
     {
       "date": "2026-11-19",
-      "cum_pnl": 24141.74,
-      "equity": 124141.74,
-      "drawdown_pct": 13.59
+      "cum_pnl": 33430.66,
+      "equity": 133430.66,
+      "drawdown_pct": 13.89
     },
     {
       "date": "2026-11-20",
-      "cum_pnl": 25418.26,
-      "equity": 125418.26,
-      "drawdown_pct": 12.7
+      "cum_pnl": 34707.18,
+      "equity": 134707.18,
+      "drawdown_pct": 13.06
     },
     {
       "date": "2026-11-23",
-      "cum_pnl": 32805.26,
-      "equity": 132805.26,
-      "drawdown_pct": 7.56
+      "cum_pnl": 42094.18,
+      "equity": 142094.18,
+      "drawdown_pct": 8.29
     },
     {
       "date": "2026-11-24",
-      "cum_pnl": 27430.56,
-      "equity": 127430.56,
-      "drawdown_pct": 11.3
+      "cum_pnl": 36719.48,
+      "equity": 136719.48,
+      "drawdown_pct": 11.76
     },
     {
       "date": "2026-11-25",
-      "cum_pnl": 26274.45,
-      "equity": 126274.45,
-      "drawdown_pct": 12.11
+      "cum_pnl": 34344.62,
+      "equity": 134344.62,
+      "drawdown_pct": 13.3
     },
     {
       "date": "2026-11-27",
-      "cum_pnl": 28709.7,
-      "equity": 128709.7,
-      "drawdown_pct": 10.41
+      "cum_pnl": 36777.82,
+      "equity": 136777.82,
+      "drawdown_pct": 11.73
     },
     {
       "date": "2026-11-30",
-      "cum_pnl": 31568.56,
-      "equity": 131568.56,
-      "drawdown_pct": 8.42
+      "cum_pnl": 39353.18,
+      "equity": 139353.18,
+      "drawdown_pct": 10.06
     },
     {
       "date": "2026-12-01",
-      "cum_pnl": 28872.08,
-      "equity": 128872.08,
-      "drawdown_pct": 10.3
+      "cum_pnl": 36656.7,
+      "equity": 136656.7,
+      "drawdown_pct": 11.8
     },
     {
       "date": "2026-12-02",
-      "cum_pnl": 29859.63,
-      "equity": 129859.63,
-      "drawdown_pct": 9.61
+      "cum_pnl": 37644.25,
+      "equity": 137644.25,
+      "drawdown_pct": 11.17
     },
     {
       "date": "2026-12-03",
-      "cum_pnl": 30603.6,
-      "equity": 130603.6,
-      "drawdown_pct": 9.09
+      "cum_pnl": 38388.22,
+      "equity": 138388.22,
+      "drawdown_pct": 10.69
     },
     {
       "date": "2026-12-04",
-      "cum_pnl": 34116.03,
-      "equity": 134116.03,
-      "drawdown_pct": 6.65
+      "cum_pnl": 41900.65,
+      "equity": 141900.65,
+      "drawdown_pct": 8.42
     },
     {
       "date": "2026-12-07",
-      "cum_pnl": 35646.27,
-      "equity": 135646.27,
-      "drawdown_pct": 5.58
+      "cum_pnl": 43430.89,
+      "equity": 143430.89,
+      "drawdown_pct": 7.43
     },
     {
       "date": "2026-12-08",
-      "cum_pnl": 34966.11,
-      "equity": 134966.11,
-      "drawdown_pct": 6.06
+      "cum_pnl": 42750.73,
+      "equity": 142750.73,
+      "drawdown_pct": 7.87
     },
     {
       "date": "2026-12-09",
-      "cum_pnl": 31282.82,
-      "equity": 131282.82,
-      "drawdown_pct": 8.62
+      "cum_pnl": 39067.44,
+      "equity": 139067.44,
+      "drawdown_pct": 10.25
     },
     {
       "date": "2026-12-10",
-      "cum_pnl": 38567.27,
-      "equity": 138567.27,
-      "drawdown_pct": 3.55
+      "cum_pnl": 46351.89,
+      "equity": 146351.89,
+      "drawdown_pct": 5.55
     },
     {
       "date": "2026-12-11",
-      "cum_pnl": 37759.5,
-      "equity": 137759.5,
-      "drawdown_pct": 4.11
+      "cum_pnl": 45544.12,
+      "equity": 145544.12,
+      "drawdown_pct": 6.07
     },
     {
       "date": "2026-12-14",
-      "cum_pnl": 42879.88,
-      "equity": 142879.88,
-      "drawdown_pct": 0.55
+      "cum_pnl": 50664.5,
+      "equity": 150664.5,
+      "drawdown_pct": 2.76
     },
     {
       "date": "2026-12-15",
-      "cum_pnl": 44689.49,
-      "equity": 144689.49,
-      "drawdown_pct": 0.0
+      "cum_pnl": 53257.59,
+      "equity": 153257.59,
+      "drawdown_pct": 1.09
     }
   ],
   "recent_trades": [
     {
-      "id": "pt_RTY_Brad_20261214_463",
+      "id": "pt_RTY_Brad_20261214_465",
       "symbol": "RTY",
       "symbol_name": "Micro E-mini Russell 2000 (M2K)",
       "strategy": "The Bradman",
@@ -941,22 +941,22 @@
       "profit_target": 2595.3758,
       "point_value": 5.0,
       "status": "OPEN",
-      "current_price": 2655.3999,
+      "current_price": 2653.3,
       "duration_days": 1,
       "initial_risk": 1796.78,
       "entry_session": "US",
       "created_at": "2026-12-14T14:00:00Z",
       "updated_at": "2026-12-15T20:00:00Z",
-      "gross_pnl": 968.01,
+      "gross_pnl": 1052.0,
       "commission": 4.8,
       "slippage": 2.0,
       "fees_and_slippage": 6.8,
-      "unrealized_pnl": 961.21,
+      "unrealized_pnl": 1045.2,
       "realized_pnl": 0.0,
-      "return_pct": 0.9
+      "return_pct": 0.98
     },
     {
-      "id": "pt_YM_Brad_20261214_464",
+      "id": "pt_YM_Brad_20261214_466",
       "symbol": "YM",
       "symbol_name": "Micro E-mini Dow Jones (MYM)",
       "strategy": "The Bradman",
@@ -968,22 +968,22 @@
       "profit_target": 49903.395,
       "point_value": 0.5,
       "status": "OPEN",
-      "current_price": 49270.0,
+      "current_price": 49099.0,
       "duration_days": 1,
       "initial_risk": 1759.86,
       "entry_session": "DAILY",
       "created_at": "2026-12-14T13:30:00Z",
       "updated_at": "2026-12-15T20:00:00Z",
-      "gross_pnl": 1716.25,
+      "gross_pnl": 1288.75,
       "commission": 3.0,
       "slippage": 1.25,
       "fees_and_slippage": 4.25,
-      "unrealized_pnl": 1712.0,
+      "unrealized_pnl": 1284.5,
       "realized_pnl": 0.0,
-      "return_pct": 1.41
+      "return_pct": 1.06
     },
     {
-      "id": "pt_ZB_Brad_20261214_465",
+      "id": "pt_ZB_Brad_20261214_467",
       "symbol": "ZB",
       "symbol_name": "30-Year T-Bond Futures",
       "strategy": "The Bradman",
@@ -995,22 +995,22 @@
       "profit_target": 107.3436,
       "point_value": 1000.0,
       "status": "OPEN",
-      "current_price": 108.1562,
+      "current_price": 108.0938,
       "duration_days": 1,
       "initial_risk": 1550.21,
       "entry_session": "DAILY",
       "created_at": "2026-12-14T13:30:00Z",
       "updated_at": "2026-12-15T20:00:00Z",
-      "gross_pnl": 1281.3,
+      "gross_pnl": 1406.3,
       "commission": 2.5,
       "slippage": 3.12,
       "fees_and_slippage": 5.62,
-      "unrealized_pnl": 1275.68,
+      "unrealized_pnl": 1400.68,
       "realized_pnl": 0.0,
-      "return_pct": 0.59
+      "return_pct": 0.65
     },
     {
-      "id": "pt_NG_Tren_20261210_460",
+      "id": "pt_NG_Tren_20261210_462",
       "symbol": "NG",
       "symbol_name": "E-mini Natural Gas (QG)",
       "strategy": "Trendorama",
@@ -1022,21 +1022,21 @@
       "profit_target": 4.6222,
       "point_value": 2500.0,
       "status": "OPEN",
-      "current_price": 3.891,
+      "current_price": 3.925,
       "duration_days": 5,
       "initial_risk": 1493.62,
       "created_at": "2026-12-10T13:30:00Z",
       "updated_at": "2026-12-15T20:00:00Z",
-      "gross_pnl": 825.0,
+      "gross_pnl": 995.0,
       "commission": 2.5,
       "slippage": 2.5,
       "fees_and_slippage": 5.0,
-      "unrealized_pnl": 820.0,
+      "unrealized_pnl": 990.0,
       "realized_pnl": 0.0,
-      "return_pct": 4.43
+      "return_pct": 5.34
     },
     {
-      "id": "pt_6B_Tren_20261210_461",
+      "id": "pt_6B_Tren_20261210_463",
       "symbol": "6B",
       "symbol_name": "Micro British Pound (M6B)",
       "strategy": "Trendorama",
@@ -1048,21 +1048,21 @@
       "profit_target": 1.2597,
       "point_value": 6250.0,
       "status": "OPEN",
-      "current_price": 1.2841,
+      "current_price": 1.2826,
       "duration_days": 5,
       "initial_risk": 1947.32,
       "created_at": "2026-12-10T13:30:00Z",
       "updated_at": "2026-12-15T20:00:00Z",
-      "gross_pnl": 1413.74,
+      "gross_pnl": 1685.62,
       "commission": 2.0,
       "slippage": 2.48,
       "fees_and_slippage": 4.48,
-      "unrealized_pnl": 1409.26,
+      "unrealized_pnl": 1681.14,
       "realized_pnl": 0.0,
-      "return_pct": 0.6
+      "return_pct": 0.72
     },
     {
-      "id": "pt_6E_Tren_20261204_452",
+      "id": "pt_6E_Tren_20261204_454",
       "symbol": "6E",
       "symbol_name": "Micro Euro FX (M6E)",
       "strategy": "Trendorama",
@@ -1074,21 +1074,21 @@
       "profit_target": 1.0531,
       "point_value": 12500.0,
       "status": "OPEN",
-      "current_price": 1.078,
+      "current_price": 1.0778,
       "duration_days": 11,
       "initial_risk": 1983.59,
       "created_at": "2026-12-04T13:30:00Z",
       "updated_at": "2026-12-15T20:00:00Z",
-      "gross_pnl": 658.76,
+      "gross_pnl": 701.24,
       "commission": 2.0,
       "slippage": 2.48,
       "fees_and_slippage": 4.48,
-      "unrealized_pnl": 654.28,
+      "unrealized_pnl": 696.76,
       "realized_pnl": 0.0,
-      "return_pct": 0.29
+      "return_pct": 0.31
     },
     {
-      "id": "pt_CL_Tren_20261120_422",
+      "id": "pt_CL_Tren_20261120_424",
       "symbol": "CL",
       "symbol_name": "Micro WTI Crude Oil (MCL)",
       "strategy": "Trendorama",
@@ -1100,21 +1100,21 @@
       "profit_target": 63.1831,
       "point_value": 100.0,
       "status": "OPEN",
-      "current_price": 77.68,
+      "current_price": 76.75,
       "duration_days": 25,
       "initial_risk": 1878.69,
       "created_at": "2026-11-20T13:30:00Z",
       "updated_at": "2026-12-15T20:00:00Z",
-      "gross_pnl": 1287.0,
+      "gross_pnl": 1566.0,
       "commission": 2.25,
       "slippage": 1.5,
       "fees_and_slippage": 3.75,
-      "unrealized_pnl": 1283.25,
+      "unrealized_pnl": 1562.25,
       "realized_pnl": 0.0,
-      "return_pct": 5.23
+      "return_pct": 6.37
     },
     {
-      "id": "pt_SI_Linda_20261215_466",
+      "id": "pt_SI_Linda_20261215_468",
       "symbol": "SI",
       "symbol_name": "Micro Silver Futures (SIL)",
       "strategy": "The Linda",
@@ -1127,22 +1127,22 @@
       "point_value": 1000.0,
       "status": "EOD_EXIT",
       "exit_date": "2026-12-15",
-      "exit_price": 42.865,
-      "current_price": 42.865,
+      "exit_price": 42.76,
+      "current_price": 42.76,
       "duration_days": 0,
       "initial_risk": 2070.41,
       "created_at": "2026-12-15T13:30:00Z",
       "updated_at": "2026-12-15T20:00:00Z",
-      "gross_pnl": 835.0,
+      "gross_pnl": 730.0,
       "commission": 1.5,
       "slippage": 2.5,
       "fees_and_slippage": 4.0,
-      "realized_pnl": 831.0,
+      "realized_pnl": 726.0,
       "unrealized_pnl": 0.0,
-      "return_pct": 1.99
+      "return_pct": 1.74
     },
     {
-      "id": "pt_ZN_Linda_20261215_467",
+      "id": "pt_ZN_Linda_20261215_469",
       "symbol": "ZN",
       "symbol_name": "10-Year T-Note Futures",
       "strategy": "The Linda",
@@ -1155,22 +1155,22 @@
       "point_value": 1000.0,
       "status": "EOD_EXIT",
       "exit_date": "2026-12-15",
-      "exit_price": 106.9062,
-      "current_price": 106.9062,
+      "exit_price": 106.8594,
+      "current_price": 106.8594,
       "duration_days": 0,
       "initial_risk": 1906.29,
       "created_at": "2026-12-15T13:30:00Z",
       "updated_at": "2026-12-15T20:00:00Z",
-      "gross_pnl": 281.25,
+      "gross_pnl": 421.88,
       "commission": 7.5,
       "slippage": 4.68,
       "fees_and_slippage": 12.18,
-      "realized_pnl": 269.07,
+      "realized_pnl": 409.7,
       "unrealized_pnl": 0.0,
-      "return_pct": 0.09
+      "return_pct": 0.13
     },
     {
-      "id": "pt_ZB_Brad_20261211_462",
+      "id": "pt_ZB_Brad_20261211_464",
       "symbol": "ZB",
       "symbol_name": "30-Year T-Bond Futures",
       "strategy": "The Bradman",
@@ -1199,7 +1199,7 @@
       "exit_date": "2026-12-14"
     },
     {
-      "id": "pt_GC_Wisely_20261210_459",
+      "id": "pt_GC_Wisely_20261210_461",
       "symbol": "GC",
       "symbol_name": "Micro Gold Futures (MGC)",
       "strategy": "YouHaveChosenWisely",
@@ -1211,23 +1211,23 @@
       "profit_target": 3467.5513,
       "point_value": 10.0,
       "status": "TIME_EXIT",
-      "current_price": 3723.3,
+      "current_price": 3703.0,
       "duration_days": 5,
       "initial_risk": 1391.24,
       "created_at": "2026-12-10T13:30:00Z",
       "updated_at": "2026-12-15T20:00:00Z",
-      "gross_pnl": 225.0,
+      "gross_pnl": 428.0,
       "commission": 1.5,
       "slippage": 1.0,
       "fees_and_slippage": 2.5,
       "unrealized_pnl": 0.0,
-      "realized_pnl": 222.5,
-      "return_pct": 0.6,
-      "exit_price": 3723.3,
+      "realized_pnl": 425.5,
+      "return_pct": 1.14,
+      "exit_price": 3703.0,
       "exit_date": "2026-12-15"
     },
     {
-      "id": "pt_ZB_Brad_20261209_458",
+      "id": "pt_ZB_Brad_20261209_460",
       "symbol": "ZB",
       "symbol_name": "30-Year T-Bond Futures",
       "strategy": "The Bradman",
@@ -1256,7 +1256,7 @@
       "exit_date": "2026-12-11"
     },
     {
-      "id": "pt_6B_Brad_20261209_457",
+      "id": "pt_6B_Brad_20261209_459",
       "symbol": "6B",
       "symbol_name": "Micro British Pound (M6B)",
       "strategy": "The Bradman",
@@ -1285,7 +1285,7 @@
       "exit_date": "2026-12-10"
     },
     {
-      "id": "pt_ES_Wisely_20261208_455",
+      "id": "pt_ES_Wisely_20261208_457",
       "symbol": "ES",
       "symbol_name": "Micro E-mini S&P 500 (MES)",
       "strategy": "YouHaveChosenWisely",
@@ -1313,7 +1313,7 @@
       "exit_date": "2026-12-14"
     },
     {
-      "id": "pt_NQ_Wisely_20261208_456",
+      "id": "pt_NQ_Wisely_20261208_458",
       "symbol": "NQ",
       "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
       "strategy": "YouHaveChosenWisely",
@@ -1341,7 +1341,7 @@
       "exit_date": "2026-12-14"
     },
     {
-      "id": "pt_GC_Brad_20261207_453",
+      "id": "pt_GC_Brad_20261207_455",
       "symbol": "GC",
       "symbol_name": "Micro Gold Futures (MGC)",
       "strategy": "The Bradman",
@@ -1370,7 +1370,7 @@
       "exit_date": "2026-12-10"
     },
     {
-      "id": "pt_ZB_Brad_20261207_454",
+      "id": "pt_ZB_Brad_20261207_456",
       "symbol": "ZB",
       "symbol_name": "30-Year T-Bond Futures",
       "strategy": "The Bradman",
@@ -1399,7 +1399,7 @@
       "exit_date": "2026-12-09"
     },
     {
-      "id": "pt_GC_Brad_20261204_451",
+      "id": "pt_GC_Brad_20261204_453",
       "symbol": "GC",
       "symbol_name": "Micro Gold Futures (MGC)",
       "strategy": "The Bradman",
@@ -1428,7 +1428,7 @@
       "exit_date": "2026-12-07"
     },
     {
-      "id": "pt_NG_Tren_20261203_450",
+      "id": "pt_NG_Tren_20261203_452",
       "symbol": "NG",
       "symbol_name": "E-mini Natural Gas (QG)",
       "strategy": "Trendorama",
@@ -1456,7 +1456,7 @@
       "exit_date": "2026-12-10"
     },
     {
-      "id": "pt_ES_Wisely_20261203_447",
+      "id": "pt_ES_Wisely_20261203_449",
       "symbol": "ES",
       "symbol_name": "Micro E-mini S&P 500 (MES)",
       "strategy": "YouHaveChosenWisely",
@@ -1484,7 +1484,7 @@
       "exit_date": "2026-12-08"
     },
     {
-      "id": "pt_NQ_Wisely_20261203_448",
+      "id": "pt_NQ_Wisely_20261203_450",
       "symbol": "NQ",
       "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
       "strategy": "YouHaveChosenWisely",
@@ -1512,7 +1512,7 @@
       "exit_date": "2026-12-08"
     },
     {
-      "id": "pt_GC_Wisely_20261203_449",
+      "id": "pt_GC_Wisely_20261203_451",
       "symbol": "GC",
       "symbol_name": "Micro Gold Futures (MGC)",
       "strategy": "YouHaveChosenWisely",
@@ -1540,7 +1540,7 @@
       "exit_date": "2026-12-04"
     },
     {
-      "id": "pt_ZB_Brad_20261202_446",
+      "id": "pt_ZB_Brad_20261202_448",
       "symbol": "ZB",
       "symbol_name": "30-Year T-Bond Futures",
       "strategy": "The Bradman",
@@ -1569,7 +1569,7 @@
       "exit_date": "2026-12-07"
     },
     {
-      "id": "pt_ES_Wisely_20261202_444",
+      "id": "pt_ES_Wisely_20261202_446",
       "symbol": "ES",
       "symbol_name": "Micro E-mini S&P 500 (MES)",
       "strategy": "YouHaveChosenWisely",
@@ -1597,7 +1597,7 @@
       "exit_date": "2026-12-03"
     },
     {
-      "id": "pt_NQ_Wisely_20261202_445",
+      "id": "pt_NQ_Wisely_20261202_447",
       "symbol": "NQ",
       "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
       "strategy": "YouHaveChosenWisely",
@@ -1625,7 +1625,7 @@
       "exit_date": "2026-12-03"
     },
     {
-      "id": "pt_GC_Brad_20261130_441",
+      "id": "pt_GC_Brad_20261130_443",
       "symbol": "GC",
       "symbol_name": "Micro Gold Futures (MGC)",
       "strategy": "The Bradman",
@@ -1654,7 +1654,7 @@
       "exit_date": "2026-12-03"
     },
     {
-      "id": "pt_NG_Brad_20261130_442",
+      "id": "pt_NG_Brad_20261130_444",
       "symbol": "NG",
       "symbol_name": "E-mini Natural Gas (QG)",
       "strategy": "The Bradman",
@@ -1683,7 +1683,7 @@
       "exit_date": "2026-12-03"
     },
     {
-      "id": "pt_ZB_Brad_20261130_443",
+      "id": "pt_ZB_Brad_20261130_445",
       "symbol": "ZB",
       "symbol_name": "30-Year T-Bond Futures",
       "strategy": "The Bradman",
@@ -1712,7 +1712,7 @@
       "exit_date": "2026-12-02"
     },
     {
-      "id": "pt_ES_Wisely_20261127_438",
+      "id": "pt_ES_Wisely_20261127_440",
       "symbol": "ES",
       "symbol_name": "Micro E-mini S&P 500 (MES)",
       "strategy": "YouHaveChosenWisely",
@@ -1740,7 +1740,7 @@
       "exit_date": "2026-12-02"
     },
     {
-      "id": "pt_NQ_Wisely_20261127_439",
+      "id": "pt_NQ_Wisely_20261127_441",
       "symbol": "NQ",
       "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
       "strategy": "YouHaveChosenWisely",
@@ -1768,16 +1768,16 @@
       "exit_date": "2026-12-02"
     },
     {
-      "id": "pt_GC_Brad_20261127_440",
+      "id": "pt_GC_Brad_20261127_442",
       "symbol": "GC",
       "symbol_name": "Micro Gold Futures (MGC)",
       "strategy": "The Bradman",
       "side": "short",
       "entry_date": "2026-11-27",
-      "entry_price": 3674.7,
+      "entry_price": 3674.6001,
       "qty": 2,
-      "stop_loss": 3759.6165,
-      "profit_target": 3515.4814,
+      "stop_loss": 3759.5167,
+      "profit_target": 3515.3815,
       "point_value": 10.0,
       "status": "TIME_EXIT",
       "current_price": 3665.8,
@@ -1786,18 +1786,18 @@
       "entry_session": "US",
       "created_at": "2026-11-27T17:30:00Z",
       "updated_at": "2026-11-30T20:00:00Z",
-      "gross_pnl": 178.0,
+      "gross_pnl": 176.0,
       "commission": 3.0,
       "slippage": 2.0,
       "fees_and_slippage": 5.0,
       "unrealized_pnl": 0.0,
-      "realized_pnl": 173.0,
+      "realized_pnl": 171.0,
       "return_pct": 0.24,
       "exit_price": 3665.8,
       "exit_date": "2026-11-30"
     },
     {
-      "id": "pt_ZB_Brad_20261125_436",
+      "id": "pt_ZB_Brad_20261125_438",
       "symbol": "ZB",
       "symbol_name": "30-Year T-Bond Futures",
       "strategy": "The Bradman",
@@ -1826,36 +1826,36 @@
       "exit_date": "2026-11-30"
     },
     {
-      "id": "pt_ZN_Brad_20261125_437",
+      "id": "pt_ZN_Brad_20261125_439",
       "symbol": "ZN",
       "symbol_name": "10-Year T-Note Futures",
       "strategy": "The Bradman",
       "side": "short",
       "entry_date": "2026-11-25",
-      "entry_price": 107.4609,
+      "entry_price": 107.1562,
       "qty": 4,
-      "stop_loss": 107.9529,
-      "profit_target": 106.5385,
+      "stop_loss": 107.6386,
+      "profit_target": 106.2518,
       "point_value": 1000.0,
-      "status": "HIT_TARGET",
+      "status": "TIME_EXIT",
       "current_price": 106.6094,
       "duration_days": 5,
-      "initial_risk": 1967.94,
-      "entry_session": "DAILY",
-      "created_at": "2026-11-25T13:30:00Z",
+      "initial_risk": 1929.41,
+      "entry_session": "US",
+      "created_at": "2026-11-25T17:00:00Z",
       "updated_at": "2026-11-30T20:00:00Z",
-      "gross_pnl": 3689.6,
+      "gross_pnl": 2187.3,
       "commission": 10.0,
       "slippage": 6.24,
       "fees_and_slippage": 16.24,
       "unrealized_pnl": 0.0,
-      "realized_pnl": 3673.36,
-      "return_pct": 0.86,
-      "exit_price": 106.5385,
+      "realized_pnl": 2171.06,
+      "return_pct": 0.51,
+      "exit_price": 106.6094,
       "exit_date": "2026-11-30"
     },
     {
-      "id": "pt_GC_Tren_20261125_435",
+      "id": "pt_GC_Tren_20261125_437",
       "symbol": "GC",
       "symbol_name": "Micro Gold Futures (MGC)",
       "strategy": "Trendorama",
@@ -1883,7 +1883,7 @@
       "exit_date": "2026-11-27"
     },
     {
-      "id": "pt_RTY_Brad_20261124_432",
+      "id": "pt_RTY_Brad_20261124_434",
       "symbol": "RTY",
       "symbol_name": "Micro E-mini Russell 2000 (M2K)",
       "strategy": "The Bradman",
@@ -1912,7 +1912,7 @@
       "exit_date": "2026-11-27"
     },
     {
-      "id": "pt_YM_Brad_20261124_433",
+      "id": "pt_YM_Brad_20261124_435",
       "symbol": "YM",
       "symbol_name": "Micro E-mini Dow Jones (MYM)",
       "strategy": "The Bradman",
@@ -1941,7 +1941,7 @@
       "exit_date": "2026-11-27"
     },
     {
-      "id": "pt_ZN_THTC_20261124_434",
+      "id": "pt_ZN_THTC_20261124_436",
       "symbol": "ZN",
       "symbol_name": "10-Year T-Note Futures",
       "strategy": "TooHot TooCold",
@@ -1969,7 +1969,7 @@
       "exit_date": "2026-11-25"
     },
     {
-      "id": "pt_6B_Tren_20261123_430",
+      "id": "pt_6B_Tren_20261123_432",
       "symbol": "6B",
       "symbol_name": "Micro British Pound (M6B)",
       "strategy": "Trendorama",
@@ -1997,7 +1997,7 @@
       "exit_date": "2026-12-09"
     },
     {
-      "id": "pt_ZB_Brad_20261123_431",
+      "id": "pt_ZB_Brad_20261123_433",
       "symbol": "ZB",
       "symbol_name": "30-Year T-Bond Futures",
       "strategy": "The Bradman",
@@ -2026,7 +2026,7 @@
       "exit_date": "2026-11-25"
     },
     {
-      "id": "pt_NG_Brad_20261123_429",
+      "id": "pt_NG_Brad_20261123_431",
       "symbol": "NG",
       "symbol_name": "E-mini Natural Gas (QG)",
       "strategy": "The Bradman",
@@ -2055,7 +2055,7 @@
       "exit_date": "2026-11-24"
     },
     {
-      "id": "pt_ES_Linda_20261123_425",
+      "id": "pt_ES_Linda_20261123_427",
       "symbol": "ES",
       "symbol_name": "Micro E-mini S&P 500 (MES)",
       "strategy": "The Linda",
@@ -2083,7 +2083,7 @@
       "return_pct": 3.3
     },
     {
-      "id": "pt_NQ_Linda_20261123_426",
+      "id": "pt_NQ_Linda_20261123_428",
       "symbol": "NQ",
       "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
       "strategy": "The Linda",
@@ -2111,7 +2111,7 @@
       "return_pct": 4.88
     },
     {
-      "id": "pt_RTY_Linda_20261123_427",
+      "id": "pt_RTY_Linda_20261123_429",
       "symbol": "RTY",
       "symbol_name": "Micro E-mini Russell 2000 (M2K)",
       "strategy": "The Linda",
@@ -2139,7 +2139,7 @@
       "return_pct": 2.12
     },
     {
-      "id": "pt_YM_Linda_20261123_428",
+      "id": "pt_YM_Linda_20261123_430",
       "symbol": "YM",
       "symbol_name": "Micro E-mini Dow Jones (MYM)",
       "strategy": "The Linda",
@@ -2167,7 +2167,7 @@
       "return_pct": 2.42
     },
     {
-      "id": "pt_ES_Tren_20261120_420",
+      "id": "pt_ES_Tren_20261120_422",
       "symbol": "ES",
       "symbol_name": "Micro E-mini S&P 500 (MES)",
       "strategy": "Trendorama",
@@ -2195,7 +2195,7 @@
       "exit_date": "2026-11-23"
     },
     {
-      "id": "pt_NQ_Tren_20261120_421",
+      "id": "pt_NQ_Tren_20261120_423",
       "symbol": "NQ",
       "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
       "strategy": "Trendorama",
@@ -2223,7 +2223,7 @@
       "exit_date": "2026-11-23"
     },
     {
-      "id": "pt_NG_Tren_20261120_423",
+      "id": "pt_NG_Tren_20261120_425",
       "symbol": "NG",
       "symbol_name": "E-mini Natural Gas (QG)",
       "strategy": "Trendorama",
@@ -2251,7 +2251,7 @@
       "exit_date": "2026-11-23"
     },
     {
-      "id": "pt_ZB_Brad_20261120_424",
+      "id": "pt_ZB_Brad_20261120_426",
       "symbol": "ZB",
       "symbol_name": "30-Year T-Bond Futures",
       "strategy": "The Bradman",
@@ -2280,7 +2280,7 @@
       "exit_date": "2026-11-23"
     },
     {
-      "id": "pt_6B_Tren_20261119_419",
+      "id": "pt_6B_Tren_20261119_421",
       "symbol": "6B",
       "symbol_name": "Micro British Pound (M6B)",
       "strategy": "Trendorama",
@@ -2308,7 +2308,7 @@
       "exit_date": "2026-11-23"
     },
     {
-      "id": "pt_ES_Brad_20261119_418",
+      "id": "pt_ES_Brad_20261119_420",
       "symbol": "ES",
       "symbol_name": "Micro E-mini S&P 500 (MES)",
       "strategy": "The Bradman",
