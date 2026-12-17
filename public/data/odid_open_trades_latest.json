@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-16T21:20:17.399712Z",
-  "date": "2026-12-16",
+  "timestamp": "2026-12-17T00:42:07.171635Z",
+  "date": "2026-12-17",
   "system": "odid",
   "open_trades": [
     {
-      "symbol": "SI",
+      "symbol": "ZB",
       "exchange": "CME",
       "currency": "USD",
-      "contract_local_symbol": "Micro Silver Futures (SIL)",
-      "side": "long",
-      "qty": 1,
-      "net_qty": 1,
-      "avg_price": 42.938
+      "contract_local_symbol": "30-Year T-Bond Futures",
+      "side": "short",
+      "qty": 2,
+      "net_qty": -2,
+      "avg_price": 108.5312
     }
   ]
 }
