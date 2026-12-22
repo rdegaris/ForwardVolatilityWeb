@@ -1759,37 +1759,51 @@ def update_standalone_paper_trades(
             donchian_high_55 = max(b.high for b in hist_55)
             donchian_low_55 = min(b.low for b in hist_55)
             if b0.high >= donchian_high_55 and b0.close >= sma200 and cur_adx >= 20.0 and can_open_trade(sym):
-                entry_p = donchian_high_55
+                entry_p = max(b0.open, donchian_high_55)
                 stop_p = entry_p - 1.5 * atr
                 risk_d = abs(entry_p - stop_p) * pt_val
                 qty = max(1, int(RISK_PER_TRADE_DOLLARS // risk_d)) if risk_d > 0 else 1
+                stopped_same_day = b0.low <= stop_p
                 new_t = {
                     "id": f"pt_{sym}_Tren_{cur_date.replace('-','')}_{trade_id_seq}",
                     "symbol": sym, "symbol_name": sym_name, "strategy": "Trendorama", "side": "long",
                     "entry_date": cur_date, "entry_price": round(entry_p, 4), "qty": qty,
                     "stop_loss": round(stop_p, 4), "profit_target": round(entry_p + 3 * (entry_p - stop_p), 4),
-                    "point_value": pt_val, "status": "OPEN", "current_price": round(b0.close, 4),
+                    "point_value": pt_val, "status": "STOPPED_OUT" if stopped_same_day else "OPEN",
+                    "current_price": round(b0.close, 4),
                     "duration_days": 0, "initial_risk": round(risk_d * qty, 2),
                     "created_at": cur_date + "T13:30:00Z", "updated_at": cur_date + "T20:00:00Z"
                 }
-                apply_trade_accounting(new_t, is_open=True, gross_pnl=(b0.close - entry_p) * pt_val * qty, ref_price=b0.close)
+                if stopped_same_day:
+                    new_t["exit_date"] = cur_date
+                    new_t["exit_price"] = round(stop_p, 4)
+                    apply_trade_accounting(new_t, is_open=False, gross_pnl=(stop_p - entry_p) * pt_val * qty, ref_price=stop_p)
+                else:
+                    apply_trade_accounting(new_t, is_open=True, gross_pnl=(b0.close - entry_p) * pt_val * qty, ref_price=b0.close)
                 trades.append(new_t)
                 trade_id_seq += 1
             elif b0.low <= donchian_low_55 and b0.close <= sma200 and cur_adx >= 20.0 and can_open_trade(sym):
-                entry_p = donchian_low_55
+                entry_p = min(b0.open, donchian_low_55)
                 stop_p = entry_p + 1.5 * atr
                 risk_d = abs(entry_p - stop_p) * pt_val
                 qty = max(1, int(RISK_PER_TRADE_DOLLARS // risk_d)) if risk_d > 0 else 1
+                stopped_same_day = b0.high >= stop_p
                 new_t = {
                     "id": f"pt_{sym}_Tren_{cur_date.replace('-','')}_{trade_id_seq}",
                     "symbol": sym, "symbol_name": sym_name, "strategy": "Trendorama", "side": "short",
                     "entry_date": cur_date, "entry_price": round(entry_p, 4), "qty": qty,
                     "stop_loss": round(stop_p, 4), "profit_target": round(entry_p - 3 * (stop_p - entry_p), 4),
-                    "point_value": pt_val, "status": "OPEN", "current_price": round(b0.close, 4),
+                    "point_value": pt_val, "status": "STOPPED_OUT" if stopped_same_day else "OPEN",
+                    "current_price": round(b0.close, 4),
                     "duration_days": 0, "initial_risk": round(risk_d * qty, 2),
                     "created_at": cur_date + "T13:30:00Z", "updated_at": cur_date + "T20:00:00Z"
                 }
-                apply_trade_accounting(new_t, is_open=True, gross_pnl=(entry_p - b0.close) * pt_val * qty, ref_price=b0.close)
+                if stopped_same_day:
+                    new_t["exit_date"] = cur_date
+                    new_t["exit_price"] = round(stop_p, 4)
+                    apply_trade_accounting(new_t, is_open=False, gross_pnl=(entry_p - stop_p) * pt_val * qty, ref_price=stop_p)
+                else:
+                    apply_trade_accounting(new_t, is_open=True, gross_pnl=(entry_p - b0.close) * pt_val * qty, ref_price=b0.close)
                 trades.append(new_t)
                 trade_id_seq += 1
 
@@ -1868,7 +1882,8 @@ def update_standalone_paper_trades(
                 buy_press = b1.close - b1.low
                 sell_press = b1.high - b1.close
                 if is_declining and cur_adx < 35.0 and can_open_trade(sym):
-                    entry_p = b0.low + (buy_press * 0.5)
+                    # Zero-lookahead close fill (signal only known at b0.close, never retroactively at b0.low)
+                    entry_p = b0.close
                     stop_p = entry_p - 0.80 * atr
                     target_p = entry_p + 1.50 * atr
                     risk_d = abs(entry_p - stop_p) * pt_val
@@ -1884,11 +1899,12 @@ def update_standalone_paper_trades(
                         "entry_session": "DAILY",
                         "created_at": cur_date + "T13:30:00Z", "updated_at": cur_date + "T20:00:00Z"
                     }
-                    apply_trade_accounting(new_t, is_open=True, gross_pnl=(b0.close - entry_p) * pt_val * qty, ref_price=b0.close)
+                    apply_trade_accounting(new_t, is_open=True, gross_pnl=0.0, ref_price=b0.close)
                     trades.append(new_t)
                     trade_id_seq += 1
                 elif is_advancing and cur_adx < 35.0 and can_open_trade(sym):
-                    entry_p = b0.high - (sell_press * 0.5)
+                    # Zero-lookahead close fill (signal only known at b0.close, never retroactively at b0.high)
+                    entry_p = b0.close
                     stop_p = entry_p + 0.80 * atr
                     target_p = entry_p - 1.50 * atr
                     risk_d = abs(entry_p - stop_p) * pt_val
@@ -1904,7 +1920,7 @@ def update_standalone_paper_trades(
                         "entry_session": "DAILY",
                         "created_at": cur_date + "T13:30:00Z", "updated_at": cur_date + "T20:00:00Z"
                     }
-                    apply_trade_accounting(new_t, is_open=True, gross_pnl=(entry_p - b0.close) * pt_val * qty, ref_price=b0.close)
+                    apply_trade_accounting(new_t, is_open=True, gross_pnl=0.0, ref_price=b0.close)
                     trades.append(new_t)
                     trade_id_seq += 1
 
@@ -1942,39 +1958,53 @@ def update_standalone_paper_trades(
             is_outside = (b1.high > b2.high) and (b1.low < b2.low)
             if (is_inside or is_outside) and cur_adx < 35.0 and can_open_trade(sym):
                 if b0.high > b1.high:
-                    entry_p = b1.high
+                    entry_p = max(b0.open, b1.high)
                     stop_p = entry_p - 1.0 * atr
                     target_p = entry_p + 2.0 * atr
                     risk_d = abs(entry_p - stop_p) * pt_val
                     qty = max(1, int(RISK_PER_TRADE_DOLLARS // risk_d)) if risk_d > 0 else 1
+                    stopped_same_day = b0.low <= stop_p
                     new_t = {
                         "id": f"pt_{sym}_THTC_{cur_date.replace('-','')}_{trade_id_seq}",
                         "symbol": sym, "symbol_name": sym_name, "strategy": "TooHot TooCold", "side": "long",
                         "entry_date": cur_date, "entry_price": round(entry_p, 4), "qty": qty,
                         "stop_loss": round(stop_p, 4), "profit_target": round(target_p, 4),
-                        "point_value": pt_val, "status": "OPEN", "current_price": round(b0.close, 4),
+                        "point_value": pt_val, "status": "STOPPED_OUT" if stopped_same_day else "OPEN",
+                        "current_price": round(b0.close, 4),
                         "duration_days": 0, "initial_risk": round(risk_d * qty, 2),
                         "created_at": cur_date + "T13:30:00Z", "updated_at": cur_date + "T20:00:00Z"
                     }
-                    apply_trade_accounting(new_t, is_open=True, gross_pnl=(b0.close - entry_p) * pt_val * qty, ref_price=b0.close)
+                    if stopped_same_day:
+                        new_t["exit_date"] = cur_date
+                        new_t["exit_price"] = round(stop_p, 4)
+                        apply_trade_accounting(new_t, is_open=False, gross_pnl=(stop_p - entry_p) * pt_val * qty, ref_price=stop_p)
+                    else:
+                        apply_trade_accounting(new_t, is_open=True, gross_pnl=(b0.close - entry_p) * pt_val * qty, ref_price=b0.close)
                     trades.append(new_t)
                     trade_id_seq += 1
                 elif b0.low < b1.low:
-                    entry_p = b1.low
+                    entry_p = min(b0.open, b1.low)
                     stop_p = entry_p + 1.0 * atr
                     target_p = entry_p - 2.0 * atr
                     risk_d = abs(entry_p - stop_p) * pt_val
                     qty = max(1, int(RISK_PER_TRADE_DOLLARS // risk_d)) if risk_d > 0 else 1
+                    stopped_same_day = b0.high >= stop_p
                     new_t = {
                         "id": f"pt_{sym}_THTC_{cur_date.replace('-','')}_{trade_id_seq}",
                         "symbol": sym, "symbol_name": sym_name, "strategy": "TooHot TooCold", "side": "short",
                         "entry_date": cur_date, "entry_price": round(entry_p, 4), "qty": qty,
                         "stop_loss": round(stop_p, 4), "profit_target": round(target_p, 4),
-                        "point_value": pt_val, "status": "OPEN", "current_price": round(b0.close, 4),
+                        "point_value": pt_val, "status": "STOPPED_OUT" if stopped_same_day else "OPEN",
+                        "current_price": round(b0.close, 4),
                         "duration_days": 0, "initial_risk": round(risk_d * qty, 2),
                         "created_at": cur_date + "T13:30:00Z", "updated_at": cur_date + "T20:00:00Z"
                     }
-                    apply_trade_accounting(new_t, is_open=True, gross_pnl=(entry_p - b0.close) * pt_val * qty, ref_price=b0.close)
+                    if stopped_same_day:
+                        new_t["exit_date"] = cur_date
+                        new_t["exit_price"] = round(stop_p, 4)
+                        apply_trade_accounting(new_t, is_open=False, gross_pnl=(entry_p - stop_p) * pt_val * qty, ref_price=stop_p)
+                    else:
+                        apply_trade_accounting(new_t, is_open=True, gross_pnl=(entry_p - b0.close) * pt_val * qty, ref_price=b0.close)
                     trades.append(new_t)
                     trade_id_seq += 1
 
@@ -2014,6 +2044,9 @@ def update_standalone_paper_trades(
                         side = "short" if is_bull_thrust else "long"
                         entry_p = b0.open  # Opening bell entry
                         target_p = ema20_prev  # Mean reversion to EMA20
+                        # Skip if overnight gap already reverted past EMA20 target
+                        if (side == "short" and entry_p <= target_p) or (side == "long" and entry_p >= target_p):
+                            continue
                         stop_p = (b1.high + atr_prev) if is_bull_thrust else (b1.low - atr_prev)
                         risk_d = abs(entry_p - stop_p) * pt_val
                         qty = max(1, int(RISK_PER_TRADE_DOLLARS // risk_d)) if risk_d > 0 else 1
