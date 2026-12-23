@@ -2583,24 +2583,52 @@
     "profit_target": 3.2092,
     "point_value": 2500.0,
     "status": "STOPPED_OUT",
-    "current_price": 2.897,
-    "duration_days": 3,
+    "current_price": 2.94,
+    "duration_days": 0,
     "initial_risk": 1745.55,
     "entry_session": "LONDON",
     "created_at": "2026-07-10T10:00:00Z",
-    "updated_at": "2026-07-13T20:00:00Z",
-    "gross_pnl": -1746.0,
+    "updated_at": "2026-07-10T20:00:00Z",
+    "exit_price": 2.8746,
+    "exit_date": "2026-07-10",
+    "gross_pnl": -1745.55,
     "commission": 15.0,
     "slippage": 15.0,
     "fees_and_slippage": 30.0,
+    "realized_pnl": -1775.55,
     "unrealized_pnl": 0.0,
-    "realized_pnl": -1776.0,
-    "return_pct": -3.89,
-    "exit_price": 2.8746,
+    "return_pct": -3.89
+  },
+  {
+    "id": "pt_ZB_THTC_20260710_92",
+    "symbol": "ZB",
+    "symbol_name": "30-Year T-Bond Futures",
+    "strategy": "TooHot TooCold",
+    "side": "long",
+    "entry_date": "2026-07-10",
+    "entry_price": 111.5938,
+    "qty": 2,
+    "stop_loss": 110.7246,
+    "profit_target": 113.3321,
+    "point_value": 1000.0,
+    "status": "STOPPED_OUT",
+    "current_price": 110.7188,
+    "duration_days": 3,
+    "initial_risk": 1738.36,
+    "created_at": "2026-07-10T13:30:00Z",
+    "updated_at": "2026-07-13T20:00:00Z",
+    "gross_pnl": -1738.4,
+    "commission": 5.0,
+    "slippage": 6.24,
+    "fees_and_slippage": 11.24,
+    "unrealized_pnl": 0.0,
+    "realized_pnl": -1749.64,
+    "return_pct": -0.78,
+    "exit_price": 110.7246,
     "exit_date": "2026-07-13"
   },
   {
-    "id": "pt_ES_Linda_20260713_92",
+    "id": "pt_ES_Linda_20260713_93",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Linda",
@@ -2628,7 +2656,7 @@
     "return_pct": 0.58
   },
   {
-    "id": "pt_RTY_Brad_20260713_93",
+    "id": "pt_RTY_Brad_20260713_94",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Bradman",
@@ -2657,7 +2685,36 @@
     "exit_date": "2026-07-16"
   },
   {
-    "id": "pt_NG_Brad_20260713_94",
+    "id": "pt_CL_Brad_20260713_95",
+    "symbol": "CL",
+    "symbol_name": "Micro WTI Crude Oil (MCL)",
+    "strategy": "The Bradman",
+    "side": "short",
+    "entry_date": "2026-07-13",
+    "entry_price": 74.06,
+    "qty": 5,
+    "stop_loss": 77.5547,
+    "profit_target": 67.5075,
+    "point_value": 100.0,
+    "status": "STOPPED_OUT",
+    "current_price": 78.14,
+    "duration_days": 0,
+    "initial_risk": 1747.34,
+    "entry_session": "ASIA",
+    "created_at": "2026-07-13T06:00:00Z",
+    "updated_at": "2026-07-13T20:00:00Z",
+    "exit_price": 77.5547,
+    "exit_date": "2026-07-13",
+    "gross_pnl": -1747.34,
+    "commission": 7.5,
+    "slippage": 5.0,
+    "fees_and_slippage": 12.5,
+    "realized_pnl": -1759.84,
+    "unrealized_pnl": 0.0,
+    "return_pct": -4.72
+  },
+  {
+    "id": "pt_NG_Brad_20260713_96",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -2686,7 +2743,7 @@
     "exit_date": "2026-07-16"
   },
   {
-    "id": "pt_6E_Brad_20260713_95",
+    "id": "pt_6E_Brad_20260713_97",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -2715,7 +2772,7 @@
     "exit_date": "2026-07-16"
   },
   {
-    "id": "pt_6B_Brad_20260713_96",
+    "id": "pt_6B_Brad_20260713_98",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -2744,7 +2801,7 @@
     "exit_date": "2026-07-15"
   },
   {
-    "id": "pt_ZB_Brad_20260713_97",
+    "id": "pt_ZB_Brad_20260713_99",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -2773,7 +2830,7 @@
     "exit_date": "2026-07-16"
   },
   {
-    "id": "pt_ZN_Brad_20260713_98",
+    "id": "pt_ZN_Brad_20260713_100",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -2802,7 +2859,7 @@
     "exit_date": "2026-07-16"
   },
   {
-    "id": "pt_CL_Brad_20260715_99",
+    "id": "pt_CL_Brad_20260715_101",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -2831,7 +2888,7 @@
     "exit_date": "2026-07-20"
   },
   {
-    "id": "pt_ES_Linda_20260716_100",
+    "id": "pt_ES_Linda_20260716_102",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Linda",
@@ -2859,7 +2916,7 @@
     "return_pct": 0.49
   },
   {
-    "id": "pt_NQ_Brad_20260716_101",
+    "id": "pt_NQ_Brad_20260716_103",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -2888,7 +2945,7 @@
     "exit_date": "2026-07-17"
   },
   {
-    "id": "pt_6B_Linda_20260716_102",
+    "id": "pt_6B_Linda_20260716_104",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Linda",
@@ -2916,7 +2973,7 @@
     "return_pct": 0.51
   },
   {
-    "id": "pt_DX_Wisely_20260716_103",
+    "id": "pt_DX_Wisely_20260716_105",
     "symbol": "DX",
     "symbol_name": "US Dollar Index Futures (DX)",
     "strategy": "YouHaveChosenWisely",
@@ -2944,65 +3001,65 @@
     "exit_date": "2026-07-17"
   },
   {
-    "id": "pt_ES_Brad_20260717_104",
+    "id": "pt_ES_Brad_20260717_106",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
     "side": "long",
     "entry_date": "2026-07-17",
-    "entry_price": 7518.75,
+    "entry_price": 7513.75,
     "qty": 5,
-    "stop_loss": 7443.6761,
-    "profit_target": 7659.5135,
+    "stop_loss": 7438.6761,
+    "profit_target": 7654.5135,
     "point_value": 5.0,
     "status": "TIME_EXIT",
     "current_price": 7484.25,
     "duration_days": 3,
     "initial_risk": 1876.85,
-    "entry_session": "LONDON",
-    "created_at": "2026-07-17T11:00:00Z",
+    "entry_session": "US",
+    "created_at": "2026-07-17T13:00:00Z",
     "updated_at": "2026-07-20T20:00:00Z",
-    "gross_pnl": -862.5,
+    "gross_pnl": -737.5,
     "commission": 6.0,
     "slippage": 6.25,
     "fees_and_slippage": 12.25,
     "unrealized_pnl": 0.0,
-    "realized_pnl": -874.75,
-    "return_pct": -0.46,
+    "realized_pnl": -749.75,
+    "return_pct": -0.39,
     "exit_price": 7484.25,
     "exit_date": "2026-07-20"
   },
   {
-    "id": "pt_NQ_Brad_20260717_105",
+    "id": "pt_NQ_Brad_20260717_107",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
     "side": "long",
     "entry_date": "2026-07-17",
-    "entry_price": 28664.5,
+    "entry_price": 28773.25,
     "qty": 1,
-    "stop_loss": 28116.5868,
-    "profit_target": 29691.8373,
+    "stop_loss": 28220.0325,
+    "profit_target": 29810.5329,
     "point_value": 2.0,
     "status": "TIME_EXIT",
     "current_price": 28778.75,
     "duration_days": 3,
-    "initial_risk": 1095.83,
-    "entry_session": "US",
-    "created_at": "2026-07-17T12:00:00Z",
+    "initial_risk": 1106.44,
+    "entry_session": "DAILY",
+    "created_at": "2026-07-17T13:30:00Z",
     "updated_at": "2026-07-20T20:00:00Z",
-    "gross_pnl": 228.5,
+    "gross_pnl": 11.0,
     "commission": 1.2,
     "slippage": 0.5,
     "fees_and_slippage": 1.7,
     "unrealized_pnl": 0.0,
-    "realized_pnl": 226.8,
-    "return_pct": 0.4,
+    "realized_pnl": 9.3,
+    "return_pct": 0.02,
     "exit_price": 28778.75,
     "exit_date": "2026-07-20"
   },
   {
-    "id": "pt_NG_Linda_20260717_106",
+    "id": "pt_NG_Linda_20260717_108",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Linda",
@@ -3030,7 +3087,7 @@
     "return_pct": 0.59
   },
   {
-    "id": "pt_6E_Brad_20260717_107",
+    "id": "pt_6E_Brad_20260717_109",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -3059,7 +3116,7 @@
     "exit_date": "2026-07-20"
   },
   {
-    "id": "pt_6B_Brad_20260717_108",
+    "id": "pt_6B_Brad_20260717_110",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -3088,7 +3145,7 @@
     "exit_date": "2026-07-20"
   },
   {
-    "id": "pt_ZB_THTC_20260717_109",
+    "id": "pt_ZB_THTC_20260717_111",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "TooHot TooCold",
@@ -3116,35 +3173,36 @@
     "exit_date": "2026-07-21"
   },
   {
-    "id": "pt_ZN_THTC_20260717_110",
+    "id": "pt_ZN_Brad_20260717_112",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
-    "strategy": "TooHot TooCold",
-    "side": "long",
+    "strategy": "The Bradman",
+    "side": "short",
     "entry_date": "2026-07-17",
-    "entry_price": 109.2812,
+    "entry_price": 109.2969,
     "qty": 4,
-    "stop_loss": 108.7831,
-    "profit_target": 110.2775,
+    "stop_loss": 109.6999,
+    "profit_target": 108.5412,
     "point_value": 1000.0,
-    "status": "STOPPED_OUT",
+    "status": "TIME_EXIT",
     "current_price": 108.8594,
     "duration_days": 3,
-    "initial_risk": 1992.53,
-    "created_at": "2026-07-17T13:30:00Z",
+    "initial_risk": 1612.13,
+    "entry_session": "US",
+    "created_at": "2026-07-17T15:00:00Z",
     "updated_at": "2026-07-20T20:00:00Z",
-    "gross_pnl": -1992.4,
+    "gross_pnl": 1750.1,
     "commission": 10.0,
     "slippage": 6.24,
     "fees_and_slippage": 16.24,
     "unrealized_pnl": 0.0,
-    "realized_pnl": -2008.64,
-    "return_pct": -0.46,
-    "exit_price": 108.7831,
+    "realized_pnl": 1733.86,
+    "return_pct": 0.4,
+    "exit_price": 108.8594,
     "exit_date": "2026-07-20"
   },
   {
-    "id": "pt_ES_Brad_20260720_111",
+    "id": "pt_ES_Brad_20260720_113",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -3173,7 +3231,7 @@
     "exit_date": "2026-07-23"
   },
   {
-    "id": "pt_RTY_Brad_20260720_112",
+    "id": "pt_RTY_Brad_20260720_114",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Bradman",
@@ -3202,7 +3260,7 @@
     "exit_date": "2026-07-23"
   },
   {
-    "id": "pt_CL_Brad_20260720_113",
+    "id": "pt_CL_Brad_20260720_115",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -3231,7 +3289,7 @@
     "exit_date": "2026-07-22"
   },
   {
-    "id": "pt_NG_THTC_20260720_114",
+    "id": "pt_NG_THTC_20260720_116",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "TooHot TooCold",
@@ -3259,7 +3317,7 @@
     "exit_date": "2026-07-23"
   },
   {
-    "id": "pt_6E_Brad_20260720_115",
+    "id": "pt_6E_Brad_20260720_117",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -3288,7 +3346,7 @@
     "exit_date": "2026-07-23"
   },
   {
-    "id": "pt_6B_Brad_20260720_116",
+    "id": "pt_6B_Brad_20260720_118",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -3317,7 +3375,7 @@
     "exit_date": "2026-07-21"
   },
   {
-    "id": "pt_6B_Brad_20260721_117",
+    "id": "pt_6B_Brad_20260721_119",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -3346,7 +3404,7 @@
     "exit_date": "2026-07-23"
   },
   {
-    "id": "pt_ZB_Brad_20260721_118",
+    "id": "pt_ZB_Brad_20260721_120",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -3375,7 +3433,7 @@
     "exit_date": "2026-07-23"
   },
   {
-    "id": "pt_CL_Brad_20260722_119",
+    "id": "pt_CL_Brad_20260722_121",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -3404,7 +3462,7 @@
     "exit_date": "2026-07-23"
   },
   {
-    "id": "pt_ES_Brad_20260723_120",
+    "id": "pt_ES_Brad_20260723_122",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -3433,7 +3491,7 @@
     "exit_date": "2026-07-27"
   },
   {
-    "id": "pt_NQ_Brad_20260723_121",
+    "id": "pt_NQ_Brad_20260723_123",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -3462,7 +3520,7 @@
     "exit_date": "2026-07-27"
   },
   {
-    "id": "pt_CL_Brad_20260723_122",
+    "id": "pt_CL_Brad_20260723_124",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -3491,7 +3549,7 @@
     "exit_date": "2026-07-27"
   },
   {
-    "id": "pt_6B_Brad_20260723_123",
+    "id": "pt_6B_Brad_20260723_125",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -3520,7 +3578,7 @@
     "exit_date": "2026-07-27"
   },
   {
-    "id": "pt_DX_THTC_20260723_124",
+    "id": "pt_DX_THTC_20260723_126",
     "symbol": "DX",
     "symbol_name": "US Dollar Index Futures (DX)",
     "strategy": "TooHot TooCold",
@@ -3548,7 +3606,7 @@
     "exit_date": "2026-07-27"
   },
   {
-    "id": "pt_ZB_Tren_20260723_125",
+    "id": "pt_ZB_Tren_20260723_127",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "Trendorama",
@@ -3576,7 +3634,7 @@
     "exit_date": "2026-07-28"
   },
   {
-    "id": "pt_ZN_Tren_20260723_126",
+    "id": "pt_ZN_Tren_20260723_128",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "Trendorama",
@@ -3604,7 +3662,7 @@
     "exit_date": "2026-08-13"
   },
   {
-    "id": "pt_ES_Brad_20260727_127",
+    "id": "pt_ES_Brad_20260727_129",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -3633,7 +3691,7 @@
     "exit_date": "2026-07-30"
   },
   {
-    "id": "pt_NQ_Brad_20260727_128",
+    "id": "pt_NQ_Brad_20260727_130",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -3662,16 +3720,16 @@
     "exit_date": "2026-07-28"
   },
   {
-    "id": "pt_CL_Brad_20260727_129",
+    "id": "pt_CL_Brad_20260727_131",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
     "side": "long",
     "entry_date": "2026-07-27",
-    "entry_price": 83.46,
+    "entry_price": 83.47,
     "qty": 5,
-    "stop_loss": 79.925,
-    "profit_target": 90.0882,
+    "stop_loss": 79.935,
+    "profit_target": 90.0982,
     "point_value": 100.0,
     "status": "STOPPED_OUT",
     "current_price": 79.26,
@@ -3687,11 +3745,11 @@
     "unrealized_pnl": 0.0,
     "realized_pnl": -1780.0,
     "return_pct": -4.24,
-    "exit_price": 79.925,
+    "exit_price": 79.935,
     "exit_date": "2026-07-28"
   },
   {
-    "id": "pt_NG_Brad_20260727_130",
+    "id": "pt_NG_Brad_20260727_132",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -3720,7 +3778,7 @@
     "exit_date": "2026-07-28"
   },
   {
-    "id": "pt_6E_Brad_20260727_131",
+    "id": "pt_6E_Brad_20260727_133",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -3749,7 +3807,7 @@
     "exit_date": "2026-07-29"
   },
   {
-    "id": "pt_NQ_Brad_20260728_132",
+    "id": "pt_NQ_Brad_20260728_134",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -3778,7 +3836,7 @@
     "exit_date": "2026-07-29"
   },
   {
-    "id": "pt_CL_Brad_20260728_133",
+    "id": "pt_CL_Brad_20260728_135",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -3807,7 +3865,7 @@
     "exit_date": "2026-07-31"
   },
   {
-    "id": "pt_NG_Brad_20260728_134",
+    "id": "pt_NG_Brad_20260728_136",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -3836,7 +3894,7 @@
     "exit_date": "2026-07-31"
   },
   {
-    "id": "pt_6B_THTC_20260728_135",
+    "id": "pt_6B_THTC_20260728_137",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "TooHot TooCold",
@@ -3864,7 +3922,7 @@
     "exit_date": "2026-07-29"
   },
   {
-    "id": "pt_NQ_Brad_20260729_136",
+    "id": "pt_NQ_Brad_20260729_138",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -3893,7 +3951,7 @@
     "exit_date": "2026-07-30"
   },
   {
-    "id": "pt_6E_Brad_20260729_137",
+    "id": "pt_6E_Brad_20260729_139",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -3922,7 +3980,7 @@
     "exit_date": "2026-07-30"
   },
   {
-    "id": "pt_6B_Brad_20260729_138",
+    "id": "pt_6B_Brad_20260729_140",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -3951,7 +4009,7 @@
     "exit_date": "2026-07-30"
   },
   {
-    "id": "pt_NQ_Wisely_20260730_139",
+    "id": "pt_NQ_Wisely_20260730_141",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "YouHaveChosenWisely",
@@ -3979,7 +4037,7 @@
     "exit_date": "2026-08-04"
   },
   {
-    "id": "pt_6E_Brad_20260730_140",
+    "id": "pt_6E_Brad_20260730_142",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -4008,7 +4066,7 @@
     "exit_date": "2026-08-03"
   },
   {
-    "id": "pt_6B_Brad_20260730_141",
+    "id": "pt_6B_Brad_20260730_143",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -4037,7 +4095,7 @@
     "exit_date": "2026-08-03"
   },
   {
-    "id": "pt_ZB_Tren_20260730_142",
+    "id": "pt_ZB_Tren_20260730_144",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "Trendorama",
@@ -4065,7 +4123,7 @@
     "exit_date": "2026-08-05"
   },
   {
-    "id": "pt_ES_Brad_20260731_143",
+    "id": "pt_ES_Brad_20260731_145",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -4094,7 +4152,7 @@
     "exit_date": "2026-08-03"
   },
   {
-    "id": "pt_ES_Tren_20260803_144",
+    "id": "pt_ES_Tren_20260803_146",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "Trendorama",
@@ -4122,7 +4180,7 @@
     "exit_date": "2026-08-04"
   },
   {
-    "id": "pt_CL_Brad_20260803_145",
+    "id": "pt_CL_Brad_20260803_147",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -4151,7 +4209,7 @@
     "exit_date": "2026-08-04"
   },
   {
-    "id": "pt_6E_Brad_20260803_146",
+    "id": "pt_6E_Brad_20260803_148",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -4180,7 +4238,7 @@
     "exit_date": "2026-08-06"
   },
   {
-    "id": "pt_6B_Brad_20260803_147",
+    "id": "pt_6B_Brad_20260803_149",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -4209,7 +4267,7 @@
     "exit_date": "2026-08-06"
   },
   {
-    "id": "pt_ES_Tren_20260804_148",
+    "id": "pt_ES_Tren_20260804_150",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "Trendorama",
@@ -4237,7 +4295,7 @@
     "exit_date": "2026-08-20"
   },
   {
-    "id": "pt_NQ_Brad_20260804_149",
+    "id": "pt_NQ_Brad_20260804_151",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -4266,7 +4324,7 @@
     "exit_date": "2026-08-07"
   },
   {
-    "id": "pt_CL_Brad_20260804_150",
+    "id": "pt_CL_Brad_20260804_152",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -4295,7 +4353,7 @@
     "exit_date": "2026-08-07"
   },
   {
-    "id": "pt_GC_Brad_20260805_151",
+    "id": "pt_GC_Brad_20260805_153",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -4324,7 +4382,7 @@
     "exit_date": "2026-08-07"
   },
   {
-    "id": "pt_NG_Linda_20260805_152",
+    "id": "pt_NG_Linda_20260805_154",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Linda",
@@ -4352,7 +4410,7 @@
     "return_pct": 0.04
   },
   {
-    "id": "pt_ZB_Brad_20260805_153",
+    "id": "pt_ZB_Brad_20260805_155",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -4381,7 +4439,7 @@
     "exit_date": "2026-08-10"
   },
   {
-    "id": "pt_NG_Tren_20260806_154",
+    "id": "pt_NG_Tren_20260806_156",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "Trendorama",
@@ -4409,7 +4467,7 @@
     "exit_date": "2026-08-10"
   },
   {
-    "id": "pt_DX_Wisely_20260806_155",
+    "id": "pt_DX_Wisely_20260806_157",
     "symbol": "DX",
     "symbol_name": "US Dollar Index Futures (DX)",
     "strategy": "YouHaveChosenWisely",
@@ -4437,7 +4495,7 @@
     "exit_date": "2026-08-11"
   },
   {
-    "id": "pt_YM_Brad_20260807_156",
+    "id": "pt_YM_Brad_20260807_158",
     "symbol": "YM",
     "symbol_name": "Micro E-mini Dow Jones (MYM)",
     "strategy": "The Bradman",
@@ -4466,7 +4524,7 @@
     "exit_date": "2026-08-10"
   },
   {
-    "id": "pt_SI_Brad_20260807_157",
+    "id": "pt_SI_Brad_20260807_159",
     "symbol": "SI",
     "symbol_name": "Micro Silver Futures (SIL)",
     "strategy": "The Bradman",
@@ -4495,7 +4553,7 @@
     "exit_date": "2026-08-10"
   },
   {
-    "id": "pt_CL_Brad_20260807_158",
+    "id": "pt_CL_Brad_20260807_160",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -4524,7 +4582,7 @@
     "exit_date": "2026-08-10"
   },
   {
-    "id": "pt_NQ_Linda_20260810_159",
+    "id": "pt_NQ_Linda_20260810_161",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Linda",
@@ -4552,7 +4610,7 @@
     "return_pct": 0.38
   },
   {
-    "id": "pt_RTY_Linda_20260810_160",
+    "id": "pt_RTY_Linda_20260810_162",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Linda",
@@ -4580,7 +4638,7 @@
     "return_pct": 0.46
   },
   {
-    "id": "pt_GC_Brad_20260810_161",
+    "id": "pt_GC_Brad_20260810_163",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -4609,7 +4667,7 @@
     "exit_date": "2026-08-12"
   },
   {
-    "id": "pt_CL_Brad_20260810_162",
+    "id": "pt_CL_Brad_20260810_164",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -4638,7 +4696,7 @@
     "exit_date": "2026-08-13"
   },
   {
-    "id": "pt_NG_Brad_20260810_163",
+    "id": "pt_NG_Brad_20260810_165",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -4667,7 +4725,7 @@
     "exit_date": "2026-08-13"
   },
   {
-    "id": "pt_6E_Wisely_20260810_164",
+    "id": "pt_6E_Wisely_20260810_166",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -4695,7 +4753,7 @@
     "exit_date": "2026-08-17"
   },
   {
-    "id": "pt_ZB_Wisely_20260810_165",
+    "id": "pt_ZB_Wisely_20260810_167",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "YouHaveChosenWisely",
@@ -4723,7 +4781,7 @@
     "exit_date": "2026-08-13"
   },
   {
-    "id": "pt_NQ_Brad_20260811_166",
+    "id": "pt_NQ_Brad_20260811_168",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -4752,7 +4810,7 @@
     "exit_date": "2026-08-14"
   },
   {
-    "id": "pt_GC_Brad_20260812_167",
+    "id": "pt_GC_Brad_20260812_169",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -4781,7 +4839,7 @@
     "exit_date": "2026-08-17"
   },
   {
-    "id": "pt_CL_THTC_20260813_168",
+    "id": "pt_CL_THTC_20260813_170",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "TooHot TooCold",
@@ -4809,7 +4867,7 @@
     "exit_date": "2026-08-17"
   },
   {
-    "id": "pt_6B_Brad_20260813_169",
+    "id": "pt_6B_Brad_20260813_171",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -4838,7 +4896,7 @@
     "exit_date": "2026-08-17"
   },
   {
-    "id": "pt_ZB_Wisely_20260813_170",
+    "id": "pt_ZB_Wisely_20260813_172",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "YouHaveChosenWisely",
@@ -4866,7 +4924,7 @@
     "exit_date": "2026-08-18"
   },
   {
-    "id": "pt_ZN_Brad_20260813_171",
+    "id": "pt_ZN_Brad_20260813_173",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -4895,7 +4953,7 @@
     "exit_date": "2026-08-17"
   },
   {
-    "id": "pt_NQ_Linda_20260814_172",
+    "id": "pt_NQ_Linda_20260814_174",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Linda",
@@ -4923,7 +4981,7 @@
     "return_pct": 0.23
   },
   {
-    "id": "pt_RTY_Brad_20260814_173",
+    "id": "pt_RTY_Brad_20260814_175",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Bradman",
@@ -4952,7 +5010,7 @@
     "exit_date": "2026-08-17"
   },
   {
-    "id": "pt_NQ_Brad_20260817_174",
+    "id": "pt_NQ_Brad_20260817_176",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -4981,7 +5039,7 @@
     "exit_date": "2026-08-18"
   },
   {
-    "id": "pt_GC_Brad_20260817_175",
+    "id": "pt_GC_Brad_20260817_177",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -5010,7 +5068,7 @@
     "exit_date": "2026-08-19"
   },
   {
-    "id": "pt_CL_Brad_20260817_176",
+    "id": "pt_CL_Brad_20260817_178",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -5039,7 +5097,7 @@
     "exit_date": "2026-08-20"
   },
   {
-    "id": "pt_NG_Brad_20260817_177",
+    "id": "pt_NG_Brad_20260817_179",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -5068,7 +5126,7 @@
     "exit_date": "2026-08-19"
   },
   {
-    "id": "pt_6E_Brad_20260817_178",
+    "id": "pt_6E_Brad_20260817_180",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -5097,7 +5155,7 @@
     "exit_date": "2026-08-19"
   },
   {
-    "id": "pt_6B_Tren_20260817_179",
+    "id": "pt_6B_Tren_20260817_181",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "Trendorama",
@@ -5125,7 +5183,7 @@
     "exit_date": "2026-08-19"
   },
   {
-    "id": "pt_NQ_Brad_20260818_180",
+    "id": "pt_NQ_Brad_20260818_182",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -5154,7 +5212,7 @@
     "exit_date": "2026-08-21"
   },
   {
-    "id": "pt_ZB_Tren_20260818_181",
+    "id": "pt_ZB_Tren_20260818_183",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "Trendorama",
@@ -5182,7 +5240,7 @@
     "exit_date": "2026-08-19"
   },
   {
-    "id": "pt_GC_Tren_20260819_182",
+    "id": "pt_GC_Tren_20260819_184",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "Trendorama",
@@ -5210,7 +5268,7 @@
     "return_pct": -3.44
   },
   {
-    "id": "pt_GC_THTC_20260819_183",
+    "id": "pt_GC_THTC_20260819_185",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "TooHot TooCold",
@@ -5238,7 +5296,7 @@
     "return_pct": -2.33
   },
   {
-    "id": "pt_SI_Brad_20260819_184",
+    "id": "pt_SI_Brad_20260819_186",
     "symbol": "SI",
     "symbol_name": "Micro Silver Futures (SIL)",
     "strategy": "The Bradman",
@@ -5267,7 +5325,7 @@
     "return_pct": 4.07
   },
   {
-    "id": "pt_NG_Brad_20260819_185",
+    "id": "pt_NG_Brad_20260819_187",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -5296,7 +5354,7 @@
     "exit_date": "2026-08-24"
   },
   {
-    "id": "pt_6E_Tren_20260819_186",
+    "id": "pt_6E_Tren_20260819_188",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "Trendorama",
@@ -5324,7 +5382,7 @@
     "return_pct": -0.66
   },
   {
-    "id": "pt_6E_Wisely_20260819_187",
+    "id": "pt_6E_Wisely_20260819_189",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -5352,7 +5410,7 @@
     "exit_date": "2026-08-24"
   },
   {
-    "id": "pt_6B_Tren_20260819_188",
+    "id": "pt_6B_Tren_20260819_190",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "Trendorama",
@@ -5380,7 +5438,7 @@
     "exit_date": "2026-08-28"
   },
   {
-    "id": "pt_ZB_Brad_20260819_189",
+    "id": "pt_ZB_Brad_20260819_191",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -5409,7 +5467,7 @@
     "exit_date": "2026-08-24"
   },
   {
-    "id": "pt_ZN_Brad_20260819_190",
+    "id": "pt_ZN_Brad_20260819_192",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -5438,7 +5496,7 @@
     "exit_date": "2026-08-24"
   },
   {
-    "id": "pt_GC_Tren_20260820_191",
+    "id": "pt_GC_Tren_20260820_193",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "Trendorama",
@@ -5466,7 +5524,7 @@
     "exit_date": "2026-08-21"
   },
   {
-    "id": "pt_CL_Brad_20260820_192",
+    "id": "pt_CL_Brad_20260820_194",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -5495,7 +5553,7 @@
     "exit_date": "2026-08-24"
   },
   {
-    "id": "pt_GC_Tren_20260821_193",
+    "id": "pt_GC_Tren_20260821_195",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "Trendorama",
@@ -5523,7 +5581,7 @@
     "exit_date": "2026-08-28"
   },
   {
-    "id": "pt_ES_THTC_20260824_194",
+    "id": "pt_ES_THTC_20260824_196",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "TooHot TooCold",
@@ -5551,7 +5609,7 @@
     "exit_date": "2026-08-27"
   },
   {
-    "id": "pt_NQ_Brad_20260824_195",
+    "id": "pt_NQ_Brad_20260824_197",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -5580,7 +5638,7 @@
     "exit_date": "2026-08-27"
   },
   {
-    "id": "pt_CL_Brad_20260824_196",
+    "id": "pt_CL_Brad_20260824_198",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -5609,7 +5667,7 @@
     "exit_date": "2026-08-25"
   },
   {
-    "id": "pt_NG_Brad_20260824_197",
+    "id": "pt_NG_Brad_20260824_199",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -5638,7 +5696,7 @@
     "exit_date": "2026-08-26"
   },
   {
-    "id": "pt_6E_Wisely_20260824_198",
+    "id": "pt_6E_Wisely_20260824_200",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -5666,7 +5724,7 @@
     "exit_date": "2026-08-28"
   },
   {
-    "id": "pt_CL_Brad_20260825_199",
+    "id": "pt_CL_Brad_20260825_201",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -5695,7 +5753,7 @@
     "exit_date": "2026-08-28"
   },
   {
-    "id": "pt_ZB_Brad_20260825_200",
+    "id": "pt_ZB_Brad_20260825_202",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -5724,7 +5782,7 @@
     "exit_date": "2026-08-28"
   },
   {
-    "id": "pt_ES_THTC_20260827_201",
+    "id": "pt_ES_THTC_20260827_203",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "TooHot TooCold",
@@ -5752,7 +5810,7 @@
     "exit_date": "2026-08-31"
   },
   {
-    "id": "pt_NQ_Brad_20260827_202",
+    "id": "pt_NQ_Brad_20260827_204",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -5781,7 +5839,7 @@
     "exit_date": "2026-08-31"
   },
   {
-    "id": "pt_NG_Brad_20260827_203",
+    "id": "pt_NG_Brad_20260827_205",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -5810,7 +5868,7 @@
     "exit_date": "2026-08-31"
   },
   {
-    "id": "pt_GC_Wisely_20260828_204",
+    "id": "pt_GC_Wisely_20260828_206",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "YouHaveChosenWisely",
@@ -5838,7 +5896,7 @@
     "exit_date": "2026-09-01"
   },
   {
-    "id": "pt_6E_Brad_20260828_205",
+    "id": "pt_6E_Brad_20260828_207",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -5867,7 +5925,7 @@
     "exit_date": "2026-08-31"
   },
   {
-    "id": "pt_6B_Brad_20260828_206",
+    "id": "pt_6B_Brad_20260828_208",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -5896,7 +5954,7 @@
     "exit_date": "2026-08-31"
   },
   {
-    "id": "pt_ZB_Brad_20260828_207",
+    "id": "pt_ZB_Brad_20260828_209",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -5925,7 +5983,7 @@
     "exit_date": "2026-08-31"
   },
   {
-    "id": "pt_ZN_Brad_20260828_208",
+    "id": "pt_ZN_Brad_20260828_210",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -5954,7 +6012,7 @@
     "exit_date": "2026-08-31"
   },
   {
-    "id": "pt_ES_Brad_20260831_209",
+    "id": "pt_ES_Brad_20260831_211",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -5983,7 +6041,7 @@
     "exit_date": "2026-09-01"
   },
   {
-    "id": "pt_RTY_Brad_20260831_210",
+    "id": "pt_RTY_Brad_20260831_212",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Bradman",
@@ -6012,7 +6070,7 @@
     "exit_date": "2026-09-01"
   },
   {
-    "id": "pt_CL_THTC_20260831_211",
+    "id": "pt_CL_THTC_20260831_213",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "TooHot TooCold",
@@ -6040,7 +6098,7 @@
     "exit_date": "2026-09-02"
   },
   {
-    "id": "pt_6E_Wisely_20260831_212",
+    "id": "pt_6E_Wisely_20260831_214",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -6068,7 +6126,7 @@
     "exit_date": "2026-09-02"
   },
   {
-    "id": "pt_6B_Wisely_20260831_213",
+    "id": "pt_6B_Wisely_20260831_215",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "YouHaveChosenWisely",
@@ -6096,7 +6154,7 @@
     "exit_date": "2026-09-02"
   },
   {
-    "id": "pt_ZB_Brad_20260831_214",
+    "id": "pt_ZB_Brad_20260831_216",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -6125,7 +6183,7 @@
     "exit_date": "2026-09-03"
   },
   {
-    "id": "pt_ZN_Brad_20260831_215",
+    "id": "pt_ZN_Brad_20260831_217",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -6154,7 +6212,7 @@
     "exit_date": "2026-09-03"
   },
   {
-    "id": "pt_ES_Brad_20260901_216",
+    "id": "pt_ES_Brad_20260901_218",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -6183,7 +6241,7 @@
     "exit_date": "2026-09-03"
   },
   {
-    "id": "pt_NQ_Brad_20260901_217",
+    "id": "pt_NQ_Brad_20260901_219",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -6212,7 +6270,7 @@
     "exit_date": "2026-09-04"
   },
   {
-    "id": "pt_GC_Brad_20260901_218",
+    "id": "pt_GC_Brad_20260901_220",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -6241,7 +6299,7 @@
     "exit_date": "2026-09-03"
   },
   {
-    "id": "pt_CL_Brad_20260902_219",
+    "id": "pt_CL_Brad_20260902_221",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -6270,7 +6328,7 @@
     "exit_date": "2026-09-08"
   },
   {
-    "id": "pt_6E_Brad_20260902_220",
+    "id": "pt_6E_Brad_20260902_222",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -6299,7 +6357,7 @@
     "exit_date": "2026-09-08"
   },
   {
-    "id": "pt_6B_Brad_20260902_221",
+    "id": "pt_6B_Brad_20260902_223",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -6328,7 +6386,7 @@
     "exit_date": "2026-09-08"
   },
   {
-    "id": "pt_ES_Brad_20260903_222",
+    "id": "pt_ES_Brad_20260903_224",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -6357,7 +6415,7 @@
     "exit_date": "2026-09-08"
   },
   {
-    "id": "pt_GC_Brad_20260903_223",
+    "id": "pt_GC_Brad_20260903_225",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -6386,7 +6444,7 @@
     "exit_date": "2026-09-08"
   },
   {
-    "id": "pt_ZB_Brad_20260903_224",
+    "id": "pt_ZB_Brad_20260903_226",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -6415,7 +6473,7 @@
     "exit_date": "2026-09-08"
   },
   {
-    "id": "pt_ZN_Brad_20260903_225",
+    "id": "pt_ZN_Brad_20260903_227",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -6444,7 +6502,7 @@
     "exit_date": "2026-09-08"
   },
   {
-    "id": "pt_NQ_Brad_20260904_226",
+    "id": "pt_NQ_Brad_20260904_228",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -6473,7 +6531,7 @@
     "exit_date": "2026-09-08"
   },
   {
-    "id": "pt_ES_Brad_20260908_227",
+    "id": "pt_ES_Brad_20260908_229",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -6502,7 +6560,7 @@
     "exit_date": "2026-09-10"
   },
   {
-    "id": "pt_YM_Brad_20260908_228",
+    "id": "pt_YM_Brad_20260908_230",
     "symbol": "YM",
     "symbol_name": "Micro E-mini Dow Jones (MYM)",
     "strategy": "The Bradman",
@@ -6531,7 +6589,7 @@
     "exit_date": "2026-09-09"
   },
   {
-    "id": "pt_GC_Brad_20260908_229",
+    "id": "pt_GC_Brad_20260908_231",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -6560,7 +6618,7 @@
     "exit_date": "2026-09-11"
   },
   {
-    "id": "pt_CL_Brad_20260908_230",
+    "id": "pt_CL_Brad_20260908_232",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -6589,7 +6647,7 @@
     "exit_date": "2026-09-09"
   },
   {
-    "id": "pt_NG_THTC_20260908_231",
+    "id": "pt_NG_THTC_20260908_233",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "TooHot TooCold",
@@ -6617,7 +6675,7 @@
     "return_pct": -3.68
   },
   {
-    "id": "pt_NG_Linda_20260908_232",
+    "id": "pt_NG_Linda_20260908_234",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Linda",
@@ -6645,7 +6703,7 @@
     "return_pct": 0.51
   },
   {
-    "id": "pt_6E_Wisely_20260908_233",
+    "id": "pt_6E_Wisely_20260908_235",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -6673,7 +6731,7 @@
     "exit_date": "2026-09-11"
   },
   {
-    "id": "pt_6B_THTC_20260908_234",
+    "id": "pt_6B_THTC_20260908_236",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "TooHot TooCold",
@@ -6701,7 +6759,7 @@
     "exit_date": "2026-09-11"
   },
   {
-    "id": "pt_ZB_THTC_20260908_235",
+    "id": "pt_ZB_THTC_20260908_237",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "TooHot TooCold",
@@ -6729,7 +6787,7 @@
     "exit_date": "2026-09-14"
   },
   {
-    "id": "pt_ZN_Brad_20260908_236",
+    "id": "pt_ZN_Brad_20260908_238",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -6758,7 +6816,7 @@
     "exit_date": "2026-09-10"
   },
   {
-    "id": "pt_NQ_Brad_20260909_237",
+    "id": "pt_NQ_Brad_20260909_239",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -6787,7 +6845,7 @@
     "exit_date": "2026-09-10"
   },
   {
-    "id": "pt_CL_Tren_20260909_238",
+    "id": "pt_CL_Tren_20260909_240",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "Trendorama",
@@ -6815,7 +6873,7 @@
     "exit_date": "2026-09-10"
   },
   {
-    "id": "pt_ES_Brad_20260910_239",
+    "id": "pt_ES_Brad_20260910_241",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -6844,7 +6902,7 @@
     "exit_date": "2026-09-14"
   },
   {
-    "id": "pt_NQ_Brad_20260910_240",
+    "id": "pt_NQ_Brad_20260910_242",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -6873,7 +6931,7 @@
     "exit_date": "2026-09-14"
   },
   {
-    "id": "pt_CL_Tren_20260910_241",
+    "id": "pt_CL_Tren_20260910_243",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "Trendorama",
@@ -6901,7 +6959,7 @@
     "exit_date": "2026-09-21"
   },
   {
-    "id": "pt_ZN_Brad_20260910_242",
+    "id": "pt_ZN_Brad_20260910_244",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -6930,7 +6988,7 @@
     "exit_date": "2026-09-14"
   },
   {
-    "id": "pt_GC_THTC_20260911_243",
+    "id": "pt_GC_THTC_20260911_245",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "TooHot TooCold",
@@ -6958,7 +7016,7 @@
     "exit_date": "2026-09-15"
   },
   {
-    "id": "pt_6E_Brad_20260911_244",
+    "id": "pt_6E_Brad_20260911_246",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -6987,7 +7045,7 @@
     "exit_date": "2026-09-14"
   },
   {
-    "id": "pt_DX_Brad_20260911_245",
+    "id": "pt_DX_Brad_20260911_247",
     "symbol": "DX",
     "symbol_name": "US Dollar Index Futures (DX)",
     "strategy": "The Bradman",
@@ -7016,7 +7074,7 @@
     "exit_date": "2026-09-14"
   },
   {
-    "id": "pt_RTY_Wisely_20260914_246",
+    "id": "pt_RTY_Wisely_20260914_248",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "YouHaveChosenWisely",
@@ -7044,36 +7102,7 @@
     "exit_date": "2026-09-21"
   },
   {
-    "id": "pt_NG_Brad_20260914_247",
-    "symbol": "NG",
-    "symbol_name": "E-mini Natural Gas (QG)",
-    "strategy": "The Bradman",
-    "side": "short",
-    "entry_date": "2026-09-14",
-    "entry_price": 2.893,
-    "qty": 9,
-    "stop_loss": 2.979,
-    "profit_target": 2.7318,
-    "point_value": 2500.0,
-    "status": "TIME_EXIT",
-    "current_price": 2.901,
-    "duration_days": 3,
-    "initial_risk": 1934.11,
-    "entry_session": "ASIA",
-    "created_at": "2026-09-14T06:00:00Z",
-    "updated_at": "2026-09-17T20:00:00Z",
-    "gross_pnl": -180.0,
-    "commission": 22.5,
-    "slippage": 22.5,
-    "fees_and_slippage": 45.0,
-    "unrealized_pnl": 0.0,
-    "realized_pnl": -225.0,
-    "return_pct": -0.28,
-    "exit_price": 2.901,
-    "exit_date": "2026-09-17"
-  },
-  {
-    "id": "pt_6E_Brad_20260914_248",
+    "id": "pt_6E_Brad_20260914_249",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -7102,7 +7131,7 @@
     "exit_date": "2026-09-15"
   },
   {
-    "id": "pt_DX_Brad_20260914_249",
+    "id": "pt_DX_Brad_20260914_250",
     "symbol": "DX",
     "symbol_name": "US Dollar Index Futures (DX)",
     "strategy": "The Bradman",
@@ -7131,7 +7160,7 @@
     "exit_date": "2026-09-16"
   },
   {
-    "id": "pt_ZB_THTC_20260914_250",
+    "id": "pt_ZB_THTC_20260914_251",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "TooHot TooCold",
@@ -7159,7 +7188,7 @@
     "exit_date": "2026-09-17"
   },
   {
-    "id": "pt_ZN_Tren_20260914_251",
+    "id": "pt_ZN_Tren_20260914_252",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "Trendorama",
@@ -7187,7 +7216,7 @@
     "exit_date": "2026-09-23"
   },
   {
-    "id": "pt_ES_Brad_20260915_252",
+    "id": "pt_ES_Brad_20260915_253",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -7216,7 +7245,7 @@
     "exit_date": "2026-09-16"
   },
   {
-    "id": "pt_GC_Brad_20260915_253",
+    "id": "pt_GC_Brad_20260915_254",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -7245,7 +7274,36 @@
     "exit_date": "2026-09-18"
   },
   {
-    "id": "pt_ES_Brad_20260916_254",
+    "id": "pt_NG_Brad_20260915_255",
+    "symbol": "NG",
+    "symbol_name": "E-mini Natural Gas (QG)",
+    "strategy": "The Bradman",
+    "side": "short",
+    "entry_date": "2026-09-15",
+    "entry_price": 2.919,
+    "qty": 9,
+    "stop_loss": 3.0029,
+    "profit_target": 2.7617,
+    "point_value": 2500.0,
+    "status": "TIME_EXIT",
+    "current_price": 2.912,
+    "duration_days": 3,
+    "initial_risk": 1887.73,
+    "entry_session": "DAILY",
+    "created_at": "2026-09-15T13:30:00Z",
+    "updated_at": "2026-09-18T20:00:00Z",
+    "gross_pnl": 157.5,
+    "commission": 22.5,
+    "slippage": 22.5,
+    "fees_and_slippage": 45.0,
+    "unrealized_pnl": 0.0,
+    "realized_pnl": 112.5,
+    "return_pct": 0.24,
+    "exit_price": 2.912,
+    "exit_date": "2026-09-18"
+  },
+  {
+    "id": "pt_ES_Brad_20260916_256",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -7274,7 +7332,7 @@
     "exit_date": "2026-09-21"
   },
   {
-    "id": "pt_6E_THTC_20260916_255",
+    "id": "pt_6E_THTC_20260916_257",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "TooHot TooCold",
@@ -7302,7 +7360,7 @@
     "return_pct": -0.42
   },
   {
-    "id": "pt_6B_THTC_20260916_256",
+    "id": "pt_6B_THTC_20260916_258",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "TooHot TooCold",
@@ -7330,7 +7388,7 @@
     "exit_date": "2026-09-18"
   },
   {
-    "id": "pt_6E_THTC_20260917_257",
+    "id": "pt_6E_THTC_20260917_259",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "TooHot TooCold",
@@ -7358,36 +7416,7 @@
     "exit_date": "2026-09-21"
   },
   {
-    "id": "pt_ZB_Brad_20260917_258",
-    "symbol": "ZB",
-    "symbol_name": "30-Year T-Bond Futures",
-    "strategy": "The Bradman",
-    "side": "short",
-    "entry_date": "2026-09-17",
-    "entry_price": 108.0938,
-    "qty": 2,
-    "stop_loss": 108.7751,
-    "profit_target": 106.8162,
-    "point_value": 1000.0,
-    "status": "TIME_EXIT",
-    "current_price": 108.125,
-    "duration_days": 4,
-    "initial_risk": 1362.69,
-    "entry_session": "DAILY",
-    "created_at": "2026-09-17T13:30:00Z",
-    "updated_at": "2026-09-21T20:00:00Z",
-    "gross_pnl": -62.4,
-    "commission": 5.0,
-    "slippage": 6.24,
-    "fees_and_slippage": 11.24,
-    "unrealized_pnl": 0.0,
-    "realized_pnl": -73.64,
-    "return_pct": -0.03,
-    "exit_price": 108.125,
-    "exit_date": "2026-09-21"
-  },
-  {
-    "id": "pt_GC_Brad_20260918_259",
+    "id": "pt_GC_Brad_20260918_260",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -7416,7 +7445,7 @@
     "exit_date": "2026-09-21"
   },
   {
-    "id": "pt_NG_Brad_20260918_260",
+    "id": "pt_NG_Brad_20260918_261",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -7445,7 +7474,64 @@
     "exit_date": "2026-09-21"
   },
   {
-    "id": "pt_ES_Brad_20260921_261",
+    "id": "pt_6B_Linda_20260918_262",
+    "symbol": "6B",
+    "symbol_name": "Micro British Pound (M6B)",
+    "strategy": "The Linda",
+    "side": "long",
+    "entry_date": "2026-09-18",
+    "entry_price": 1.3375,
+    "qty": 41,
+    "stop_loss": 1.3297,
+    "profit_target": 1.3495,
+    "point_value": 6250.0,
+    "status": "EOD_EXIT",
+    "exit_date": "2026-09-18",
+    "exit_price": 1.3392,
+    "current_price": 1.3392,
+    "duration_days": 0,
+    "initial_risk": 1990.12,
+    "created_at": "2026-09-18T13:30:00Z",
+    "updated_at": "2026-09-18T20:00:00Z",
+    "gross_pnl": 435.64,
+    "commission": 4.0,
+    "slippage": 4.96,
+    "fees_and_slippage": 8.96,
+    "realized_pnl": 426.68,
+    "unrealized_pnl": 0.0,
+    "return_pct": 0.13
+  },
+  {
+    "id": "pt_DX_Brad_20260918_263",
+    "symbol": "DX",
+    "symbol_name": "US Dollar Index Futures (DX)",
+    "strategy": "The Bradman",
+    "side": "long",
+    "entry_date": "2026-09-18",
+    "entry_price": 100.22,
+    "qty": 5,
+    "stop_loss": 99.8647,
+    "profit_target": 100.8863,
+    "point_value": 1000.0,
+    "status": "TIME_EXIT",
+    "current_price": 100.43,
+    "duration_days": 3,
+    "initial_risk": 1776.75,
+    "entry_session": "DAILY",
+    "created_at": "2026-09-18T13:30:00Z",
+    "updated_at": "2026-09-21T20:00:00Z",
+    "gross_pnl": 1050.0,
+    "commission": 7.5,
+    "slippage": 5.0,
+    "fees_and_slippage": 12.5,
+    "unrealized_pnl": 0.0,
+    "realized_pnl": 1037.5,
+    "return_pct": 0.21,
+    "exit_price": 100.43,
+    "exit_date": "2026-09-21"
+  },
+  {
+    "id": "pt_ES_Brad_20260921_264",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -7474,7 +7560,7 @@
     "exit_date": "2026-09-24"
   },
   {
-    "id": "pt_NQ_Brad_20260921_262",
+    "id": "pt_NQ_Brad_20260921_265",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -7503,7 +7589,7 @@
     "return_pct": -1.24
   },
   {
-    "id": "pt_NQ_Linda_20260921_263",
+    "id": "pt_NQ_Linda_20260921_266",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Linda",
@@ -7531,7 +7617,7 @@
     "return_pct": -0.65
   },
   {
-    "id": "pt_RTY_Wisely_20260921_264",
+    "id": "pt_RTY_Wisely_20260921_267",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "YouHaveChosenWisely",
@@ -7559,7 +7645,7 @@
     "exit_date": "2026-09-28"
   },
   {
-    "id": "pt_CL_Brad_20260921_265",
+    "id": "pt_CL_Brad_20260921_268",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -7588,7 +7674,7 @@
     "exit_date": "2026-09-23"
   },
   {
-    "id": "pt_6E_Wisely_20260921_266",
+    "id": "pt_6E_Wisely_20260921_269",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -7616,7 +7702,7 @@
     "exit_date": "2026-09-28"
   },
   {
-    "id": "pt_DX_Wisely_20260921_267",
+    "id": "pt_DX_Wisely_20260921_270",
     "symbol": "DX",
     "symbol_name": "US Dollar Index Futures (DX)",
     "strategy": "YouHaveChosenWisely",
@@ -7644,7 +7730,7 @@
     "exit_date": "2026-09-28"
   },
   {
-    "id": "pt_ZB_Linda_20260921_268",
+    "id": "pt_ZB_Linda_20260921_271",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Linda",
@@ -7672,7 +7758,7 @@
     "return_pct": 0.06
   },
   {
-    "id": "pt_GC_Brad_20260922_269",
+    "id": "pt_GC_Brad_20260922_272",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -7701,7 +7787,7 @@
     "exit_date": "2026-09-24"
   },
   {
-    "id": "pt_NG_Brad_20260922_270",
+    "id": "pt_NG_Brad_20260922_273",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -7730,7 +7816,7 @@
     "exit_date": "2026-09-24"
   },
   {
-    "id": "pt_CL_Brad_20260923_271",
+    "id": "pt_CL_Brad_20260923_274",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -7759,7 +7845,7 @@
     "exit_date": "2026-09-28"
   },
   {
-    "id": "pt_ZB_Tren_20260923_272",
+    "id": "pt_ZB_Tren_20260923_275",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "Trendorama",
@@ -7787,7 +7873,7 @@
     "exit_date": "2026-09-29"
   },
   {
-    "id": "pt_ES_Brad_20260924_273",
+    "id": "pt_ES_Brad_20260924_276",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -7816,7 +7902,7 @@
     "exit_date": "2026-09-28"
   },
   {
-    "id": "pt_GC_Brad_20260924_274",
+    "id": "pt_GC_Brad_20260924_277",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -7845,7 +7931,7 @@
     "exit_date": "2026-09-28"
   },
   {
-    "id": "pt_NG_Brad_20260924_275",
+    "id": "pt_NG_Brad_20260924_278",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -7874,7 +7960,7 @@
     "exit_date": "2026-09-25"
   },
   {
-    "id": "pt_NG_Linda_20260925_276",
+    "id": "pt_NG_Linda_20260925_279",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Linda",
@@ -7902,7 +7988,7 @@
     "return_pct": 0.41
   },
   {
-    "id": "pt_ZN_Wisely_20260925_277",
+    "id": "pt_ZN_Wisely_20260925_280",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "YouHaveChosenWisely",
@@ -7930,7 +8016,7 @@
     "exit_date": "2026-09-30"
   },
   {
-    "id": "pt_ES_Linda_20260928_278",
+    "id": "pt_ES_Linda_20260928_281",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Linda",
@@ -7958,7 +8044,7 @@
     "return_pct": 0.63
   },
   {
-    "id": "pt_RTY_Wisely_20260928_279",
+    "id": "pt_RTY_Wisely_20260928_282",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "YouHaveChosenWisely",
@@ -7986,7 +8072,7 @@
     "exit_date": "2026-10-05"
   },
   {
-    "id": "pt_GC_Brad_20260928_280",
+    "id": "pt_GC_Brad_20260928_283",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -8015,7 +8101,7 @@
     "exit_date": "2026-10-01"
   },
   {
-    "id": "pt_CL_Wisely_20260928_281",
+    "id": "pt_CL_Wisely_20260928_284",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "YouHaveChosenWisely",
@@ -8043,7 +8129,7 @@
     "exit_date": "2026-09-29"
   },
   {
-    "id": "pt_NG_Brad_20260928_282",
+    "id": "pt_NG_Brad_20260928_285",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -8072,7 +8158,7 @@
     "exit_date": "2026-10-01"
   },
   {
-    "id": "pt_6E_Tren_20260928_283",
+    "id": "pt_6E_Tren_20260928_286",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "Trendorama",
@@ -8100,7 +8186,7 @@
     "exit_date": "2026-10-01"
   },
   {
-    "id": "pt_6B_Brad_20260928_284",
+    "id": "pt_6B_Brad_20260928_287",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -8129,7 +8215,7 @@
     "exit_date": "2026-09-30"
   },
   {
-    "id": "pt_ES_Brad_20260929_285",
+    "id": "pt_ES_Brad_20260929_288",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -8158,7 +8244,7 @@
     "exit_date": "2026-10-02"
   },
   {
-    "id": "pt_CL_THTC_20260929_286",
+    "id": "pt_CL_THTC_20260929_289",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "TooHot TooCold",
@@ -8186,7 +8272,7 @@
     "exit_date": "2026-10-05"
   },
   {
-    "id": "pt_6B_Wisely_20260930_287",
+    "id": "pt_6B_Wisely_20260930_290",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "YouHaveChosenWisely",
@@ -8214,7 +8300,7 @@
     "exit_date": "2026-10-05"
   },
   {
-    "id": "pt_ZB_Tren_20260930_288",
+    "id": "pt_ZB_Tren_20260930_291",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "Trendorama",
@@ -8242,7 +8328,7 @@
     "exit_date": "2026-10-05"
   },
   {
-    "id": "pt_GC_Brad_20261001_289",
+    "id": "pt_GC_Brad_20261001_292",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -8271,7 +8357,7 @@
     "exit_date": "2026-10-05"
   },
   {
-    "id": "pt_6E_Tren_20261001_290",
+    "id": "pt_6E_Tren_20261001_293",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "Trendorama",
@@ -8299,7 +8385,7 @@
     "exit_date": "2026-10-06"
   },
   {
-    "id": "pt_ZN_Tren_20261001_291",
+    "id": "pt_ZN_Tren_20261001_294",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "Trendorama",
@@ -8327,7 +8413,7 @@
     "exit_date": "2026-10-02"
   },
   {
-    "id": "pt_ES_Brad_20261002_292",
+    "id": "pt_ES_Brad_20261002_295",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -8356,7 +8442,7 @@
     "exit_date": "2026-10-05"
   },
   {
-    "id": "pt_ZN_Wisely_20261002_293",
+    "id": "pt_ZN_Wisely_20261002_296",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "YouHaveChosenWisely",
@@ -8384,7 +8470,7 @@
     "exit_date": "2026-10-07"
   },
   {
-    "id": "pt_ES_Brad_20261005_294",
+    "id": "pt_ES_Brad_20261005_297",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -8413,7 +8499,7 @@
     "exit_date": "2026-10-06"
   },
   {
-    "id": "pt_NQ_Tren_20261005_295",
+    "id": "pt_NQ_Tren_20261005_298",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "Trendorama",
@@ -8441,7 +8527,7 @@
     "exit_date": "2026-10-14"
   },
   {
-    "id": "pt_GC_Brad_20261005_296",
+    "id": "pt_GC_Brad_20261005_299",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -8470,7 +8556,7 @@
     "exit_date": "2026-10-08"
   },
   {
-    "id": "pt_CL_Brad_20261005_297",
+    "id": "pt_CL_Brad_20261005_300",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -8499,7 +8585,7 @@
     "exit_date": "2026-10-08"
   },
   {
-    "id": "pt_NG_Brad_20261005_298",
+    "id": "pt_NG_Brad_20261005_301",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -8528,7 +8614,7 @@
     "exit_date": "2026-10-07"
   },
   {
-    "id": "pt_6B_Wisely_20261005_299",
+    "id": "pt_6B_Wisely_20261005_302",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "YouHaveChosenWisely",
@@ -8556,7 +8642,7 @@
     "exit_date": "2026-10-12"
   },
   {
-    "id": "pt_ES_Brad_20261006_300",
+    "id": "pt_ES_Brad_20261006_303",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -8585,7 +8671,7 @@
     "exit_date": "2026-10-09"
   },
   {
-    "id": "pt_6E_Wisely_20261006_301",
+    "id": "pt_6E_Wisely_20261006_304",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -8613,7 +8699,7 @@
     "exit_date": "2026-10-12"
   },
   {
-    "id": "pt_NG_Brad_20261007_302",
+    "id": "pt_NG_Brad_20261007_305",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -8642,7 +8728,7 @@
     "exit_date": "2026-10-12"
   },
   {
-    "id": "pt_ZB_Tren_20261007_303",
+    "id": "pt_ZB_Tren_20261007_306",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "Trendorama",
@@ -8670,7 +8756,7 @@
     "exit_date": "2026-10-12"
   },
   {
-    "id": "pt_SI_Brad_20261008_304",
+    "id": "pt_SI_Brad_20261008_307",
     "symbol": "SI",
     "symbol_name": "Micro Silver Futures (SIL)",
     "strategy": "The Bradman",
@@ -8699,7 +8785,7 @@
     "exit_date": "2026-10-12"
   },
   {
-    "id": "pt_CL_Brad_20261008_305",
+    "id": "pt_CL_Brad_20261008_308",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -8728,7 +8814,7 @@
     "exit_date": "2026-10-12"
   },
   {
-    "id": "pt_RTY_Wisely_20261009_306",
+    "id": "pt_RTY_Wisely_20261009_309",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "YouHaveChosenWisely",
@@ -8756,7 +8842,7 @@
     "exit_date": "2026-10-14"
   },
   {
-    "id": "pt_CL_Brad_20261012_307",
+    "id": "pt_CL_Brad_20261012_310",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -8785,7 +8871,7 @@
     "exit_date": "2026-10-15"
   },
   {
-    "id": "pt_NG_Brad_20261012_308",
+    "id": "pt_NG_Brad_20261012_311",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -8814,7 +8900,7 @@
     "exit_date": "2026-10-13"
   },
   {
-    "id": "pt_6E_Tren_20261012_309",
+    "id": "pt_6E_Tren_20261012_312",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "Trendorama",
@@ -8842,7 +8928,7 @@
     "exit_date": "2026-10-16"
   },
   {
-    "id": "pt_6B_Wisely_20261012_310",
+    "id": "pt_6B_Wisely_20261012_313",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "YouHaveChosenWisely",
@@ -8870,7 +8956,7 @@
     "exit_date": "2026-10-16"
   },
   {
-    "id": "pt_ZB_Wisely_20261012_311",
+    "id": "pt_ZB_Wisely_20261012_314",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "YouHaveChosenWisely",
@@ -8898,7 +8984,7 @@
     "exit_date": "2026-10-15"
   },
   {
-    "id": "pt_ZN_Wisely_20261012_312",
+    "id": "pt_ZN_Wisely_20261012_315",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "YouHaveChosenWisely",
@@ -8926,7 +9012,7 @@
     "exit_date": "2026-10-15"
   },
   {
-    "id": "pt_GC_Brad_20261013_313",
+    "id": "pt_GC_Brad_20261013_316",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -8955,7 +9041,7 @@
     "exit_date": "2026-10-14"
   },
   {
-    "id": "pt_ES_Brad_20261014_314",
+    "id": "pt_ES_Brad_20261014_317",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -8984,7 +9070,7 @@
     "exit_date": "2026-10-16"
   },
   {
-    "id": "pt_NQ_Brad_20261014_315",
+    "id": "pt_NQ_Brad_20261014_318",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -9013,7 +9099,7 @@
     "exit_date": "2026-10-15"
   },
   {
-    "id": "pt_GC_Brad_20261014_316",
+    "id": "pt_GC_Brad_20261014_319",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -9042,23 +9128,23 @@
     "exit_date": "2026-10-19"
   },
   {
-    "id": "pt_NQ_Brad_20261015_317",
+    "id": "pt_NQ_Brad_20261015_320",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
     "side": "long",
     "entry_date": "2026-10-15",
-    "entry_price": 29848.0,
+    "entry_price": 29894.5,
     "qty": 2,
-    "stop_loss": 29462.5521,
-    "profit_target": 30570.7148,
+    "stop_loss": 29509.0521,
+    "profit_target": 30617.2148,
     "point_value": 2.0,
     "status": "STOPPED_OUT",
     "current_price": 29391.5,
     "duration_days": 1,
     "initial_risk": 1541.79,
     "entry_session": "ASIA",
-    "created_at": "2026-10-15T03:00:00Z",
+    "created_at": "2026-10-15T01:00:00Z",
     "updated_at": "2026-10-16T20:00:00Z",
     "gross_pnl": -1541.79,
     "commission": 2.4,
@@ -9067,11 +9153,11 @@
     "unrealized_pnl": 0.0,
     "realized_pnl": -1545.19,
     "return_pct": -1.29,
-    "exit_price": 29462.5521,
+    "exit_price": 29509.0521,
     "exit_date": "2026-10-16"
   },
   {
-    "id": "pt_CL_Brad_20261015_318",
+    "id": "pt_CL_Brad_20261015_321",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -9100,7 +9186,7 @@
     "exit_date": "2026-10-16"
   },
   {
-    "id": "pt_ZB_Brad_20261015_319",
+    "id": "pt_ZB_Brad_20261015_322",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -9129,7 +9215,7 @@
     "exit_date": "2026-10-19"
   },
   {
-    "id": "pt_ZN_Brad_20261015_320",
+    "id": "pt_ZN_Brad_20261015_323",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -9158,7 +9244,7 @@
     "exit_date": "2026-10-19"
   },
   {
-    "id": "pt_NQ_Brad_20261016_321",
+    "id": "pt_NQ_Brad_20261016_324",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -9187,7 +9273,7 @@
     "exit_date": "2026-10-19"
   },
   {
-    "id": "pt_RTY_Tren_20261016_322",
+    "id": "pt_RTY_Tren_20261016_325",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "Trendorama",
@@ -9215,7 +9301,7 @@
     "exit_date": "2026-10-21"
   },
   {
-    "id": "pt_CL_Brad_20261016_323",
+    "id": "pt_CL_Brad_20261016_326",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -9244,7 +9330,7 @@
     "exit_date": "2026-10-19"
   },
   {
-    "id": "pt_NG_Wisely_20261016_324",
+    "id": "pt_NG_Wisely_20261016_327",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "YouHaveChosenWisely",
@@ -9272,7 +9358,7 @@
     "exit_date": "2026-10-20"
   },
   {
-    "id": "pt_6E_Wisely_20261016_325",
+    "id": "pt_6E_Wisely_20261016_328",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -9300,7 +9386,7 @@
     "exit_date": "2026-10-21"
   },
   {
-    "id": "pt_NQ_THTC_20261019_326",
+    "id": "pt_NQ_THTC_20261019_329",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "TooHot TooCold",
@@ -9328,7 +9414,7 @@
     "return_pct": -1.79
   },
   {
-    "id": "pt_NQ_Linda_20261019_327",
+    "id": "pt_NQ_Linda_20261019_330",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Linda",
@@ -9356,7 +9442,7 @@
     "return_pct": 1.7
   },
   {
-    "id": "pt_YM_Brad_20261019_328",
+    "id": "pt_YM_Brad_20261019_331",
     "symbol": "YM",
     "symbol_name": "Micro E-mini Dow Jones (MYM)",
     "strategy": "The Bradman",
@@ -9385,7 +9471,7 @@
     "exit_date": "2026-10-21"
   },
   {
-    "id": "pt_CL_Brad_20261019_329",
+    "id": "pt_CL_Brad_20261019_332",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -9414,7 +9500,7 @@
     "exit_date": "2026-10-20"
   },
   {
-    "id": "pt_6B_Wisely_20261019_330",
+    "id": "pt_6B_Wisely_20261019_333",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "YouHaveChosenWisely",
@@ -9442,7 +9528,7 @@
     "exit_date": "2026-10-20"
   },
   {
-    "id": "pt_ZB_Brad_20261019_331",
+    "id": "pt_ZB_Brad_20261019_334",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -9471,7 +9557,7 @@
     "exit_date": "2026-10-22"
   },
   {
-    "id": "pt_ZN_Brad_20261019_332",
+    "id": "pt_ZN_Brad_20261019_335",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -9500,7 +9586,7 @@
     "exit_date": "2026-10-22"
   },
   {
-    "id": "pt_GC_Brad_20261020_333",
+    "id": "pt_GC_Brad_20261020_336",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -9529,7 +9615,7 @@
     "exit_date": "2026-10-22"
   },
   {
-    "id": "pt_CL_Tren_20261020_334",
+    "id": "pt_CL_Tren_20261020_337",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "Trendorama",
@@ -9557,7 +9643,7 @@
     "exit_date": "2026-10-21"
   },
   {
-    "id": "pt_NG_Brad_20261020_335",
+    "id": "pt_NG_Brad_20261020_338",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -9586,7 +9672,7 @@
     "exit_date": "2026-10-21"
   },
   {
-    "id": "pt_ES_Brad_20261021_336",
+    "id": "pt_ES_Brad_20261021_339",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -9615,7 +9701,7 @@
     "exit_date": "2026-10-22"
   },
   {
-    "id": "pt_NQ_THTC_20261021_337",
+    "id": "pt_NQ_THTC_20261021_340",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "TooHot TooCold",
@@ -9643,7 +9729,7 @@
     "exit_date": "2026-10-22"
   },
   {
-    "id": "pt_CL_Brad_20261021_338",
+    "id": "pt_CL_Brad_20261021_341",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -9672,7 +9758,7 @@
     "exit_date": "2026-10-26"
   },
   {
-    "id": "pt_NG_Brad_20261021_339",
+    "id": "pt_NG_Brad_20261021_342",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -9701,7 +9787,7 @@
     "exit_date": "2026-10-23"
   },
   {
-    "id": "pt_6E_Wisely_20261021_340",
+    "id": "pt_6E_Wisely_20261021_343",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -9729,7 +9815,7 @@
     "exit_date": "2026-10-26"
   },
   {
-    "id": "pt_ES_Brad_20261022_341",
+    "id": "pt_ES_Brad_20261022_344",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -9758,7 +9844,7 @@
     "exit_date": "2026-10-26"
   },
   {
-    "id": "pt_RTY_Brad_20261022_342",
+    "id": "pt_RTY_Brad_20261022_345",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Bradman",
@@ -9787,7 +9873,7 @@
     "exit_date": "2026-10-26"
   },
   {
-    "id": "pt_GC_Tren_20261022_343",
+    "id": "pt_GC_Tren_20261022_346",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "Trendorama",
@@ -9815,7 +9901,7 @@
     "exit_date": "2026-10-28"
   },
   {
-    "id": "pt_6B_Brad_20261022_344",
+    "id": "pt_6B_Brad_20261022_347",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -9844,7 +9930,7 @@
     "exit_date": "2026-10-26"
   },
   {
-    "id": "pt_ZN_Wisely_20261022_345",
+    "id": "pt_ZN_Wisely_20261022_348",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "YouHaveChosenWisely",
@@ -9872,7 +9958,7 @@
     "exit_date": "2026-10-27"
   },
   {
-    "id": "pt_NG_Brad_20261023_346",
+    "id": "pt_NG_Brad_20261023_349",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -9901,7 +9987,7 @@
     "exit_date": "2026-10-26"
   },
   {
-    "id": "pt_ES_Linda_20261026_347",
+    "id": "pt_ES_Linda_20261026_350",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Linda",
@@ -9929,7 +10015,7 @@
     "return_pct": 0.32
   },
   {
-    "id": "pt_NQ_Wisely_20261026_348",
+    "id": "pt_NQ_Wisely_20261026_351",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "YouHaveChosenWisely",
@@ -9957,7 +10043,7 @@
     "exit_date": "2026-10-28"
   },
   {
-    "id": "pt_RTY_Wisely_20261026_349",
+    "id": "pt_RTY_Wisely_20261026_352",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "YouHaveChosenWisely",
@@ -9985,7 +10071,7 @@
     "exit_date": "2026-10-28"
   },
   {
-    "id": "pt_CL_Linda_20261026_350",
+    "id": "pt_CL_Linda_20261026_353",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Linda",
@@ -10013,7 +10099,7 @@
     "return_pct": 0.83
   },
   {
-    "id": "pt_NG_Tren_20261026_351",
+    "id": "pt_NG_Tren_20261026_354",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "Trendorama",
@@ -10041,7 +10127,7 @@
     "exit_date": "2026-10-28"
   },
   {
-    "id": "pt_6E_Wisely_20261026_352",
+    "id": "pt_6E_Wisely_20261026_355",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -10069,7 +10155,7 @@
     "exit_date": "2026-11-02"
   },
   {
-    "id": "pt_6B_Brad_20261026_353",
+    "id": "pt_6B_Brad_20261026_356",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -10098,7 +10184,7 @@
     "exit_date": "2026-10-28"
   },
   {
-    "id": "pt_ZB_Wisely_20261026_354",
+    "id": "pt_ZB_Wisely_20261026_357",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "YouHaveChosenWisely",
@@ -10126,7 +10212,7 @@
     "exit_date": "2026-11-02"
   },
   {
-    "id": "pt_CL_Brad_20261027_355",
+    "id": "pt_CL_Brad_20261027_358",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -10155,7 +10241,7 @@
     "exit_date": "2026-10-30"
   },
   {
-    "id": "pt_ES_Brad_20261028_356",
+    "id": "pt_ES_Brad_20261028_359",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -10184,7 +10270,7 @@
     "exit_date": "2026-10-30"
   },
   {
-    "id": "pt_NQ_Brad_20261028_357",
+    "id": "pt_NQ_Brad_20261028_360",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -10213,7 +10299,7 @@
     "exit_date": "2026-10-29"
   },
   {
-    "id": "pt_GC_Brad_20261028_358",
+    "id": "pt_GC_Brad_20261028_361",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -10242,7 +10328,7 @@
     "exit_date": "2026-10-30"
   },
   {
-    "id": "pt_NG_Brad_20261028_359",
+    "id": "pt_NG_Brad_20261028_362",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -10271,7 +10357,7 @@
     "exit_date": "2026-10-29"
   },
   {
-    "id": "pt_DX_Brad_20261028_360",
+    "id": "pt_DX_Brad_20261028_363",
     "symbol": "DX",
     "symbol_name": "US Dollar Index Futures (DX)",
     "strategy": "The Bradman",
@@ -10300,7 +10386,7 @@
     "exit_date": "2026-10-30"
   },
   {
-    "id": "pt_RTY_Brad_20261029_361",
+    "id": "pt_RTY_Brad_20261029_364",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Bradman",
@@ -10329,7 +10415,7 @@
     "exit_date": "2026-10-30"
   },
   {
-    "id": "pt_NG_Brad_20261029_362",
+    "id": "pt_NG_Brad_20261029_365",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -10358,7 +10444,7 @@
     "exit_date": "2026-11-02"
   },
   {
-    "id": "pt_ES_Brad_20261030_363",
+    "id": "pt_ES_Brad_20261030_366",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -10387,16 +10473,16 @@
     "exit_date": "2026-11-02"
   },
   {
-    "id": "pt_NQ_Brad_20261030_364",
+    "id": "pt_NQ_Brad_20261030_367",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
     "side": "long",
     "entry_date": "2026-10-30",
-    "entry_price": 28842.0,
+    "entry_price": 28843.0,
     "qty": 2,
-    "stop_loss": 28402.354,
-    "profit_target": 29666.3362,
+    "stop_loss": 28403.354,
+    "profit_target": 29667.3362,
     "point_value": 2.0,
     "status": "STOPPED_OUT",
     "current_price": 28534.0,
@@ -10405,7 +10491,7 @@
     "entry_session": "US",
     "created_at": "2026-10-30T13:00:00Z",
     "updated_at": "2026-10-30T20:00:00Z",
-    "exit_price": 28402.354,
+    "exit_price": 28403.354,
     "exit_date": "2026-10-30",
     "gross_pnl": -1758.58,
     "commission": 2.4,
@@ -10416,7 +10502,7 @@
     "return_pct": -1.52
   },
   {
-    "id": "pt_YM_Brad_20261030_365",
+    "id": "pt_YM_Brad_20261030_368",
     "symbol": "YM",
     "symbol_name": "Micro E-mini Dow Jones (MYM)",
     "strategy": "The Bradman",
@@ -10445,7 +10531,7 @@
     "exit_date": "2026-11-02"
   },
   {
-    "id": "pt_GC_Tren_20261030_366",
+    "id": "pt_GC_Tren_20261030_369",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "Trendorama",
@@ -10473,7 +10559,7 @@
     "exit_date": "2026-11-04"
   },
   {
-    "id": "pt_CL_THTC_20261030_367",
+    "id": "pt_CL_THTC_20261030_370",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "TooHot TooCold",
@@ -10501,7 +10587,7 @@
     "exit_date": "2026-11-02"
   },
   {
-    "id": "pt_6B_Brad_20261030_368",
+    "id": "pt_6B_Brad_20261030_371",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -10530,7 +10616,7 @@
     "return_pct": -0.34
   },
   {
-    "id": "pt_DX_Brad_20261030_369",
+    "id": "pt_DX_Brad_20261030_372",
     "symbol": "DX",
     "symbol_name": "US Dollar Index Futures (DX)",
     "strategy": "The Bradman",
@@ -10559,7 +10645,7 @@
     "exit_date": "2026-11-02"
   },
   {
-    "id": "pt_ES_Brad_20261102_370",
+    "id": "pt_ES_Brad_20261102_373",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -10588,7 +10674,7 @@
     "exit_date": "2026-11-04"
   },
   {
-    "id": "pt_NQ_Brad_20261102_371",
+    "id": "pt_NQ_Brad_20261102_374",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -10617,7 +10703,7 @@
     "exit_date": "2026-11-04"
   },
   {
-    "id": "pt_CL_Brad_20261102_372",
+    "id": "pt_CL_Brad_20261102_375",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -10646,7 +10732,7 @@
     "return_pct": -3.38
   },
   {
-    "id": "pt_CL_Wisely_20261102_373",
+    "id": "pt_CL_Wisely_20261102_376",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "YouHaveChosenWisely",
@@ -10674,7 +10760,7 @@
     "exit_date": "2026-11-03"
   },
   {
-    "id": "pt_NG_Brad_20261102_374",
+    "id": "pt_NG_Brad_20261102_377",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -10703,7 +10789,7 @@
     "exit_date": "2026-11-05"
   },
   {
-    "id": "pt_6E_Wisely_20261102_375",
+    "id": "pt_6E_Wisely_20261102_378",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -10731,7 +10817,7 @@
     "exit_date": "2026-11-04"
   },
   {
-    "id": "pt_6B_Brad_20261102_376",
+    "id": "pt_6B_Brad_20261102_379",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -10760,7 +10846,7 @@
     "exit_date": "2026-11-04"
   },
   {
-    "id": "pt_ZB_Brad_20261102_377",
+    "id": "pt_ZB_Brad_20261102_380",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -10789,7 +10875,7 @@
     "exit_date": "2026-11-05"
   },
   {
-    "id": "pt_CL_Brad_20261103_378",
+    "id": "pt_CL_Brad_20261103_381",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -10818,7 +10904,7 @@
     "exit_date": "2026-11-04"
   },
   {
-    "id": "pt_ES_Brad_20261104_379",
+    "id": "pt_ES_Brad_20261104_382",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -10847,7 +10933,7 @@
     "exit_date": "2026-11-05"
   },
   {
-    "id": "pt_NQ_Brad_20261104_380",
+    "id": "pt_NQ_Brad_20261104_383",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -10876,16 +10962,16 @@
     "exit_date": "2026-11-05"
   },
   {
-    "id": "pt_GC_Brad_20261104_381",
+    "id": "pt_GC_Brad_20261104_384",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
     "side": "short",
     "entry_date": "2026-11-04",
-    "entry_price": 4047.3,
+    "entry_price": 4046.8,
     "qty": 2,
-    "stop_loss": 4114.6535,
-    "profit_target": 3921.0123,
+    "stop_loss": 4114.1535,
+    "profit_target": 3920.5123,
     "point_value": 10.0,
     "status": "STOPPED_OUT",
     "current_price": 4113.5,
@@ -10901,11 +10987,11 @@
     "unrealized_pnl": 0.0,
     "realized_pnl": -1352.07,
     "return_pct": -1.66,
-    "exit_price": 4114.6535,
+    "exit_price": 4114.1535,
     "exit_date": "2026-11-05"
   },
   {
-    "id": "pt_CL_Brad_20261104_382",
+    "id": "pt_CL_Brad_20261104_385",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -10934,7 +11020,7 @@
     "exit_date": "2026-11-09"
   },
   {
-    "id": "pt_6E_Brad_20261104_383",
+    "id": "pt_6E_Brad_20261104_386",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "The Bradman",
@@ -10963,7 +11049,7 @@
     "exit_date": "2026-11-06"
   },
   {
-    "id": "pt_6B_Brad_20261104_384",
+    "id": "pt_6B_Brad_20261104_387",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -10992,7 +11078,7 @@
     "exit_date": "2026-11-06"
   },
   {
-    "id": "pt_ES_THTC_20261105_385",
+    "id": "pt_ES_THTC_20261105_388",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "TooHot TooCold",
@@ -11020,7 +11106,7 @@
     "return_pct": -1.48
   },
   {
-    "id": "pt_NQ_Tren_20261105_386",
+    "id": "pt_NQ_Tren_20261105_389",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "Trendorama",
@@ -11048,7 +11134,7 @@
     "return_pct": -3.81
   },
   {
-    "id": "pt_NQ_THTC_20261105_387",
+    "id": "pt_NQ_THTC_20261105_390",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "TooHot TooCold",
@@ -11076,7 +11162,7 @@
     "return_pct": -2.54
   },
   {
-    "id": "pt_RTY_Tren_20261105_388",
+    "id": "pt_RTY_Tren_20261105_391",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "Trendorama",
@@ -11104,7 +11190,7 @@
     "return_pct": -2.86
   },
   {
-    "id": "pt_RTY_THTC_20261105_389",
+    "id": "pt_RTY_THTC_20261105_392",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "TooHot TooCold",
@@ -11132,7 +11218,7 @@
     "return_pct": -1.85
   },
   {
-    "id": "pt_YM_Brad_20261105_390",
+    "id": "pt_YM_Brad_20261105_393",
     "symbol": "YM",
     "symbol_name": "Micro E-mini Dow Jones (MYM)",
     "strategy": "The Bradman",
@@ -11161,7 +11247,7 @@
     "return_pct": 1.96
   },
   {
-    "id": "pt_YM_THTC_20261105_391",
+    "id": "pt_YM_THTC_20261105_394",
     "symbol": "YM",
     "symbol_name": "Micro E-mini Dow Jones (MYM)",
     "strategy": "TooHot TooCold",
@@ -11189,16 +11275,16 @@
     "return_pct": -1.48
   },
   {
-    "id": "pt_GC_Brad_20261105_392",
+    "id": "pt_GC_Brad_20261105_395",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
     "side": "short",
     "entry_date": "2026-11-05",
-    "entry_price": 4133.7998,
+    "entry_price": 4133.5,
     "qty": 2,
-    "stop_loss": 4203.9056,
-    "profit_target": 4002.3514,
+    "stop_loss": 4203.6058,
+    "profit_target": 4002.0516,
     "point_value": 10.0,
     "status": "TIME_EXIT",
     "current_price": 4114.5,
@@ -11207,18 +11293,18 @@
     "entry_session": "ASIA",
     "created_at": "2026-11-05T07:00:00Z",
     "updated_at": "2026-11-09T20:00:00Z",
-    "gross_pnl": 386.0,
+    "gross_pnl": 380.0,
     "commission": 3.0,
     "slippage": 2.0,
     "fees_and_slippage": 5.0,
     "unrealized_pnl": 0.0,
-    "realized_pnl": 381.0,
-    "return_pct": 0.47,
+    "realized_pnl": 375.0,
+    "return_pct": 0.46,
     "exit_price": 4114.5,
     "exit_date": "2026-11-09"
   },
   {
-    "id": "pt_ZB_Brad_20261105_393",
+    "id": "pt_ZB_Brad_20261105_396",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -11247,7 +11333,7 @@
     "exit_date": "2026-11-09"
   },
   {
-    "id": "pt_ZN_Brad_20261105_394",
+    "id": "pt_ZN_Brad_20261105_397",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -11276,7 +11362,7 @@
     "exit_date": "2026-11-09"
   },
   {
-    "id": "pt_ES_Brad_20261106_395",
+    "id": "pt_ES_Brad_20261106_398",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -11305,7 +11391,7 @@
     "exit_date": "2026-11-09"
   },
   {
-    "id": "pt_NQ_Tren_20261106_396",
+    "id": "pt_NQ_Tren_20261106_399",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "Trendorama",
@@ -11333,7 +11419,7 @@
     "exit_date": "2026-11-09"
   },
   {
-    "id": "pt_NG_THTC_20261106_397",
+    "id": "pt_NG_THTC_20261106_400",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "TooHot TooCold",
@@ -11361,7 +11447,7 @@
     "exit_date": "2026-11-09"
   },
   {
-    "id": "pt_6E_Wisely_20261106_398",
+    "id": "pt_6E_Wisely_20261106_401",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -11389,7 +11475,7 @@
     "exit_date": "2026-11-09"
   },
   {
-    "id": "pt_ES_Brad_20261109_399",
+    "id": "pt_ES_Brad_20261109_402",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -11418,7 +11504,7 @@
     "exit_date": "2026-11-11"
   },
   {
-    "id": "pt_NQ_Brad_20261109_400",
+    "id": "pt_NQ_Brad_20261109_403",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -11447,7 +11533,7 @@
     "exit_date": "2026-11-11"
   },
   {
-    "id": "pt_GC_Wisely_20261109_401",
+    "id": "pt_GC_Wisely_20261109_404",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "YouHaveChosenWisely",
@@ -11475,7 +11561,7 @@
     "exit_date": "2026-11-12"
   },
   {
-    "id": "pt_NG_Brad_20261109_402",
+    "id": "pt_NG_Brad_20261109_405",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -11504,7 +11590,7 @@
     "exit_date": "2026-11-11"
   },
   {
-    "id": "pt_6E_Wisely_20261109_403",
+    "id": "pt_6E_Wisely_20261109_406",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "YouHaveChosenWisely",
@@ -11532,7 +11618,7 @@
     "exit_date": "2026-11-12"
   },
   {
-    "id": "pt_ZN_Brad_20261109_404",
+    "id": "pt_ZN_Brad_20261109_407",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -11561,7 +11647,7 @@
     "exit_date": "2026-11-10"
   },
   {
-    "id": "pt_CL_Brad_20261110_405",
+    "id": "pt_CL_Brad_20261110_408",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -11590,7 +11676,7 @@
     "exit_date": "2026-11-13"
   },
   {
-    "id": "pt_6B_THTC_20261110_406",
+    "id": "pt_6B_THTC_20261110_409",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "TooHot TooCold",
@@ -11618,7 +11704,7 @@
     "return_pct": -0.48
   },
   {
-    "id": "pt_DX_Brad_20261110_407",
+    "id": "pt_DX_Brad_20261110_410",
     "symbol": "DX",
     "symbol_name": "US Dollar Index Futures (DX)",
     "strategy": "The Bradman",
@@ -11647,7 +11733,7 @@
     "exit_date": "2026-11-11"
   },
   {
-    "id": "pt_ZB_THTC_20261110_408",
+    "id": "pt_ZB_THTC_20261110_411",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "TooHot TooCold",
@@ -11675,7 +11761,7 @@
     "exit_date": "2026-11-12"
   },
   {
-    "id": "pt_ES_THTC_20261111_409",
+    "id": "pt_ES_THTC_20261111_412",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "TooHot TooCold",
@@ -11703,7 +11789,7 @@
     "exit_date": "2026-11-16"
   },
   {
-    "id": "pt_NQ_Wisely_20261111_410",
+    "id": "pt_NQ_Wisely_20261111_413",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "YouHaveChosenWisely",
@@ -11731,7 +11817,7 @@
     "exit_date": "2026-11-16"
   },
   {
-    "id": "pt_NG_Tren_20261111_411",
+    "id": "pt_NG_Tren_20261111_414",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "Trendorama",
@@ -11759,7 +11845,7 @@
     "exit_date": "2026-11-16"
   },
   {
-    "id": "pt_6B_Brad_20261111_412",
+    "id": "pt_6B_Brad_20261111_415",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -11788,7 +11874,7 @@
     "exit_date": "2026-11-12"
   },
   {
-    "id": "pt_GC_Tren_20261112_413",
+    "id": "pt_GC_Tren_20261112_416",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "Trendorama",
@@ -11816,7 +11902,7 @@
     "exit_date": "2026-11-25"
   },
   {
-    "id": "pt_6E_Tren_20261112_414",
+    "id": "pt_6E_Tren_20261112_417",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "Trendorama",
@@ -11844,7 +11930,7 @@
     "exit_date": "2026-12-04"
   },
   {
-    "id": "pt_6B_Brad_20261112_415",
+    "id": "pt_6B_Brad_20261112_418",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -11873,7 +11959,7 @@
     "exit_date": "2026-11-13"
   },
   {
-    "id": "pt_ZB_Brad_20261112_416",
+    "id": "pt_ZB_Brad_20261112_419",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -11902,7 +11988,7 @@
     "exit_date": "2026-11-13"
   },
   {
-    "id": "pt_CL_THTC_20261113_417",
+    "id": "pt_CL_THTC_20261113_420",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "TooHot TooCold",
@@ -11930,7 +12016,7 @@
     "exit_date": "2026-11-17"
   },
   {
-    "id": "pt_6B_Brad_20261113_418",
+    "id": "pt_6B_Brad_20261113_421",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -11959,7 +12045,7 @@
     "exit_date": "2026-11-16"
   },
   {
-    "id": "pt_ZB_Brad_20261113_419",
+    "id": "pt_ZB_Brad_20261113_422",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -11988,7 +12074,7 @@
     "exit_date": "2026-11-16"
   },
   {
-    "id": "pt_ES_Brad_20261116_420",
+    "id": "pt_ES_Brad_20261116_423",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -12017,7 +12103,7 @@
     "exit_date": "2026-11-17"
   },
   {
-    "id": "pt_NQ_Brad_20261116_421",
+    "id": "pt_NQ_Brad_20261116_424",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -12046,7 +12132,7 @@
     "exit_date": "2026-11-17"
   },
   {
-    "id": "pt_NG_Brad_20261116_422",
+    "id": "pt_NG_Brad_20261116_425",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -12075,7 +12161,7 @@
     "exit_date": "2026-11-18"
   },
   {
-    "id": "pt_6B_Brad_20261116_423",
+    "id": "pt_6B_Brad_20261116_426",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -12104,7 +12190,7 @@
     "exit_date": "2026-11-18"
   },
   {
-    "id": "pt_ZN_Linda_20261116_424",
+    "id": "pt_ZN_Linda_20261116_427",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Linda",
@@ -12132,16 +12218,16 @@
     "return_pct": 0.22
   },
   {
-    "id": "pt_ES_Brad_20261117_425",
+    "id": "pt_ES_Brad_20261117_428",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
     "side": "long",
     "entry_date": "2026-11-17",
-    "entry_price": 7452.5,
+    "entry_price": 7452.25,
     "qty": 4,
-    "stop_loss": 7354.1097,
-    "profit_target": 7636.9819,
+    "stop_loss": 7353.8597,
+    "profit_target": 7636.7319,
     "point_value": 5.0,
     "status": "STOPPED_OUT",
     "current_price": 7359.0,
@@ -12150,7 +12236,7 @@
     "entry_session": "LONDON",
     "created_at": "2026-11-17T11:00:00Z",
     "updated_at": "2026-11-17T20:00:00Z",
-    "exit_price": 7354.1097,
+    "exit_price": 7353.8597,
     "exit_date": "2026-11-17",
     "gross_pnl": -1967.81,
     "commission": 4.8,
@@ -12161,7 +12247,7 @@
     "return_pct": -1.32
   },
   {
-    "id": "pt_NQ_Brad_20261117_426",
+    "id": "pt_NQ_Brad_20261117_429",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -12190,7 +12276,7 @@
     "exit_date": "2026-11-19"
   },
   {
-    "id": "pt_RTY_Brad_20261117_427",
+    "id": "pt_RTY_Brad_20261117_430",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Bradman",
@@ -12219,7 +12305,7 @@
     "exit_date": "2026-11-18"
   },
   {
-    "id": "pt_CL_Brad_20261117_428",
+    "id": "pt_CL_Brad_20261117_431",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -12248,7 +12334,7 @@
     "exit_date": "2026-11-20"
   },
   {
-    "id": "pt_ZB_Brad_20261117_429",
+    "id": "pt_ZB_Brad_20261117_432",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -12277,7 +12363,7 @@
     "exit_date": "2026-11-19"
   },
   {
-    "id": "pt_ES_Brad_20261118_430",
+    "id": "pt_ES_Brad_20261118_433",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -12306,7 +12392,7 @@
     "exit_date": "2026-11-19"
   },
   {
-    "id": "pt_NG_Tren_20261118_431",
+    "id": "pt_NG_Tren_20261118_434",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "Trendorama",
@@ -12334,7 +12420,7 @@
     "return_pct": -6.94
   },
   {
-    "id": "pt_NG_Brad_20261118_432",
+    "id": "pt_NG_Brad_20261118_435",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -12363,35 +12449,36 @@
     "exit_date": "2026-11-23"
   },
   {
-    "id": "pt_6B_THTC_20261118_433",
+    "id": "pt_6B_Brad_20261118_436",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
-    "strategy": "TooHot TooCold",
-    "side": "short",
+    "strategy": "The Bradman",
+    "side": "long",
     "entry_date": "2026-11-18",
-    "entry_price": 1.3169,
-    "qty": 51,
-    "stop_loss": 1.3169,
-    "profit_target": 1.3045,
+    "entry_price": 1.3154,
+    "qty": 65,
+    "stop_loss": 1.3105,
+    "profit_target": 1.3245,
     "point_value": 6250.0,
     "status": "STOPPED_OUT",
     "current_price": 1.3101,
     "duration_days": 1,
-    "initial_risk": 1968.77,
-    "created_at": "2026-11-18T13:30:00Z",
+    "initial_risk": 1977.89,
+    "entry_session": "US",
+    "created_at": "2026-11-18T18:00:00Z",
     "updated_at": "2026-11-19T20:00:00Z",
-    "gross_pnl": 0.0,
+    "gross_pnl": -1990.62,
     "commission": 4.0,
     "slippage": 4.96,
     "fees_and_slippage": 8.96,
     "unrealized_pnl": 0.0,
-    "realized_pnl": -8.96,
-    "return_pct": 0.0,
-    "exit_price": 1.3169,
+    "realized_pnl": -1999.58,
+    "return_pct": -0.37,
+    "exit_price": 1.3105,
     "exit_date": "2026-11-19"
   },
   {
-    "id": "pt_ES_Brad_20261119_434",
+    "id": "pt_ES_Brad_20261119_437",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -12420,7 +12507,7 @@
     "exit_date": "2026-11-20"
   },
   {
-    "id": "pt_YM_Tren_20261119_435",
+    "id": "pt_YM_Tren_20261119_438",
     "symbol": "YM",
     "symbol_name": "Micro E-mini Dow Jones (MYM)",
     "strategy": "Trendorama",
@@ -12448,7 +12535,7 @@
     "exit_date": "2026-11-23"
   },
   {
-    "id": "pt_6B_Tren_20261119_436",
+    "id": "pt_6B_Tren_20261119_439",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "Trendorama",
@@ -12476,7 +12563,7 @@
     "exit_date": "2026-11-23"
   },
   {
-    "id": "pt_ZB_Brad_20261119_437",
+    "id": "pt_ZB_Brad_20261119_440",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -12505,7 +12592,7 @@
     "exit_date": "2026-11-20"
   },
   {
-    "id": "pt_ES_Tren_20261120_438",
+    "id": "pt_ES_Tren_20261120_441",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "Trendorama",
@@ -12533,7 +12620,7 @@
     "exit_date": "2026-11-23"
   },
   {
-    "id": "pt_CL_Tren_20261120_439",
+    "id": "pt_CL_Tren_20261120_442",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "Trendorama",
@@ -12561,7 +12648,7 @@
     "exit_date": "2026-12-17"
   },
   {
-    "id": "pt_ZB_Brad_20261120_440",
+    "id": "pt_ZB_Brad_20261120_443",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -12590,7 +12677,7 @@
     "exit_date": "2026-11-23"
   },
   {
-    "id": "pt_ES_Linda_20261123_441",
+    "id": "pt_ES_Linda_20261123_444",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Linda",
@@ -12618,7 +12705,7 @@
     "return_pct": 3.3
   },
   {
-    "id": "pt_NQ_Linda_20261123_442",
+    "id": "pt_NQ_Linda_20261123_445",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Linda",
@@ -12646,7 +12733,7 @@
     "return_pct": 4.88
   },
   {
-    "id": "pt_RTY_Linda_20261123_443",
+    "id": "pt_RTY_Linda_20261123_446",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Linda",
@@ -12674,7 +12761,7 @@
     "return_pct": 2.12
   },
   {
-    "id": "pt_YM_Linda_20261123_444",
+    "id": "pt_YM_Linda_20261123_447",
     "symbol": "YM",
     "symbol_name": "Micro E-mini Dow Jones (MYM)",
     "strategy": "The Linda",
@@ -12702,7 +12789,7 @@
     "return_pct": 2.42
   },
   {
-    "id": "pt_NG_Brad_20261123_445",
+    "id": "pt_NG_Brad_20261123_448",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -12731,7 +12818,7 @@
     "exit_date": "2026-11-24"
   },
   {
-    "id": "pt_6B_Tren_20261123_446",
+    "id": "pt_6B_Tren_20261123_449",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "Trendorama",
@@ -12759,7 +12846,7 @@
     "exit_date": "2026-12-09"
   },
   {
-    "id": "pt_ZB_Brad_20261123_447",
+    "id": "pt_ZB_Brad_20261123_450",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -12788,7 +12875,7 @@
     "exit_date": "2026-11-25"
   },
   {
-    "id": "pt_RTY_Brad_20261124_448",
+    "id": "pt_RTY_Brad_20261124_451",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Bradman",
@@ -12817,7 +12904,7 @@
     "exit_date": "2026-11-27"
   },
   {
-    "id": "pt_YM_Brad_20261124_449",
+    "id": "pt_YM_Brad_20261124_452",
     "symbol": "YM",
     "symbol_name": "Micro E-mini Dow Jones (MYM)",
     "strategy": "The Bradman",
@@ -12846,7 +12933,7 @@
     "exit_date": "2026-11-27"
   },
   {
-    "id": "pt_ZN_THTC_20261124_450",
+    "id": "pt_ZN_THTC_20261124_453",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "TooHot TooCold",
@@ -12874,7 +12961,7 @@
     "exit_date": "2026-11-25"
   },
   {
-    "id": "pt_GC_Tren_20261125_451",
+    "id": "pt_GC_Tren_20261125_454",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "Trendorama",
@@ -12902,7 +12989,7 @@
     "exit_date": "2026-11-27"
   },
   {
-    "id": "pt_ZB_Brad_20261125_452",
+    "id": "pt_ZB_Brad_20261125_455",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -12931,36 +13018,36 @@
     "exit_date": "2026-11-30"
   },
   {
-    "id": "pt_ZN_Brad_20261125_453",
+    "id": "pt_ZN_Brad_20261125_456",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
     "side": "short",
     "entry_date": "2026-11-25",
-    "entry_price": 107.1875,
+    "entry_price": 107.1562,
     "qty": 4,
-    "stop_loss": 107.6795,
-    "profit_target": 106.265,
+    "stop_loss": 107.6386,
+    "profit_target": 106.2518,
     "point_value": 1000.0,
     "status": "TIME_EXIT",
     "current_price": 106.6094,
     "duration_days": 5,
-    "initial_risk": 1967.94,
-    "entry_session": "DAILY",
-    "created_at": "2026-11-25T13:30:00Z",
+    "initial_risk": 1929.41,
+    "entry_session": "US",
+    "created_at": "2026-11-25T17:00:00Z",
     "updated_at": "2026-11-30T20:00:00Z",
-    "gross_pnl": 2312.5,
+    "gross_pnl": 2187.3,
     "commission": 10.0,
     "slippage": 6.24,
     "fees_and_slippage": 16.24,
     "unrealized_pnl": 0.0,
-    "realized_pnl": 2296.26,
-    "return_pct": 0.54,
+    "realized_pnl": 2171.06,
+    "return_pct": 0.51,
     "exit_price": 106.6094,
     "exit_date": "2026-11-30"
   },
   {
-    "id": "pt_ES_Wisely_20261127_454",
+    "id": "pt_ES_Wisely_20261127_457",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "YouHaveChosenWisely",
@@ -12988,7 +13075,7 @@
     "exit_date": "2026-12-02"
   },
   {
-    "id": "pt_NQ_Wisely_20261127_455",
+    "id": "pt_NQ_Wisely_20261127_458",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "YouHaveChosenWisely",
@@ -13016,16 +13103,16 @@
     "exit_date": "2026-12-02"
   },
   {
-    "id": "pt_GC_Brad_20261127_456",
+    "id": "pt_GC_Brad_20261127_459",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
     "side": "short",
     "entry_date": "2026-11-27",
-    "entry_price": 3674.7,
+    "entry_price": 3674.6001,
     "qty": 2,
-    "stop_loss": 3759.6165,
-    "profit_target": 3515.4814,
+    "stop_loss": 3759.5167,
+    "profit_target": 3515.3815,
     "point_value": 10.0,
     "status": "TIME_EXIT",
     "current_price": 3665.8,
@@ -13034,18 +13121,18 @@
     "entry_session": "US",
     "created_at": "2026-11-27T17:30:00Z",
     "updated_at": "2026-11-30T20:00:00Z",
-    "gross_pnl": 178.0,
+    "gross_pnl": 176.0,
     "commission": 3.0,
     "slippage": 2.0,
     "fees_and_slippage": 5.0,
     "unrealized_pnl": 0.0,
-    "realized_pnl": 173.0,
+    "realized_pnl": 171.0,
     "return_pct": 0.24,
     "exit_price": 3665.8,
     "exit_date": "2026-11-30"
   },
   {
-    "id": "pt_GC_Brad_20261130_457",
+    "id": "pt_GC_Brad_20261130_460",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -13074,7 +13161,7 @@
     "exit_date": "2026-12-03"
   },
   {
-    "id": "pt_NG_Brad_20261130_458",
+    "id": "pt_NG_Brad_20261130_461",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -13103,7 +13190,7 @@
     "exit_date": "2026-12-03"
   },
   {
-    "id": "pt_ZB_Brad_20261130_459",
+    "id": "pt_ZB_Brad_20261130_462",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -13132,7 +13219,7 @@
     "exit_date": "2026-12-02"
   },
   {
-    "id": "pt_ES_Wisely_20261202_460",
+    "id": "pt_ES_Wisely_20261202_463",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "YouHaveChosenWisely",
@@ -13160,7 +13247,7 @@
     "exit_date": "2026-12-03"
   },
   {
-    "id": "pt_NQ_Wisely_20261202_461",
+    "id": "pt_NQ_Wisely_20261202_464",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "YouHaveChosenWisely",
@@ -13188,7 +13275,7 @@
     "exit_date": "2026-12-03"
   },
   {
-    "id": "pt_ZB_Brad_20261202_462",
+    "id": "pt_ZB_Brad_20261202_465",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -13217,7 +13304,7 @@
     "exit_date": "2026-12-07"
   },
   {
-    "id": "pt_ES_Wisely_20261203_463",
+    "id": "pt_ES_Wisely_20261203_466",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "YouHaveChosenWisely",
@@ -13245,7 +13332,7 @@
     "exit_date": "2026-12-08"
   },
   {
-    "id": "pt_NQ_Wisely_20261203_464",
+    "id": "pt_NQ_Wisely_20261203_467",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "YouHaveChosenWisely",
@@ -13273,7 +13360,7 @@
     "exit_date": "2026-12-08"
   },
   {
-    "id": "pt_GC_Wisely_20261203_465",
+    "id": "pt_GC_Wisely_20261203_468",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "YouHaveChosenWisely",
@@ -13301,7 +13388,7 @@
     "exit_date": "2026-12-04"
   },
   {
-    "id": "pt_NG_Tren_20261203_466",
+    "id": "pt_NG_Tren_20261203_469",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "Trendorama",
@@ -13329,7 +13416,7 @@
     "exit_date": "2026-12-10"
   },
   {
-    "id": "pt_GC_Brad_20261204_467",
+    "id": "pt_GC_Brad_20261204_470",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -13358,7 +13445,7 @@
     "exit_date": "2026-12-07"
   },
   {
-    "id": "pt_6E_Tren_20261204_468",
+    "id": "pt_6E_Tren_20261204_471",
     "symbol": "6E",
     "symbol_name": "Micro Euro FX (M6E)",
     "strategy": "Trendorama",
@@ -13370,21 +13457,21 @@
     "profit_target": 1.0531,
     "point_value": 12500.0,
     "status": "OPEN",
-    "current_price": 1.0739,
-    "duration_days": 18,
+    "current_price": 1.0737,
+    "duration_days": 19,
     "initial_risk": 1983.59,
     "created_at": "2026-12-04T13:30:00Z",
-    "updated_at": "2026-12-22T20:00:00Z",
-    "gross_pnl": 1540.62,
+    "updated_at": "2026-12-23T20:00:00Z",
+    "gross_pnl": 1583.12,
     "commission": 2.0,
     "slippage": 2.48,
     "fees_and_slippage": 4.48,
-    "unrealized_pnl": 1536.14,
+    "unrealized_pnl": 1578.64,
     "realized_pnl": 0.0,
-    "return_pct": 0.67
+    "return_pct": 0.69
   },
   {
-    "id": "pt_GC_Brad_20261207_469",
+    "id": "pt_GC_Brad_20261207_472",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -13413,7 +13500,7 @@
     "exit_date": "2026-12-10"
   },
   {
-    "id": "pt_ZB_Brad_20261207_470",
+    "id": "pt_ZB_Brad_20261207_473",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -13442,7 +13529,7 @@
     "exit_date": "2026-12-09"
   },
   {
-    "id": "pt_ES_Wisely_20261208_471",
+    "id": "pt_ES_Wisely_20261208_474",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "YouHaveChosenWisely",
@@ -13470,7 +13557,7 @@
     "exit_date": "2026-12-14"
   },
   {
-    "id": "pt_NQ_Wisely_20261208_472",
+    "id": "pt_NQ_Wisely_20261208_475",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "YouHaveChosenWisely",
@@ -13498,7 +13585,7 @@
     "exit_date": "2026-12-14"
   },
   {
-    "id": "pt_6B_Brad_20261209_473",
+    "id": "pt_6B_Brad_20261209_476",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "The Bradman",
@@ -13527,7 +13614,7 @@
     "exit_date": "2026-12-10"
   },
   {
-    "id": "pt_ZB_Brad_20261209_474",
+    "id": "pt_ZB_Brad_20261209_477",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -13556,7 +13643,7 @@
     "exit_date": "2026-12-14"
   },
   {
-    "id": "pt_GC_Wisely_20261210_475",
+    "id": "pt_GC_Wisely_20261210_478",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "YouHaveChosenWisely",
@@ -13584,7 +13671,7 @@
     "exit_date": "2026-12-15"
   },
   {
-    "id": "pt_NG_Tren_20261210_476",
+    "id": "pt_NG_Tren_20261210_479",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "Trendorama",
@@ -13612,7 +13699,7 @@
     "exit_date": "2026-12-17"
   },
   {
-    "id": "pt_6B_Tren_20261210_477",
+    "id": "pt_6B_Tren_20261210_480",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "Trendorama",
@@ -13640,7 +13727,7 @@
     "return_pct": -0.83
   },
   {
-    "id": "pt_6B_Wisely_20261210_478",
+    "id": "pt_6B_Wisely_20261210_481",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "YouHaveChosenWisely",
@@ -13668,7 +13755,7 @@
     "exit_date": "2026-12-15"
   },
   {
-    "id": "pt_RTY_Brad_20261214_479",
+    "id": "pt_RTY_Brad_20261214_482",
     "symbol": "RTY",
     "symbol_name": "Micro E-mini Russell 2000 (M2K)",
     "strategy": "The Bradman",
@@ -13697,7 +13784,7 @@
     "exit_date": "2026-12-15"
   },
   {
-    "id": "pt_YM_Brad_20261214_480",
+    "id": "pt_YM_Brad_20261214_483",
     "symbol": "YM",
     "symbol_name": "Micro E-mini Dow Jones (MYM)",
     "strategy": "The Bradman",
@@ -13726,7 +13813,7 @@
     "exit_date": "2026-12-15"
   },
   {
-    "id": "pt_ZB_Brad_20261214_481",
+    "id": "pt_ZB_Brad_20261214_484",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -13755,7 +13842,7 @@
     "exit_date": "2026-12-17"
   },
   {
-    "id": "pt_ES_Tren_20261215_482",
+    "id": "pt_ES_Tren_20261215_485",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "Trendorama",
@@ -13783,7 +13870,7 @@
     "exit_date": "2026-12-17"
   },
   {
-    "id": "pt_NQ_Brad_20261215_483",
+    "id": "pt_NQ_Brad_20261215_486",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -13812,7 +13899,7 @@
     "exit_date": "2026-12-17"
   },
   {
-    "id": "pt_SI_Linda_20261215_484",
+    "id": "pt_SI_Linda_20261215_487",
     "symbol": "SI",
     "symbol_name": "Micro Silver Futures (SIL)",
     "strategy": "The Linda",
@@ -13840,7 +13927,7 @@
     "return_pct": 1.05
   },
   {
-    "id": "pt_6B_Tren_20261215_485",
+    "id": "pt_6B_Tren_20261215_488",
     "symbol": "6B",
     "symbol_name": "Micro British Pound (M6B)",
     "strategy": "Trendorama",
@@ -13852,21 +13939,21 @@
     "profit_target": 1.2528,
     "point_value": 6250.0,
     "status": "OPEN",
-    "current_price": 1.2802,
-    "duration_days": 7,
+    "current_price": 1.28,
+    "duration_days": 8,
     "initial_risk": 1962.75,
     "created_at": "2026-12-15T13:30:00Z",
-    "updated_at": "2026-12-22T20:00:00Z",
-    "gross_pnl": 750.0,
+    "updated_at": "2026-12-23T20:00:00Z",
+    "gross_pnl": 787.51,
     "commission": 2.0,
     "slippage": 2.48,
     "fees_and_slippage": 4.48,
-    "unrealized_pnl": 745.52,
+    "unrealized_pnl": 783.03,
     "realized_pnl": 0.0,
-    "return_pct": 0.31
+    "return_pct": 0.33
   },
   {
-    "id": "pt_ZN_Brad_20261215_486",
+    "id": "pt_ZN_Brad_20261215_489",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -13895,7 +13982,7 @@
     "exit_date": "2026-12-17"
   },
   {
-    "id": "pt_ES_Wisely_20261217_487",
+    "id": "pt_ES_Wisely_20261217_490",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "YouHaveChosenWisely",
@@ -13923,7 +14010,7 @@
     "exit_date": "2026-12-21"
   },
   {
-    "id": "pt_NQ_Brad_20261217_488",
+    "id": "pt_NQ_Brad_20261217_491",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -13952,7 +14039,7 @@
     "exit_date": "2026-12-21"
   },
   {
-    "id": "pt_GC_Linda_20261217_489",
+    "id": "pt_GC_Linda_20261217_492",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Linda",
@@ -13980,16 +14067,16 @@
     "return_pct": 1.6
   },
   {
-    "id": "pt_SI_Brad_20261217_490",
+    "id": "pt_SI_Brad_20261217_493",
     "symbol": "SI",
     "symbol_name": "Micro Silver Futures (SIL)",
     "strategy": "The Bradman",
     "side": "short",
     "entry_date": "2026-12-17",
-    "entry_price": 43.53,
+    "entry_price": 43.535,
     "qty": 1,
-    "stop_loss": 44.9164,
-    "profit_target": 40.9305,
+    "stop_loss": 44.9214,
+    "profit_target": 40.9355,
     "point_value": 1000.0,
     "status": "TIME_EXIT",
     "current_price": 41.925,
@@ -13998,18 +14085,18 @@
     "entry_session": "US",
     "created_at": "2026-12-17T14:00:00Z",
     "updated_at": "2026-12-21T20:00:00Z",
-    "gross_pnl": 1605.0,
+    "gross_pnl": 1610.0,
     "commission": 1.5,
     "slippage": 2.5,
     "fees_and_slippage": 4.0,
     "unrealized_pnl": 0.0,
-    "realized_pnl": 1601.0,
-    "return_pct": 3.69,
+    "realized_pnl": 1606.0,
+    "return_pct": 3.7,
     "exit_price": 41.925,
     "exit_date": "2026-12-21"
   },
   {
-    "id": "pt_CL_Brad_20261217_491",
+    "id": "pt_CL_Brad_20261217_494",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
@@ -14038,7 +14125,7 @@
     "exit_date": "2026-12-21"
   },
   {
-    "id": "pt_NG_Wisely_20261217_492",
+    "id": "pt_NG_Wisely_20261217_495",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "YouHaveChosenWisely",
@@ -14066,7 +14153,7 @@
     "exit_date": "2026-12-21"
   },
   {
-    "id": "pt_ZB_Brad_20261217_493",
+    "id": "pt_ZB_Brad_20261217_496",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -14095,7 +14182,7 @@
     "return_pct": -0.7
   },
   {
-    "id": "pt_ZB_THTC_20261217_494",
+    "id": "pt_ZB_THTC_20261217_497",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "TooHot TooCold",
@@ -14123,7 +14210,7 @@
     "exit_date": "2026-12-21"
   },
   {
-    "id": "pt_ES_Brad_20261221_495",
+    "id": "pt_ES_Brad_20261221_498",
     "symbol": "ES",
     "symbol_name": "Micro E-mini S&P 500 (MES)",
     "strategy": "The Bradman",
@@ -14135,22 +14222,22 @@
     "profit_target": 7152.8469,
     "point_value": 5.0,
     "status": "OPEN",
-    "current_price": 7387.25,
-    "duration_days": 1,
+    "current_price": 7388.0,
+    "duration_days": 2,
     "initial_risk": 1765.22,
     "entry_session": "ASIA",
     "created_at": "2026-12-21T00:00:00Z",
-    "updated_at": "2026-12-22T20:00:00Z",
-    "gross_pnl": -206.25,
+    "updated_at": "2026-12-23T20:00:00Z",
+    "gross_pnl": -217.5,
     "commission": 1.8,
     "slippage": 1.88,
     "fees_and_slippage": 3.68,
-    "unrealized_pnl": -209.93,
+    "unrealized_pnl": -221.18,
     "realized_pnl": 0.0,
-    "return_pct": -0.19
+    "return_pct": -0.2
   },
   {
-    "id": "pt_NQ_Brad_20261221_496",
+    "id": "pt_NQ_Brad_20261221_499",
     "symbol": "NQ",
     "symbol_name": "Micro E-mini Nasdaq 100 (MNQ)",
     "strategy": "The Bradman",
@@ -14162,22 +14249,22 @@
     "profit_target": 26829.9839,
     "point_value": 2.0,
     "status": "OPEN",
-    "current_price": 27862.75,
-    "duration_days": 1,
+    "current_price": 27863.75,
+    "duration_days": 2,
     "initial_risk": 1311.75,
     "entry_session": "ASIA",
     "created_at": "2026-12-21T01:00:00Z",
-    "updated_at": "2026-12-22T20:00:00Z",
-    "gross_pnl": 394.0,
+    "updated_at": "2026-12-23T20:00:00Z",
+    "gross_pnl": 392.0,
     "commission": 0.6,
     "slippage": 0.25,
     "fees_and_slippage": 0.85,
-    "unrealized_pnl": 393.15,
+    "unrealized_pnl": 391.15,
     "realized_pnl": 0.0,
     "return_pct": 0.7
   },
   {
-    "id": "pt_GC_Brad_20261221_497",
+    "id": "pt_GC_Brad_20261221_500",
     "symbol": "GC",
     "symbol_name": "Micro Gold Futures (MGC)",
     "strategy": "The Bradman",
@@ -14189,22 +14276,22 @@
     "profit_target": 3794.063,
     "point_value": 10.0,
     "status": "OPEN",
-    "current_price": 3613.3999,
-    "duration_days": 1,
+    "current_price": 3617.8,
+    "duration_days": 2,
     "initial_risk": 1687.07,
     "entry_session": "DAILY",
     "created_at": "2026-12-21T13:30:00Z",
-    "updated_at": "2026-12-22T20:00:00Z",
-    "gross_pnl": -450.0,
+    "updated_at": "2026-12-23T20:00:00Z",
+    "gross_pnl": -362.0,
     "commission": 1.5,
     "slippage": 1.0,
     "fees_and_slippage": 2.5,
-    "unrealized_pnl": -452.5,
+    "unrealized_pnl": -364.5,
     "realized_pnl": 0.0,
-    "return_pct": -0.62
+    "return_pct": -0.5
   },
   {
-    "id": "pt_NG_Brad_20261221_498",
+    "id": "pt_NG_Brad_20261221_501",
     "symbol": "NG",
     "symbol_name": "E-mini Natural Gas (QG)",
     "strategy": "The Bradman",
@@ -14216,22 +14303,22 @@
     "profit_target": 3.805,
     "point_value": 2500.0,
     "status": "OPEN",
-    "current_price": 3.548,
-    "duration_days": 1,
+    "current_price": 3.51,
+    "duration_days": 2,
     "initial_risk": 1615.77,
     "entry_session": "LONDON",
     "created_at": "2026-12-21T08:00:00Z",
-    "updated_at": "2026-12-22T20:00:00Z",
-    "gross_pnl": 460.0,
+    "updated_at": "2026-12-23T20:00:00Z",
+    "gross_pnl": 80.0,
     "commission": 5.0,
     "slippage": 5.0,
     "fees_and_slippage": 10.0,
-    "unrealized_pnl": 450.0,
+    "unrealized_pnl": 70.0,
     "realized_pnl": 0.0,
-    "return_pct": 1.31
+    "return_pct": 0.23
   },
   {
-    "id": "pt_ZB_Brad_20261221_499",
+    "id": "pt_ZB_Brad_20261221_502",
     "symbol": "ZB",
     "symbol_name": "30-Year T-Bond Futures",
     "strategy": "The Bradman",
@@ -14243,12 +14330,12 @@
     "profit_target": 107.9661,
     "point_value": 1000.0,
     "status": "STOPPED_OUT",
-    "current_price": 105.9375,
-    "duration_days": 1,
+    "current_price": 105.875,
+    "duration_days": 2,
     "initial_risk": 1463.84,
     "entry_session": "DAILY",
     "created_at": "2026-12-21T13:30:00Z",
-    "updated_at": "2026-12-22T20:00:00Z",
+    "updated_at": "2026-12-23T20:00:00Z",
     "gross_pnl": -1464.0,
     "commission": 5.0,
     "slippage": 6.24,
@@ -14257,10 +14344,10 @@
     "realized_pnl": -1475.24,
     "return_pct": -0.69,
     "exit_price": 105.8618,
-    "exit_date": "2026-12-22"
+    "exit_date": "2026-12-23"
   },
   {
-    "id": "pt_ZN_Brad_20261221_500",
+    "id": "pt_ZN_Brad_20261221_503",
     "symbol": "ZN",
     "symbol_name": "10-Year T-Note Futures",
     "strategy": "The Bradman",
@@ -14272,39 +14359,39 @@
     "profit_target": 106.8836,
     "point_value": 1000.0,
     "status": "OPEN",
-    "current_price": 105.9531,
-    "duration_days": 1,
+    "current_price": 105.9219,
+    "duration_days": 2,
     "initial_risk": 1651.61,
     "entry_session": "DAILY",
     "created_at": "2026-12-21T13:30:00Z",
-    "updated_at": "2026-12-22T20:00:00Z",
-    "gross_pnl": -625.1,
+    "updated_at": "2026-12-23T20:00:00Z",
+    "gross_pnl": -750.1,
     "commission": 5.0,
     "slippage": 3.12,
     "fees_and_slippage": 8.12,
-    "unrealized_pnl": -633.22,
+    "unrealized_pnl": -758.22,
     "realized_pnl": 0.0,
-    "return_pct": -0.15
+    "return_pct": -0.18
   },
   {
-    "id": "pt_CL_Brad_20261222_501",
+    "id": "pt_CL_Brad_20261223_504",
     "symbol": "CL",
     "symbol_name": "Micro WTI Crude Oil (MCL)",
     "strategy": "The Bradman",
     "side": "short",
-    "entry_date": "2026-12-22",
-    "entry_price": 84.47,
+    "entry_date": "2026-12-23",
+    "entry_price": 84.29,
     "qty": 7,
-    "stop_loss": 87.1916,
-    "profit_target": 79.367,
+    "stop_loss": 86.9576,
+    "profit_target": 79.2882,
     "point_value": 100.0,
     "status": "OPEN",
-    "current_price": 84.47,
+    "current_price": 84.29,
     "duration_days": 0,
-    "initial_risk": 1905.13,
+    "initial_risk": 1867.33,
     "entry_session": "DAILY",
-    "created_at": "2026-12-22T13:30:00Z",
-    "updated_at": "2026-12-22T20:00:00Z",
+    "created_at": "2026-12-23T13:30:00Z",
+    "updated_at": "2026-12-23T20:00:00Z",
     "gross_pnl": 0.0,
     "commission": 5.25,
     "slippage": 3.5,
