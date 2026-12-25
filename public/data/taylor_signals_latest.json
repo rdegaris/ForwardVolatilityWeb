@@ -1,12 +1,12 @@
 {
   "date": "2026-12-24",
-  "timestamp": "2026-12-24T21:20:15.232015Z",
+  "timestamp": "2026-12-25T00:43:07.277372Z",
   "total_scanned": 13,
   "summary": {
     "buy_day_count": 3,
     "sell_day_count": 4,
     "sell_short_day_count": 6,
-    "hourly_div_count": 5,
+    "hourly_div_count": 4,
     "overnight_div_count": 1
   },
   "signals": [
@@ -119,16 +119,16 @@
       "selling_objective": 3654.0002,
       "high_resistance": 3738.2,
       "low_support": 3560.8,
-      "entry_target": 3646.2,
-      "profit_target": 3494.4597,
-      "stop_loss": 3727.1281,
+      "entry_target": 3657.6001,
+      "profit_target": 3505.8598,
+      "stop_loss": 3738.5283,
       "entry_session": "US",
       "impulse_session": "ASIA",
       "hourly_divergence": "SELL_DIV",
-      "divergence_time_et": "12-24 11:30 ET",
+      "divergence_time_et": "12-24 09:30 ET",
       "keltner_pierce": false,
       "fx_pair_confirmed": false,
-      "notes": "Overnight/Intraday 1H LBR 3/10 Sell Divergence (US session @ 12-24 11:30 ET, impulse in ASIA) at Keltner resistance after piercing prior high."
+      "notes": "Overnight/Intraday 1H LBR 3/10 Sell Divergence (US session @ 12-24 09:30 ET, impulse in ASIA) at Keltner resistance after piercing prior high."
     },
     {
       "symbol": "SI",
@@ -143,16 +143,16 @@
       "selling_objective": 43.065,
       "high_resistance": 43.766,
       "low_support": 41.149,
-      "entry_target": 42.645,
-      "profit_target": 40.2537,
-      "stop_loss": 43.9204,
-      "entry_session": "US",
-      "impulse_session": "ASIA",
-      "hourly_divergence": "SELL_DIV",
-      "divergence_time_et": "12-24 12:30 ET",
+      "entry_target": 43.065,
+      "profit_target": 40.673,
+      "stop_loss": 44.3407,
+      "entry_session": "DAILY",
+      "impulse_session": null,
+      "hourly_divergence": null,
+      "divergence_time_et": null,
       "keltner_pierce": false,
       "fx_pair_confirmed": false,
-      "notes": "Overnight/Intraday 1H LBR 3/10 Sell Divergence (US session @ 12-24 12:30 ET, impulse in ASIA) at Keltner resistance after piercing prior high."
+      "notes": "2-day advance into Day 3 Sell Short zone (0.8x ATR stop / 1.5x ATR target)"
     },
     {
       "symbol": "CL",
