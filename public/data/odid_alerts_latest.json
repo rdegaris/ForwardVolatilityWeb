@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-28T17:33:09.843812Z",
+  "timestamp": "2026-12-28T20:11:08.073225Z",
   "date": "2026-12-28",
   "system": "odid",
-  "total_alerts": 6,
+  "total_alerts": 7,
   "alerts": [
     {
       "symbol": "ES",
@@ -14,7 +14,7 @@
       "low_trigger": 7441.25,
       "entry_stop": 7498.0,
       "stop_loss": 7361.2643,
-      "last_close": 7470.0,
+      "last_close": 7478.5,
       "severity": "medium",
       "eligible": true,
       "blocked_reason": null,
@@ -26,15 +26,15 @@
       "type": "TOO_COLD (INSIDE_DAY)",
       "side": "long",
       "asof": "2026-12-28",
-      "high_trigger": 50889.0,
-      "low_trigger": 50652.0,
-      "entry_stop": 50889.0,
-      "stop_loss": 50094.946,
-      "last_close": 50876.0,
+      "high_trigger": 50913.0,
+      "low_trigger": 50648.0,
+      "entry_stop": 50913.0,
+      "stop_loss": 50117.546,
+      "last_close": 50868.0,
       "severity": "medium",
       "eligible": true,
       "blocked_reason": null,
-      "message": "Armed TOO_COLD (INSIDE_DAY) on 2026-12-28 \u2014 Breakout levels: Up 50889.00 / Down 50652.00"
+      "message": "Armed TOO_COLD (INSIDE_DAY) on 2026-12-28 \u2014 Breakout levels: Up 50913.00 / Down 50648.00"
     },
     {
       "symbol": "SI",
@@ -46,7 +46,7 @@
       "low_trigger": 41.67,
       "entry_stop": 41.67,
       "stop_loss": 43.2335,
-      "last_close": 41.915,
+      "last_close": 41.995,
       "severity": "high",
       "eligible": true,
       "blocked_reason": null,
@@ -62,7 +62,7 @@
       "low_trigger": 79.35,
       "entry_stop": 79.35,
       "stop_loss": 82.639,
-      "last_close": 79.52,
+      "last_close": 80.05,
       "severity": "high",
       "eligible": true,
       "blocked_reason": null,
@@ -77,11 +77,11 @@
       "high_trigger": 106.36,
       "low_trigger": 105.97,
       "entry_stop": 106.36,
-      "stop_loss": 105.8121,
-      "last_close": 106.459,
+      "stop_loss": 105.8118,
+      "last_close": 106.412,
       "severity": "medium",
       "eligible": false,
-      "blocked_reason": "ADX 59.0 >= 35",
+      "blocked_reason": "ADX 59.1 >= 35",
       "message": "TOO_COLD (INSIDE_DAY) on 2026-12-24 \u2014 Breakout triggered LONG"
     },
     {
@@ -94,11 +94,27 @@
       "low_trigger": 105.4062,
       "entry_stop": 105.4062,
       "stop_loss": 106.2763,
-      "last_close": 105.6875,
+      "last_close": 105.7188,
       "severity": "high",
       "eligible": true,
       "blocked_reason": null,
       "message": "Armed TOO_HOT (OUTSIDE_DAY) on 2026-12-28 \u2014 Breakout levels: Up 106.28 / Down 105.41"
+    },
+    {
+      "symbol": "ZN",
+      "pattern": "TOO_HOT (OUTSIDE_DAY)",
+      "type": "TOO_HOT (OUTSIDE_DAY)",
+      "side": "short",
+      "asof": "2026-12-28",
+      "high_trigger": 106.1094,
+      "low_trigger": 105.7656,
+      "entry_stop": 105.7656,
+      "stop_loss": 106.2342,
+      "last_close": 105.875,
+      "severity": "high",
+      "eligible": true,
+      "blocked_reason": null,
+      "message": "Armed TOO_HOT (OUTSIDE_DAY) on 2026-12-28 \u2014 Breakout levels: Up 106.11 / Down 105.77"
     }
   ]
 }
