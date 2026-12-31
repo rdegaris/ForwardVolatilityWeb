@@ -158,8 +158,11 @@ def fetch_yahoo_bars(symbol: str, ticker: str) -> List[Bar]:
                     o, h, l, c, v = opens[i], highs[i], lows[i], closes[i], volumes[i]
                     if None in (ts, o, h, l, c):
                         continue
+                    fo, fh, fl, fc = float(o), float(h), float(l), float(c)
+                    if fo <= 0 or fh <= 0 or fl <= 0 or fc <= 0 or fh < fl:
+                        continue
                     dt_str = datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%d")
-                    bars.append(Bar(dt=dt_str, open=float(o), high=float(h), low=float(l), close=float(c), volume=float(v or 0)))
+                    bars.append(Bar(dt=dt_str, open=fo, high=fh, low=fl, close=fc, volume=float(v or 0)))
                 if bars:
                     return bars
             except Exception as e:
@@ -186,12 +189,14 @@ def fetch_yahoo_15m_bars(symbol: str, ticker: str) -> List[dict]:
             ts = timestamps[i]
             o, h, l, c = opens[i], highs[i], lows[i], closes[i]
             if None in (ts, o, h, l, c): continue
+            fo, fh, fl, fc = float(o), float(h), float(l), float(c)
+            if fo <= 0 or fh <= 0 or fl <= 0 or fc <= 0 or fh < fl: continue
             dt_ny = datetime.fromtimestamp(ts, tz=timezone.utc).astimezone(ny_tz)
             bars.append({
                 "ts": ts,
                 "dt": dt_ny.strftime("%Y-%m-%d"),
                 "time_et": dt_ny.strftime("%H:%M"),
-                "open": float(o), "high": float(h), "low": float(l), "close": float(c)
+                "open": fo, "high": fh, "low": fl, "close": fc
             })
         return bars
     except Exception as e:
@@ -228,6 +233,9 @@ def fetch_yahoo_1h_bars(symbol: str, ticker: str) -> List[dict]:
                     o, h, l, c = opens[i], highs[i], lows[i], closes[i]
                     if None in (ts, o, h, l, c):
                         continue
+                    fo, fh, fl, fc = float(o), float(h), float(l), float(c)
+                    if fo <= 0 or fh <= 0 or fl <= 0 or fc <= 0 or fh < fl:
+                        continue
                     dt_utc = datetime.fromtimestamp(ts, tz=timezone.utc)
                     dt_ny = dt_utc.astimezone(ny_tz)
                     hr = dt_ny.hour
@@ -241,10 +249,10 @@ def fetch_yahoo_1h_bars(symbol: str, ticker: str) -> List[dict]:
                         "time_et": dt_ny.strftime("%m-%d %H:%M ET"),
                         "hour_et": hr,
                         "session": session,
-                        "open": float(o),
-                        "high": float(h),
-                        "low": float(l),
-                        "close": float(c),
+                        "open": fo,
+                        "high": fh,
+                        "low": fl,
+                        "close": fc,
                     })
                 if bars:
                     return bars
