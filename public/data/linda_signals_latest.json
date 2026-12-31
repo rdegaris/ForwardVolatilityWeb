@@ -1,29 +1,30 @@
 {
-  "timestamp": "2026-12-31T20:11:57.705881Z",
+  "timestamp": "2026-12-31T21:20:18.441150Z",
   "date": "2026-12-30",
   "system": "TheLinda",
   "atr_period": 20,
   "ema_period": 20,
   "trend_day_atr_multiple": 0.7,
   "total_scanned": 1,
-  "total_triggered": 0,
+  "total_triggered": 1,
   "signals": [
     {
       "symbol": "DX",
-      "asof": "2026-12-30",
-      "direction": null,
-      "close": 106.987,
-      "ema20": 106.949,
-      "gap_pct": 0.04,
-      "day_range": 0.249,
+      "asof": "2026-12-31",
+      "direction": "FADE_UP",
+      "side": "short",
+      "close": 107.495,
+      "ema20": 107.4065,
+      "gap_pct": 0.08,
+      "day_range": 0.403,
       "atr20": 0.5376,
-      "range_vs_atr": 0.46,
-      "trend_strength": 0.928,
-      "entry": null,
-      "target": 106.949,
-      "stop": null,
-      "triggered": false,
-      "reason": "Not a trend day (RTH range 0.46x ATR, close at 93% of range)"
+      "range_vs_atr": 0.75,
+      "trend_strength": 0.973,
+      "entry": 107.495,
+      "target": 107.4065,
+      "stop": 108.0436,
+      "triggered": true,
+      "reason": "Bullish trend day (close at 97% of range), 15m low NEVER touched 15m EMA during pit session \u2014 fade setup targeting 15m EMA (107.41)"
     }
   ]
 }
