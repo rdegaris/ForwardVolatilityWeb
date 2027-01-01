@@ -1,6 +1,17 @@
 {
-  "timestamp": "2027-01-01T03:35:13.418395Z",
-  "date": "2026-12-30",
+  "timestamp": "2027-01-01T08:23:32.932969Z",
+  "date": "2026-12-31",
   "system": "odid",
-  "open_trades": []
+  "open_trades": [
+    {
+      "symbol": "ZB",
+      "exchange": "CME",
+      "currency": "USD",
+      "contract_local_symbol": "30-Year T-Bond Futures",
+      "side": "short",
+      "qty": 2,
+      "net_qty": -2,
+      "avg_price": 104.8438
+    }
+  ]
 }
